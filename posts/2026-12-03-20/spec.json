@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-03",
+ "slot": "20",
+ "kind": "parallel",
+ "format": "fallen",
+ "bg": "schwarz",
+ "header_right": "Whamageddon",
+ "footer": "none",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "zettel",
+   "top": 270,
+   "rot": -1.8,
+   "title": "Bist du bei<br><span class=\"red\">Whamageddon</span><br>noch drin?",
+   "text": "Seit dem 1. Dezember gilt: Wer „Last Christmas“ von Wham! hört, ist raus. Hier sind die fünf Fallen, in die jeder tappt."
+  },
+  {
+   "type": "rules",
+   "rot": 1.0,
+   "title": "So läuft’s.",
+   "lines": [
+    "Vom 1. bis 24. Dezember darfst du „Last Christmas“ von Wham! nicht hören.",
+    "Nur das Original zählt. Covers und Remixe sind erlaubt.",
+    "Erwischt? Du bist raus und gibst es zu. Wer bis Heiligabend durchhält, ist Legende."
+   ]
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "rot": 1.4,
+   "name": "Der Supermarkt",
+   "text": "Du willst nur Hafermilch holen. An der Kasse läuft das Original. Zwei Takte reichen.",
+   "chips": [
+    "Gefahr: hoch",
+    "Täglich"
+   ],
+   "size": 84,
+   "top": 310
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "rot": -1.6,
+   "name": "Die Weihnachtsfeier",
+   "text": "Irgendwer hat die Playlist gemacht. Irgendwer hat nicht nachgedacht. Und du stehst direkt neben der Box.",
+   "chips": [
+    "Gefahr: sehr hoch",
+    "Ab 20 Uhr"
+   ],
+   "size": 84,
+   "top": 310
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "rot": 1.0,
+   "name": "Der Mitbewohner",
+   "text": "Er ist seit dem 1. raus und will nicht allein leiden. Das Original ist geladen. Er wartet.",
+   "chips": [
+    "Gefahr: hoch",
+    "Wohnt bei dir"
+   ],
+   "size": 84,
+   "top": 310
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "rot": -1.2,
+   "name": "Das Autoplay",
+   "text": "Dein Podcast ist zu Ende. Ab jetzt entscheidet der Algorithmus. Er kennt keine Gnade.",
+   "chips": [
+    "Gefahr: mittel",
+    "Kopfhörer drin"
+   ],
+   "size": 84,
+   "top": 310
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "rot": 1.8,
+   "name": "Die Heimfahrt",
+   "text": "Am 23. holen dich deine Eltern ab. Im Auto läuft Radio. Das Lied ist von 1984 und gibt nicht auf.",
+   "chips": [
+    "Gefahr: maximal",
+    "Kurz vor dem Ziel"
+   ],
+   "size": 84,
+   "top": 310
+  },
+  {
+   "type": "zettel",
+   "top": 390,
+   "left": 90,
+   "w": 860,
+   "rot": -1.2,
+   "size": 104,
+   "title": "Wer von euch<br>fliegt <span class=\"red\">zuerst?</span>",
+   "mute": "Schick das deiner WG. Wer zuerst raus ist, muss es zugeben."
+  }
+ ],
+ "caption": "Whamageddon läuft seit dem 1. Dezember: Wer „Last Christmas“ hört, ist raus. Fünf Fallen, in die jeder tappt. Wer von euch fliegt zuerst?\n\n#whamageddon #lastchristmas #weihnachten #wg #advent",
+ "tiktok_title": "Whamageddon: Bist du noch drin? 5 Fallen bis Heiligabend",
+ "alts": [
+  "Zettel auf schwarzem Filz: Bist du bei Whamageddon noch drin? Wer Last Christmas von Wham! hört, ist raus.",
+  "Zettel mit drei Regeln: Vom 1. bis 24. Dezember Last Christmas nicht hören, nur das Original zählt, wer es hört, ist raus.",
+  "Tippschein Falle 01: Der Supermarkt, an der Kasse läuft das Original.",
+  "Tippschein Falle 02: Die Weihnachtsfeier, jemand hat die Playlist gemacht.",
+  "Tippschein Falle 03: Der Mitbewohner, der schon raus ist und das Original an der Box bereithält.",
+  "Tippschein Falle 04: Das Autoplay nach dem Podcast.",
+  "Tippschein Falle 05: Die Heimfahrt mit den Eltern und dem Radio.",
+  "Zettel: Wer von euch fliegt zuerst? Schick das deiner WG."
+ ]
+}
