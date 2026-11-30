@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-01",
+ "slot": "13",
+ "kind": "parallel",
+ "format": "liste",
+ "bg": "schwarz",
+ "header_right": "Spieleabend",
+ "footer": [
+  4
+ ],
+ "werbung": true,
+ "status": "geplant",
+ "slides": [
+  {
+   "type": "zettel",
+   "top": 170,
+   "rot": -2,
+   "title": "5 Spiele für die<br><span class=\"red\">WG-Weihnachts-<br>feier.</span>",
+   "text": "Ohne Vorbereitung. Ab 4 Leuten.<br>Speicher dir das für die Feier."
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "rot": 1.4,
+   "name": "Schrottwichteln",
+   "text": "Jeder bringt ein verpacktes Geschenk mit. Gewürfelt wird, wer tauschen oder klauen darf. Das schlimmste Geschenk wird zur Legende.",
+   "chips": [
+    "Ab 4 Leuten",
+    "Würfel"
+   ]
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "rot": -1.6,
+   "name": "Werwolf",
+   "text": "Ein Dorf, ein paar Werwölfe, viel Misstrauen. Nachts wird gemordet, tagsüber diskutiert. Hier lernst du, wer gut lügen kann.",
+   "chips": [
+    "Ab 8 Leuten",
+    "Kartenspiel"
+   ]
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "rot": 1.0,
+   "name": "Duell",
+   "text": "Jede Runde: Zwei Namen. Ein Minigame. Alle tippen. Wer richtig liegt, räumt ab. So wird aus jedem Duell ein Showdown.",
+   "chips": [
+    "3 bis 10 Leute",
+    "Ein Handy"
+   ]
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "rot": -1.2,
+   "name": "Wer bin ich?",
+   "text": "Jeder bekommt einen Zettel mit einer Person an die Stirn und muss sie mit Ja-oder-Nein-Fragen erraten.",
+   "chips": [
+    "Ab 3 Leuten",
+    "Zettel und Stift"
+   ]
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "rot": 1.6,
+   "name": "Codenames",
+   "text": "Zwei Teams, ein Raster aus Wörtern. Ein Hinweis pro Runde muss reichen, damit dein Team die richtigen findet.",
+   "chips": [
+    "Ab 4 Leuten",
+    "Kartenspiel"
+   ]
+  },
+  {
+   "type": "zettel",
+   "top": 220,
+   "left": 90,
+   "w": 860,
+   "rot": -1.5,
+   "title": "Welches spielt<br>ihr <span class=\"red\">zuerst?</span>",
+   "size": 104,
+   "mute": "Schreib es in die Kommentare. Und schick das dem, der die Feier organisiert."
+  }
+ ],
+ "caption": "5 Spiele für die WG-Weihnachtsfeier, ohne Vorbereitung. Welches spielt ihr zuerst?\n\nWerbung: Duell (Platz 3) ist unsere eigene App.\n\n#spieleabend #weihnachtsfeier #wg #partyspiele #spieleideen",
+ "alts": [
+  "5 Spiele für die WG-Weihnachtsfeier",
+  "Platz 1: Schrottwichteln",
+  "Platz 2: Werwolf",
+  "Platz 3: Duell",
+  "Platz 4: Wer bin ich?",
+  "Platz 5: Codenames",
+  "Welches spielt ihr zuerst?"
+ ]
+}

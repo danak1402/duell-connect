@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-02",
+ "slot": "18",
+ "kind": "advent",
+ "day": 2,
+ "bg": "rot",
+ "footer": "all",
+ "status": "geplant",
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Zeitstrahl",
+   "menge_label": "Ereignisse",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deiner Reihenfolge an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Ereignisse an der richtigen Stelle hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "four_cards",
+   "title": "Was kam zuerst?",
+   "items": [
+    [
+     "A",
+     "„Breaking Bad“ startet"
+    ],
+    [
+     "B",
+     "„Die Simpsons“ starten als Serie"
+    ],
+    [
+     "C",
+     "„Stranger Things“ startet"
+    ],
+    [
+     "D",
+     "„Friends“ startet"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "B  Die Simpsons starten als Serie",
+     1989
+    ],
+    [
+     "D  Friends startet",
+     1994
+    ],
+    [
+     "A  Breaking Bad startet",
+     2008
+    ],
+    [
+     "C  Stranger Things startet",
+     2016
+    ]
+   ],
+   "note": "Richtig: B D A C<br>Mehr richtige Plätze? Türchen geholt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Höher oder tiefer",
+   "teaser": "Was ist größer, höher oder schwerer?"
+  }
+ ],
+ "caption": "Türchen 02 von 24. Vier Serienstarts, eine Reihenfolge. Schick deinem Duellpartner deine Reihenfolge, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #zeitstrahl #serien #quiz #freunde",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 02, Spiel Zeitstrahl",
+  "Regeln für Türchen 02",
+  "Was kam zuerst? A: „Breaking Bad“ startet, B: „Die Simpsons“ starten als Serie, C: „Stranger Things“ startet, D: „Friends“ startet",
+  "Auflösung: B Die Simpsons 1989, D Friends 1994, A Breaking Bad 2008, C Stranger Things 2016",
+  "Morgen: Türchen 03, Höher oder tiefer"
+ ]
+}

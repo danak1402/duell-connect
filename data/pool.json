@@ -1,0 +1,4305 @@
+{
+ "schaetzfrage": [
+  {
+   "frage": "Wie hoch ist der Eiffelturm (in Metern, mit Antennen)?",
+   "antwort": 330,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie lang ist der Rhein (in km)?",
+   "antwort": 1233,
+   "einheit": "km"
+  },
+  {
+   "frage": "In welchem Jahr wurde Coca-Cola erfunden?",
+   "antwort": 1886,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Staaten sind Mitglied der Vereinten Nationen?",
+   "antwort": 193,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie hoch ist die Zugspitze (in Metern)?",
+   "antwort": 2962,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie viele Tasten hat ein Klavier?",
+   "antwort": 88,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie alt wurde Goethe?",
+   "antwort": 82,
+   "einheit": "Jahre"
+  },
+  {
+   "frage": "In welchem Jahr kam das erste iPhone auf den Markt?",
+   "antwort": 2007,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Zähne hat ein Erwachsener inklusive Weisheitszähnen?",
+   "antwort": 32,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie lang ist ein Marathon (in Metern)?",
+   "antwort": 42195,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie hoch ist der Burj Khalifa (in Metern)?",
+   "antwort": 828,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie tief ist der Marianengraben an der tiefsten Stelle (in Metern, ca.)?",
+   "antwort": 11000,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie viele Einwohner hat Deutschland (in Millionen, ca.)?",
+   "antwort": 84,
+   "einheit": "Mio."
+  },
+  {
+   "frage": "Wie viele Kilometer sind es Luftlinie von Frankfurt nach Berlin (ca.)?",
+   "antwort": 424,
+   "einheit": "km"
+  },
+  {
+   "frage": "In welchem Jahr wurde Eintracht Frankfurt Deutscher Meister?",
+   "antwort": 1959,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie hoch ist der Kölner Dom (in Metern)?",
+   "antwort": 157,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie viele Stufen führen im Kölner Dom auf die Aussichtsplattform?",
+   "antwort": 533,
+   "einheit": "Stufen"
+  },
+  {
+   "frage": "Wie hoch ist der Frankfurter Fernsehturm „Ginnheimer Spargel“ (in Metern, ca.)?",
+   "antwort": 338,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie lang ist die Chinesische Mauer mit allen Abschnitten (in km, Vermessung 2012)?",
+   "antwort": 21196,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie viele Länder grenzen an Deutschland?",
+   "antwort": 9,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie hoch ist der Mount Everest (in Metern)?",
+   "antwort": 8849,
+   "einheit": "m"
+  },
+  {
+   "frage": "Wie lang ist der Äquator (in km, ca.)?",
+   "antwort": 40075,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie weit ist der Mond im Schnitt von der Erde entfernt (in km, ca.)?",
+   "antwort": 384400,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie heiß ist die Oberfläche der Sonne (in °C, ca.)?",
+   "antwort": 5500,
+   "einheit": "°C"
+  },
+  {
+   "frage": "Wie viele Minuten braucht das Licht von der Sonne zur Erde (ca.)?",
+   "antwort": 8,
+   "einheit": "Min."
+  },
+  {
+   "frage": "In welchem Jahr wurde der Eiffelturm eröffnet?",
+   "antwort": 1889,
+   "einheit": ""
+  },
+  {
+   "frage": "In welchem Jahr erschien der erste „Harry Potter“-Band im Original?",
+   "antwort": 1997,
+   "einheit": ""
+  },
+  {
+   "frage": "In welchem Jahr wurde Mozart geboren?",
+   "antwort": 1756,
+   "einheit": ""
+  },
+  {
+   "frage": "In welchem Jahr starb Elvis Presley?",
+   "antwort": 1977,
+   "einheit": ""
+  },
+  {
+   "frage": "In welchem Jahr wurde Angela Merkel Bundeskanzlerin?",
+   "antwort": 2005,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Folgen hat die Serie „Friends“ insgesamt?",
+   "antwort": 236,
+   "einheit": "Folgen"
+  },
+  {
+   "frage": "Wie viele Minuten dauert der Film „Titanic“ (1997, ca.)?",
+   "antwort": 194,
+   "einheit": "Min."
+  },
+  {
+   "frage": "Wie viele Zuschauer passen in den Dortmunder Signal Iduna Park (ca.)?",
+   "antwort": 81000,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie lang ist die A7, die längste deutsche Autobahn (in km, ca.)?",
+   "antwort": 960,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt (ca.)?",
+   "antwort": 71,
+   "einheit": "%"
+  },
+  {
+   "frage": "Wie viele Länder gibt es in Afrika?",
+   "antwort": 54,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Inseln hat Indonesien (ca.)?",
+   "antwort": 17000,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Sprachen werden weltweit gesprochen (ca.)?",
+   "antwort": 7000,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie weit ist es Luftlinie von Frankfurt nach New York (in km, ca.)?",
+   "antwort": 6200,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie alt wurde Queen Elizabeth II.?",
+   "antwort": 96,
+   "einheit": "Jahre"
+  },
+  {
+   "frage": "Wie viele Haare hat ein Mensch auf dem Kopf (ca.)?",
+   "antwort": 100000,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Knochen hat ein neugeborenes Baby (ca.)?",
+   "antwort": 300,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Sterne sind auf der Flagge der USA?",
+   "antwort": 50,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Kilometer ist der Bodensee lang (ca.)?",
+   "antwort": 63,
+   "einheit": "km"
+  },
+  {
+   "frage": "In welchem Jahr wurde Facebook gegründet?",
+   "antwort": 2004,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Schläge pro Minute macht ein Ruhepuls bei Erwachsenen im Schnitt (ca.)?",
+   "antwort": 70,
+   "einheit": ""
+  },
+  {
+   "frage": "Wie viele Einwohner hat Berlin (in Millionen, ca.)?",
+   "antwort": 3.8,
+   "einheit": "Mio."
+  },
+  {
+   "frage": "Wie lang ist die Elbe (in km, ca.)?",
+   "antwort": 1094,
+   "einheit": "km"
+  },
+  {
+   "frage": "Wie viele Tore gab es beim WM-Halbfinale Brasilien gegen Deutschland 2014 insgesamt?",
+   "antwort": 8,
+   "einheit": "Tore"
+  },
+  {
+   "frage": "In welchem Jahr fand das erste Oktoberfest statt?",
+   "antwort": 1810,
+   "einheit": ""
+  }
+ ],
+ "wissensfrage": [
+  {
+   "frage": "Wie viele Bundesländer hat Deutschland?",
+   "antwort": "16"
+  },
+  {
+   "frage": "Welches Element hat das chemische Symbol „Fe“?",
+   "antwort": "Eisen"
+  },
+  {
+   "frage": "In welchem Jahr fiel die Berliner Mauer?",
+   "antwort": "1989"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Australien?",
+   "antwort": "Canberra"
+  },
+  {
+   "frage": "Welcher ist der größte Planet unseres Sonnensystems?",
+   "antwort": "Jupiter"
+  },
+  {
+   "frage": "Wer malte die „Mona Lisa“?",
+   "antwort": "Leonardo da Vinci"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Kanada?",
+   "antwort": "Ottawa"
+  },
+  {
+   "frage": "Welches ist das größte Organ des Menschen?",
+   "antwort": "Die Haut"
+  },
+  {
+   "frage": "Wie heißt der höchste Berg Deutschlands?",
+   "antwort": "Zugspitze"
+  },
+  {
+   "frage": "Wie viele Länder sind Mitglied der EU?",
+   "antwort": "27"
+  },
+  {
+   "frage": "Welches ist das schnellste Landtier?",
+   "antwort": "Gepard"
+  },
+  {
+   "frage": "In welcher Stadt steht das Kolosseum?",
+   "antwort": "Rom"
+  },
+  {
+   "frage": "Wie viele Herzen hat ein Oktopus?",
+   "antwort": "3"
+  },
+  {
+   "frage": "Wer schrieb „Faust“?",
+   "antwort": "Johann Wolfgang von Goethe"
+  },
+  {
+   "frage": "Welche Währung hat Japan?",
+   "antwort": "Yen"
+  },
+  {
+   "frage": "Wie viele Minuten hat ein Tag?",
+   "antwort": "1.440"
+  },
+  {
+   "frage": "Wie viele Knochen hat ein erwachsener Mensch?",
+   "antwort": "206"
+  },
+  {
+   "frage": "Welches Gas nehmen Pflanzen bei der Fotosynthese auf?",
+   "antwort": "Kohlendioxid (CO₂)"
+  },
+  {
+   "frage": "Auf welchem Kontinent liegt Ägypten?",
+   "antwort": "Afrika"
+  },
+  {
+   "frage": "Wie viele Saiten hat eine normale Gitarre?",
+   "antwort": "6"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt der Türkei?",
+   "antwort": "Ankara"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Brasilien?",
+   "antwort": "Brasília"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Neuseeland?",
+   "antwort": "Wellington"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Marokko?",
+   "antwort": "Rabat"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Vietnam?",
+   "antwort": "Hanoi"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt von Ungarn?",
+   "antwort": "Budapest"
+  },
+  {
+   "frage": "Wie heißt die Hauptstadt der Schweiz?",
+   "antwort": "Bern"
+  },
+  {
+   "frage": "Welches chemische Symbol hat Gold?",
+   "antwort": "Au"
+  },
+  {
+   "frage": "Welches chemische Symbol hat Silber?",
+   "antwort": "Ag"
+  },
+  {
+   "frage": "Wofür steht das „O“ in H₂O?",
+   "antwort": "Sauerstoff"
+  },
+  {
+   "frage": "Bei wie viel Grad Celsius siedet Wasser auf Meereshöhe?",
+   "antwort": "100 °C"
+  },
+  {
+   "frage": "Welcher Planet wird „der Rote Planet“ genannt?",
+   "antwort": "Mars"
+  },
+  {
+   "frage": "Wie viele Planeten hat unser Sonnensystem?",
+   "antwort": "8"
+  },
+  {
+   "frage": "Welcher Stern ist der Erde am nächsten?",
+   "antwort": "Die Sonne"
+  },
+  {
+   "frage": "Welcher ist der kleinste Planet unseres Sonnensystems?",
+   "antwort": "Merkur"
+  },
+  {
+   "frage": "Wer entwickelte die Relativitätstheorie?",
+   "antwort": "Albert Einstein"
+  },
+  {
+   "frage": "Wer komponierte die „Ode an die Freude“ (9. Sinfonie)?",
+   "antwort": "Ludwig van Beethoven"
+  },
+  {
+   "frage": "Wer schrieb „Romeo und Julia“?",
+   "antwort": "William Shakespeare"
+  },
+  {
+   "frage": "Wer malte „Die Sternennacht“?",
+   "antwort": "Vincent van Gogh"
+  },
+  {
+   "frage": "In welcher Stadt steht die Freiheitsstatue?",
+   "antwort": "New York"
+  },
+  {
+   "frage": "Welches Land schenkte den USA die Freiheitsstatue?",
+   "antwort": "Frankreich"
+  },
+  {
+   "frage": "In welchem Land liegt Machu Picchu?",
+   "antwort": "Peru"
+  },
+  {
+   "frage": "Welcher ist der größte Ozean der Erde?",
+   "antwort": "Pazifik"
+  },
+  {
+   "frage": "Welches ist das flächenmäßig größte Land der Welt?",
+   "antwort": "Russland"
+  },
+  {
+   "frage": "Welches Land hat die meisten Einwohner der Welt?",
+   "antwort": "Indien"
+  },
+  {
+   "frage": "Welches Land hat die Form eines Stiefels?",
+   "antwort": "Italien"
+  },
+  {
+   "frage": "Wie viele Spieler eines Teams stehen beim Basketball auf dem Feld?",
+   "antwort": "5"
+  },
+  {
+   "frage": "Wie viele Ringe hat die olympische Flagge?",
+   "antwort": "5"
+  },
+  {
+   "frage": "Wie oft wurden die deutschen Männer Fußball-Weltmeister?",
+   "antwort": "4-mal"
+  },
+  {
+   "frage": "In welchem Land fand die Fußball-WM 2006 statt?",
+   "antwort": "Deutschland"
+  },
+  {
+   "frage": "Welches Land wurde 2022 Fußball-Weltmeister?",
+   "antwort": "Argentinien"
+  },
+  {
+   "frage": "Wie viele Felder hat ein Schachbrett?",
+   "antwort": "64"
+  },
+  {
+   "frage": "Wie viele Augen hat ein normaler Würfel insgesamt?",
+   "antwort": "21"
+  },
+  {
+   "frage": "Welche Farbe hat die „Black Box“ im Flugzeug?",
+   "antwort": "Orange"
+  },
+  {
+   "frage": "Welches ist das größte Tier der Welt?",
+   "antwort": "Blauwal"
+  },
+  {
+   "frage": "Wie viele Beine hat eine Spinne?",
+   "antwort": "8"
+  },
+  {
+   "frage": "Wie viele Beine hat ein Insekt?",
+   "antwort": "6"
+  },
+  {
+   "frage": "Welches Säugetier kann richtig fliegen?",
+   "antwort": "Die Fledermaus"
+  },
+  {
+   "frage": "Wie nennt man ein männliches Schwein?",
+   "antwort": "Eber"
+  },
+  {
+   "frage": "Wie nennt man ein Pferdejunges?",
+   "antwort": "Fohlen"
+  },
+  {
+   "frage": "Was fressen Pandas hauptsächlich?",
+   "antwort": "Bambus"
+  },
+  {
+   "frage": "Welcher Vogel kann rückwärts fliegen?",
+   "antwort": "Kolibri"
+  },
+  {
+   "frage": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?",
+   "antwort": "Vitamin D"
+  },
+  {
+   "frage": "Wie viele Kammern hat das menschliche Herz?",
+   "antwort": "4"
+  },
+  {
+   "frage": "Welche Blutgruppe gilt als Universalspender?",
+   "antwort": "0 negativ"
+  },
+  {
+   "frage": "Wie heißt der längste Knochen des Menschen?",
+   "antwort": "Oberschenkelknochen"
+  },
+  {
+   "frage": "Wer erfand in Europa den Buchdruck mit beweglichen Lettern?",
+   "antwort": "Johannes Gutenberg"
+  },
+  {
+   "frage": "Wer war der erste Bundeskanzler der Bundesrepublik?",
+   "antwort": "Konrad Adenauer"
+  },
+  {
+   "frage": "In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?",
+   "antwort": "1949"
+  },
+  {
+   "frage": "Welche Stadt war vor Berlin Hauptstadt der Bundesrepublik?",
+   "antwort": "Bonn"
+  },
+  {
+   "frage": "Was feiert Deutschland am 3. Oktober?",
+   "antwort": "Tag der Deutschen Einheit"
+  },
+  {
+   "frage": "Wer betrat als erster Mensch den Mond?",
+   "antwort": "Neil Armstrong"
+  },
+  {
+   "frage": "In welchem Jahr begann der Zweite Weltkrieg?",
+   "antwort": "1939"
+  },
+  {
+   "frage": "Wie heißt die Landeshauptstadt von Hessen?",
+   "antwort": "Wiesbaden"
+  },
+  {
+   "frage": "Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?",
+   "antwort": "Düsseldorf"
+  },
+  {
+   "frage": "Wie heißt die Landeshauptstadt von Sachsen?",
+   "antwort": "Dresden"
+  },
+  {
+   "frage": "Wie heißt die Landeshauptstadt von Niedersachsen?",
+   "antwort": "Hannover"
+  },
+  {
+   "frage": "Wie heißt die Landeshauptstadt von Rheinland-Pfalz?",
+   "antwort": "Mainz"
+  },
+  {
+   "frage": "Welches ist das kleinste Bundesland?",
+   "antwort": "Bremen"
+  },
+  {
+   "frage": "Welches ist das flächenmäßig größte Bundesland?",
+   "antwort": "Bayern"
+  },
+  {
+   "frage": "Welcher Fluss fließt durch Köln?",
+   "antwort": "Rhein"
+  },
+  {
+   "frage": "Welches ist die größte Insel Deutschlands?",
+   "antwort": "Rügen"
+  },
+  {
+   "frage": "Welches ist der größte See, der komplett in Deutschland liegt?",
+   "antwort": "Müritz"
+  },
+  {
+   "frage": "Welche Sprache spricht man in Brasilien?",
+   "antwort": "Portugiesisch"
+  },
+  {
+   "frage": "Wie viele Landessprachen hat die Schweiz?",
+   "antwort": "4"
+  },
+  {
+   "frage": "Wofür steht „www“?",
+   "antwort": "World Wide Web"
+  },
+  {
+   "frage": "Wofür steht „PDF“?",
+   "antwort": "Portable Document Format"
+  },
+  {
+   "frage": "Wie hieß Google ursprünglich?",
+   "antwort": "BackRub"
+  },
+  {
+   "frage": "Wer gründete Microsoft zusammen mit Paul Allen?",
+   "antwort": "Bill Gates"
+  },
+  {
+   "frage": "Aus welcher Pflanze wird Tequila hergestellt?",
+   "antwort": "Agave"
+  },
+  {
+   "frage": "Aus welchem Land stammt Sushi?",
+   "antwort": "Japan"
+  },
+  {
+   "frage": "Was ist die Hauptzutat von Guacamole?",
+   "antwort": "Avocado"
+  },
+  {
+   "frage": "Welche Nuss steckt in Nutella?",
+   "antwort": "Haselnuss"
+  },
+  {
+   "frage": "Aus welchem Obst wird Calvados gebrannt?",
+   "antwort": "Äpfel"
+  },
+  {
+   "frage": "Woraus wird Tofu hergestellt?",
+   "antwort": "Sojabohnen"
+  },
+  {
+   "frage": "Welches EU-Land hat die meisten Einwohner?",
+   "antwort": "Deutschland"
+  },
+  {
+   "frage": "Wie viele Tage hat ein Schaltjahr?",
+   "antwort": "366"
+  },
+  {
+   "frage": "Wie viele Nullen hat eine Million?",
+   "antwort": "6"
+  },
+  {
+   "frage": "Was ist die Wurzel aus 144?",
+   "antwort": "12"
+  },
+  {
+   "frage": "Wie viel Grad hat ein Vollkreis?",
+   "antwort": "360"
+  },
+  {
+   "frage": "Welche Zahl steht für das römische „L“?",
+   "antwort": "50"
+  },
+  {
+   "frage": "Welche Zahl steht für das römische „M“?",
+   "antwort": "1.000"
+  },
+  {
+   "frage": "Wie lautet die Zahl Pi auf zwei Nachkommastellen?",
+   "antwort": "3,14"
+  },
+  {
+   "frage": "Welcher berühmte Komponist wurde in Salzburg geboren?",
+   "antwort": "Wolfgang Amadeus Mozart"
+  },
+  {
+   "frage": "Welche Band sang „Yellow Submarine“?",
+   "antwort": "The Beatles"
+  },
+  {
+   "frage": "Aus welchem Land kommt die Band ABBA?",
+   "antwort": "Schweden"
+  },
+  {
+   "frage": "Wer schrieb die „Harry Potter“-Bücher?",
+   "antwort": "J. K. Rowling"
+  },
+  {
+   "frage": "Wie heißt der Zauberer mit dem grauen Mantel in „Der Herr der Ringe“?",
+   "antwort": "Gandalf"
+  },
+  {
+   "frage": "Wie heißt der Assistent von Sherlock Holmes?",
+   "antwort": "Dr. Watson"
+  },
+  {
+   "frage": "Wie hieß das Stadion von Eintracht Frankfurt ursprünglich?",
+   "antwort": "Waldstadion"
+  },
+  {
+   "frage": "Wie viele Löcher hat ein normaler Golfplatz?",
+   "antwort": "18"
+  },
+  {
+   "frage": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+   "antwort": "90"
+  },
+  {
+   "frage": "Welches Land hat die meisten Einwohner in Afrika?",
+   "antwort": "Nigeria"
+  },
+  {
+   "frage": "Welches Tier ist das Wappentier Deutschlands?",
+   "antwort": "Der Adler"
+  },
+  {
+   "frage": "Welches Gewürz ist das teuerste der Welt?",
+   "antwort": "Safran"
+  },
+  {
+   "frage": "Wie heißt der Erfinder des ersten Automobils mit Benzinmotor (1886)?",
+   "antwort": "Carl Benz"
+  },
+  {
+   "frage": "Welches Metall ist bei Raumtemperatur flüssig?",
+   "antwort": "Quecksilber"
+  }
+ ],
+ "zeitstrahl_sets": [
+  [
+   {
+    "ereignis": "Mondlandung",
+    "jahr": 1969
+   },
+   {
+    "ereignis": "Mauerfall",
+    "jahr": 1989
+   },
+   {
+    "ereignis": "Erstes iPhone",
+    "jahr": 2007
+   },
+   {
+    "ereignis": "Deutschland wird in Brasilien Weltmeister",
+    "jahr": 2014
+   }
+  ],
+  [
+   {
+    "ereignis": "Titanic sinkt",
+    "jahr": 1912
+   },
+   {
+    "ereignis": "Erste Fußball-WM",
+    "jahr": 1930
+   },
+   {
+    "ereignis": "Erster Mensch im All (Gagarin)",
+    "jahr": 1961
+   },
+   {
+    "ereignis": "Tschernobyl-Unglück",
+    "jahr": 1986
+   }
+  ],
+  [
+   {
+    "ereignis": "Google wird gegründet",
+    "jahr": 1998
+   },
+   {
+    "ereignis": "Der Euro wird Bargeld",
+    "jahr": 2002
+   },
+   {
+    "ereignis": "Facebook startet",
+    "jahr": 2004
+   },
+   {
+    "ereignis": "WhatsApp startet",
+    "jahr": 2009
+   }
+  ],
+  [
+   {
+    "ereignis": "Konstantinopel wird osmanisch",
+    "jahr": 1453
+   },
+   {
+    "ereignis": "Kolumbus erreicht Amerika",
+    "jahr": 1492
+   },
+   {
+    "ereignis": "Luthers 95 Thesen",
+    "jahr": 1517
+   },
+   {
+    "ereignis": "Französische Revolution",
+    "jahr": 1789
+   }
+  ],
+  [
+   {
+    "ereignis": "Erstes Auto von Carl Benz",
+    "jahr": 1886
+   },
+   {
+    "ereignis": "Erster Motorflug der Brüder Wright",
+    "jahr": 1903
+   },
+   {
+    "ereignis": "Erster Tonfilm „Der Jazzsänger“",
+    "jahr": 1927
+   },
+   {
+    "ereignis": "Erstbesteigung des Mount Everest",
+    "jahr": 1953
+   }
+  ],
+  [
+   {
+    "ereignis": "Erste Sendung „Wetten, dass..?“",
+    "jahr": 1981
+   },
+   {
+    "ereignis": "Deutsche Wiedervereinigung",
+    "jahr": 1990
+   },
+   {
+    "ereignis": "Anschläge vom 11. September",
+    "jahr": 2001
+   },
+   {
+    "ereignis": "Erster Corona-Lockdown in Deutschland",
+    "jahr": 2020
+   }
+  ],
+  [
+   {
+    "ereignis": "Erstes Oktoberfest",
+    "jahr": 1810
+   },
+   {
+    "ereignis": "Gründung des Deutschen Kaiserreichs",
+    "jahr": 1871
+   },
+   {
+    "ereignis": "Ende des Ersten Weltkriegs",
+    "jahr": 1918
+   },
+   {
+    "ereignis": "Gründung der Bundesrepublik",
+    "jahr": 1949
+   }
+  ],
+  [
+   {
+    "ereignis": "Erster „Harry Potter“-Band erscheint",
+    "jahr": 1997
+   },
+   {
+    "ereignis": "Erster „Herr der Ringe“-Film im Kino",
+    "jahr": 2001
+   },
+   {
+    "ereignis": "„Avatar“ kommt ins Kino",
+    "jahr": 2009
+   },
+   {
+    "ereignis": "„Game of Thrones“ startet",
+    "jahr": 2011
+   }
+  ],
+  [
+   {
+    "ereignis": "Beatles-Single „Love Me Do“",
+    "jahr": 1962
+   },
+   {
+    "ereignis": "Woodstock-Festival",
+    "jahr": 1969
+   },
+   {
+    "ereignis": "Michael Jacksons „Thriller“",
+    "jahr": 1982
+   },
+   {
+    "ereignis": "Nirvanas „Nevermind“",
+    "jahr": 1991
+   }
+  ],
+  [
+   {
+    "ereignis": "„Wunder von Bern“",
+    "jahr": 1954
+   },
+   {
+    "ereignis": "Erste Bundesliga-Saison",
+    "jahr": 1963
+   },
+   {
+    "ereignis": "Deutschland wird in Italien Weltmeister",
+    "jahr": 1990
+   },
+   {
+    "ereignis": "Deutschland wird in England Europameister",
+    "jahr": 1996
+   }
+  ],
+  [
+   {
+    "ereignis": "Bell meldet das Telefon zum Patent an",
+    "jahr": 1876
+   },
+   {
+    "ereignis": "Röntgenstrahlen werden entdeckt",
+    "jahr": 1895
+   },
+   {
+    "ereignis": "Penicillin wird entdeckt",
+    "jahr": 1928
+   },
+   {
+    "ereignis": "DNA-Doppelhelix wird entschlüsselt",
+    "jahr": 1953
+   }
+  ],
+  [
+   {
+    "ereignis": "Game Boy erscheint",
+    "jahr": 1989
+   },
+   {
+    "ereignis": "Erste PlayStation erscheint",
+    "jahr": 1994
+   },
+   {
+    "ereignis": "Nintendo Wii erscheint",
+    "jahr": 2006
+   },
+   {
+    "ereignis": "„Pokémon Go“ erscheint",
+    "jahr": 2016
+   }
+  ],
+  [
+   {
+    "ereignis": "YouTube startet",
+    "jahr": 2005
+   },
+   {
+    "ereignis": "Twitter startet",
+    "jahr": 2006
+   },
+   {
+    "ereignis": "Instagram startet",
+    "jahr": 2010
+   },
+   {
+    "ereignis": "Snapchat startet",
+    "jahr": 2011
+   }
+  ],
+  [
+   {
+    "ereignis": "Erste „Tagesschau“",
+    "jahr": 1952
+   },
+   {
+    "ereignis": "Bau der Berliner Mauer",
+    "jahr": 1961
+   },
+   {
+    "ereignis": "Ölkrise",
+    "jahr": 1973
+   },
+   {
+    "ereignis": "Mauerfall",
+    "jahr": 1989
+   }
+  ],
+  [
+   {
+    "ereignis": "Napoleon krönt sich zum Kaiser",
+    "jahr": 1804
+   },
+   {
+    "ereignis": "Märzrevolution in Deutschland",
+    "jahr": 1848
+   },
+   {
+    "ereignis": "Ende des US-Bürgerkriegs",
+    "jahr": 1865
+   },
+   {
+    "ereignis": "Eiffelturm wird eröffnet",
+    "jahr": 1889
+   }
+  ],
+  [
+   {
+    "ereignis": "Caesar wird ermordet",
+    "jahr": -44
+   },
+   {
+    "ereignis": "Varusschlacht",
+    "jahr": 9
+   },
+   {
+    "ereignis": "Vesuv verschüttet Pompeji",
+    "jahr": 79
+   },
+   {
+    "ereignis": "Karl der Große wird Kaiser",
+    "jahr": 800
+   }
+  ],
+  [
+   {
+    "ereignis": "Erste Champions-League-Saison",
+    "jahr": 1992
+   },
+   {
+    "ereignis": "Der Euro wird Buchgeld",
+    "jahr": 1999
+   },
+   {
+    "ereignis": "Bayern München holt das erste Triple",
+    "jahr": 2013
+   },
+   {
+    "ereignis": "Leicester City wird englischer Meister",
+    "jahr": 2016
+   }
+  ],
+  [
+   {
+    "ereignis": "Goethe wird geboren",
+    "jahr": 1749
+   },
+   {
+    "ereignis": "Mozart wird geboren",
+    "jahr": 1756
+   },
+   {
+    "ereignis": "Beethoven wird geboren",
+    "jahr": 1770
+   },
+   {
+    "ereignis": "Einstein wird geboren",
+    "jahr": 1879
+   }
+  ],
+  [
+   {
+    "ereignis": "Sputnik, der erste Satellit",
+    "jahr": 1957
+   },
+   {
+    "ereignis": "Erste Mondlandung",
+    "jahr": 1969
+   },
+   {
+    "ereignis": "Challenger-Unglück",
+    "jahr": 1986
+   },
+   {
+    "ereignis": "Erstes Modul der ISS im All",
+    "jahr": 1998
+   }
+  ],
+  [
+   {
+    "ereignis": "„Die Simpsons“ starten als Serie",
+    "jahr": 1989
+   },
+   {
+    "ereignis": "„Friends“ startet",
+    "jahr": 1994
+   },
+   {
+    "ereignis": "„Breaking Bad“ startet",
+    "jahr": 2008
+   },
+   {
+    "ereignis": "„Stranger Things“ startet",
+    "jahr": 2016
+   }
+  ],
+  [
+   {
+    "ereignis": "„Star Wars“ kommt ins Kino",
+    "jahr": 1977
+   },
+   {
+    "ereignis": "„E.T.“ kommt ins Kino",
+    "jahr": 1982
+   },
+   {
+    "ereignis": "„Jurassic Park“ kommt ins Kino",
+    "jahr": 1993
+   },
+   {
+    "ereignis": "„Titanic“ kommt ins Kino",
+    "jahr": 1997
+   }
+  ],
+  [
+   {
+    "ereignis": "Erste Olympische Spiele der Neuzeit",
+    "jahr": 1896
+   },
+   {
+    "ereignis": "Erste Tour de France",
+    "jahr": 1903
+   },
+   {
+    "ereignis": "Erste Formel-1-Weltmeisterschaft",
+    "jahr": 1950
+   },
+   {
+    "ereignis": "Erster Super Bowl",
+    "jahr": 1967
+   }
+  ],
+  [
+   {
+    "ereignis": "Brexit-Referendum",
+    "jahr": 2016
+   },
+   {
+    "ereignis": "Donald Trump wird erstmals US-Präsident",
+    "jahr": 2017
+   },
+   {
+    "ereignis": "WHO erklärt Corona zur Pandemie",
+    "jahr": 2020
+   },
+   {
+    "ereignis": "Russland greift die gesamte Ukraine an",
+    "jahr": 2022
+   }
+  ]
+ ],
+ "zeitstrahl_einzeln": [
+  {
+   "ereignis": "Erster Weltkrieg beginnt",
+   "jahr": 1914
+  },
+  {
+   "ereignis": "Zweiter Weltkrieg beginnt",
+   "jahr": 1939
+  },
+  {
+   "ereignis": "Ende des Zweiten Weltkriegs",
+   "jahr": 1945
+  },
+  {
+   "ereignis": "Kubakrise",
+   "jahr": 1962
+  },
+  {
+   "ereignis": "Ermordung von John F. Kennedy",
+   "jahr": 1963
+  },
+  {
+   "ereignis": "Nelson Mandela wird Präsident Südafrikas",
+   "jahr": 1994
+  },
+  {
+   "ereignis": "Barack Obama wird US-Präsident",
+   "jahr": 2009
+  },
+  {
+   "ereignis": "Zerfall der Sowjetunion",
+   "jahr": 1991
+  },
+  {
+   "ereignis": "Großbritannien verlässt die EU",
+   "jahr": 2020
+  },
+  {
+   "ereignis": "Prinz William heiratet Kate",
+   "jahr": 2011
+  },
+  {
+   "ereignis": "Tod von Prinzessin Diana",
+   "jahr": 1997
+  },
+  {
+   "ereignis": "Queen Elizabeth II. stirbt",
+   "jahr": 2022
+  },
+  {
+   "ereignis": "Krönung von Charles III.",
+   "jahr": 2023
+  },
+  {
+   "ereignis": "Vertrag von Maastricht (Gründung der EU)",
+   "jahr": 1993
+  },
+  {
+   "ereignis": "Fußball-WM in Deutschland",
+   "jahr": 2006
+  },
+  {
+   "ereignis": "Olympische Spiele in München",
+   "jahr": 1972
+  },
+  {
+   "ereignis": "Erster „Tatort“ im Fernsehen",
+   "jahr": 1970
+  },
+  {
+   "ereignis": "Erste Folge „Sesamstraße“ in den USA",
+   "jahr": 1969
+  },
+  {
+   "ereignis": "Erste Folge „Lindenstraße“",
+   "jahr": 1985
+  },
+  {
+   "ereignis": "Das ZDF geht auf Sendung",
+   "jahr": 1963
+  },
+  {
+   "ereignis": "Erste Webseite geht online",
+   "jahr": 1991
+  },
+  {
+   "ereignis": "Der iPod erscheint",
+   "jahr": 2001
+  },
+  {
+   "ereignis": "Das iPad erscheint",
+   "jahr": 2010
+  },
+  {
+   "ereignis": "ChatGPT wird veröffentlicht",
+   "jahr": 2022
+  },
+  {
+   "ereignis": "Bitcoin entsteht",
+   "jahr": 2009
+  },
+  {
+   "ereignis": "NES-Konsole erscheint in Japan (Famicom)",
+   "jahr": 1983
+  },
+  {
+   "ereignis": "„Minecraft“ erscheint offiziell",
+   "jahr": 2011
+  },
+  {
+   "ereignis": "„Fortnite“ erscheint",
+   "jahr": 2017
+  },
+  {
+   "ereignis": "Netflix startet Streaming",
+   "jahr": 2007
+  },
+  {
+   "ereignis": "Spotify startet",
+   "jahr": 2008
+  },
+  {
+   "ereignis": "Elvis veröffentlicht seine erste Single",
+   "jahr": 1954
+  },
+  {
+   "ereignis": "Queen veröffentlicht „Bohemian Rhapsody“",
+   "jahr": 1975
+  },
+  {
+   "ereignis": "Live-Aid-Konzert",
+   "jahr": 1985
+  },
+  {
+   "ereignis": "ABBA gewinnt den ESC",
+   "jahr": 1974
+  },
+  {
+   "ereignis": "Lena gewinnt den ESC",
+   "jahr": 2010
+  },
+  {
+   "ereignis": "Nicole gewinnt den ESC mit „Ein bisschen Frieden“",
+   "jahr": 1982
+  },
+  {
+   "ereignis": "Erster Eurovision Song Contest",
+   "jahr": 1956
+  },
+  {
+   "ereignis": "Gründung von Eintracht Frankfurt",
+   "jahr": 1899
+  },
+  {
+   "ereignis": "Gründung von Borussia Dortmund",
+   "jahr": 1909
+  },
+  {
+   "ereignis": "Erste Olympische Winterspiele",
+   "jahr": 1924
+  },
+  {
+   "ereignis": "Jesse Owens gewinnt 4× Gold in Berlin",
+   "jahr": 1936
+  },
+  {
+   "ereignis": "Erste Meile unter 4 Minuten (Roger Bannister)",
+   "jahr": 1954
+  },
+  {
+   "ereignis": "Usain Bolt läuft 9,58 s",
+   "jahr": 2009
+  },
+  {
+   "ereignis": "Michael Phelps gewinnt 8× Gold in Peking",
+   "jahr": 2008
+  },
+  {
+   "ereignis": "Boris Becker gewinnt erstmals Wimbledon",
+   "jahr": 1985
+  },
+  {
+   "ereignis": "Steffi Graf holt den „Golden Slam“",
+   "jahr": 1988
+  },
+  {
+   "ereignis": "Michael Schumacher wird erstmals Weltmeister",
+   "jahr": 1994
+  },
+  {
+   "ereignis": "Sebastian Vettel wird erstmals Weltmeister",
+   "jahr": 2010
+  },
+  {
+   "ereignis": "Deutsche Frauen werden erstmals Fußball-Weltmeister",
+   "jahr": 2003
+  },
+  {
+   "ereignis": "Fünfstellige Postleitzahlen in Deutschland",
+   "jahr": 1993
+  },
+  {
+   "ereignis": "Magellans Expedition beendet die erste Weltumsegelung",
+   "jahr": 1522
+  },
+  {
+   "ereignis": "Galilei entdeckt die Jupitermonde",
+   "jahr": 1610
+  },
+  {
+   "ereignis": "US-Unabhängigkeitserklärung",
+   "jahr": 1776
+  },
+  {
+   "ereignis": "James Watt patentiert seine Dampfmaschine",
+   "jahr": 1769
+  },
+  {
+   "ereignis": "Erste deutsche Eisenbahn (Nürnberg–Fürth)",
+   "jahr": 1835
+  },
+  {
+   "ereignis": "Karl Drais erfindet die Laufmaschine",
+   "jahr": 1817
+  },
+  {
+   "ereignis": "Brandenburger Tor wird fertiggestellt",
+   "jahr": 1791
+  },
+  {
+   "ereignis": "Erster Nobelpreis wird verliehen",
+   "jahr": 1901
+  },
+  {
+   "ereignis": "Absturz des Luftschiffs Hindenburg",
+   "jahr": 1937
+  },
+  {
+   "ereignis": "Atombombe auf Hiroshima",
+   "jahr": 1945
+  },
+  {
+   "ereignis": "Reaktorunglück von Fukushima",
+   "jahr": 2011
+  },
+  {
+   "ereignis": "Klonschaf Dolly wird geboren",
+   "jahr": 1996
+  },
+  {
+   "ereignis": "Menschliches Genom entschlüsselt",
+   "jahr": 2003
+  },
+  {
+   "ereignis": "Mars-Rover Curiosity landet",
+   "jahr": 2012
+  },
+  {
+   "ereignis": "Erstes Foto eines Schwarzen Lochs",
+   "jahr": 2019
+  },
+  {
+   "ereignis": "James-Webb-Teleskop startet",
+   "jahr": 2021
+  },
+  {
+   "ereignis": "Pluto verliert den Planetenstatus",
+   "jahr": 2006
+  },
+  {
+   "ereignis": "Hubble-Teleskop startet",
+   "jahr": 1990
+  },
+  {
+   "ereignis": "Erster Weltraumtourist",
+   "jahr": 2001
+  },
+  {
+   "ereignis": "„Toy Story“ kommt ins Kino",
+   "jahr": 1995
+  },
+  {
+   "ereignis": "„Die Eiskönigin“ kommt ins Kino",
+   "jahr": 2013
+  },
+  {
+   "ereignis": "„Matrix“ kommt ins Kino",
+   "jahr": 1999
+  },
+  {
+   "ereignis": "„Der Pate“ kommt ins Kino",
+   "jahr": 1972
+  },
+  {
+   "ereignis": "„Der weiße Hai“ kommt ins Kino",
+   "jahr": 1975
+  },
+  {
+   "ereignis": "Deutschland wird Weltmeister in Rio",
+   "jahr": 2014
+  },
+  {
+   "ereignis": "Euro-Einführung als Buchgeld",
+   "jahr": 1999
+  },
+  {
+   "ereignis": "Mauerbau in Berlin",
+   "jahr": 1961
+  },
+  {
+   "ereignis": "Gründung der Vereinten Nationen",
+   "jahr": 1945
+  },
+  {
+   "ereignis": "Ende der DDR (Wiedervereinigung)",
+   "jahr": 1990
+  },
+  {
+   "ereignis": "Erstes Smartphone (IBM Simon)",
+   "jahr": 1994
+  }
+ ],
+ "hoeher_tiefer": [
+  {
+   "name": "Einwohner deutscher Städte",
+   "q": "Hat <b>{n}</b> mehr oder weniger Einwohner?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "fmt": "pop",
+   "gap": [
+    "ratio",
+    1.15
+   ],
+   "items": [
+    [
+     "Berlin",
+     "Stadtstaat",
+     3780000
+    ],
+    [
+     "Hamburg",
+     "Stadtstaat",
+     1910000
+    ],
+    [
+     "München",
+     "Bayern",
+     1510000
+    ],
+    [
+     "Köln",
+     "NRW",
+     1080000
+    ],
+    [
+     "Frankfurt am Main",
+     "Hessen",
+     775000
+    ],
+    [
+     "Stuttgart",
+     "Baden-Württemberg",
+     633000
+    ],
+    [
+     "Düsseldorf",
+     "NRW",
+     631000
+    ],
+    [
+     "Leipzig",
+     "Sachsen",
+     619000
+    ],
+    [
+     "Dortmund",
+     "NRW",
+     595000
+    ],
+    [
+     "Essen",
+     "NRW",
+     584000
+    ],
+    [
+     "Bremen",
+     "Stadtstaat",
+     577000
+    ],
+    [
+     "Dresden",
+     "Sachsen",
+     567000
+    ],
+    [
+     "Hannover",
+     "Niedersachsen",
+     548000
+    ],
+    [
+     "Nürnberg",
+     "Bayern",
+     527000
+    ],
+    [
+     "Duisburg",
+     "NRW",
+     503000
+    ],
+    [
+     "Bochum",
+     "NRW",
+     366000
+    ],
+    [
+     "Wuppertal",
+     "NRW",
+     359000
+    ],
+    [
+     "Bielefeld",
+     "NRW",
+     338000
+    ],
+    [
+     "Bonn",
+     "NRW",
+     336000
+    ],
+    [
+     "Münster",
+     "NRW",
+     320000
+    ],
+    [
+     "Mannheim",
+     "Baden-Württemberg",
+     316000
+    ],
+    [
+     "Karlsruhe",
+     "Baden-Württemberg",
+     308000
+    ],
+    [
+     "Augsburg",
+     "Bayern",
+     303000
+    ],
+    [
+     "Wiesbaden",
+     "Hessen",
+     285000
+    ],
+    [
+     "Aachen",
+     "NRW",
+     252000
+    ],
+    [
+     "Kiel",
+     "Schleswig-Holstein",
+     248000
+    ],
+    [
+     "Freiburg",
+     "Baden-Württemberg",
+     237000
+    ],
+    [
+     "Mainz",
+     "Rheinland-Pfalz",
+     220000
+    ],
+    [
+     "Lübeck",
+     "Schleswig-Holstein",
+     218000
+    ],
+    [
+     "Erfurt",
+     "Thüringen",
+     215000
+    ],
+    [
+     "Rostock",
+     "Mecklenburg-Vorpommern",
+     209000
+    ],
+    [
+     "Kassel",
+     "Hessen",
+     202000
+    ],
+    [
+     "Potsdam",
+     "Brandenburg",
+     185000
+    ],
+    [
+     "Saarbrücken",
+     "Saarland",
+     181000
+    ],
+    [
+     "Darmstadt",
+     "Hessen",
+     162000
+    ],
+    [
+     "Heidelberg",
+     "Baden-Württemberg",
+     160000
+    ],
+    [
+     "Regensburg",
+     "Bayern",
+     157000
+    ],
+    [
+     "Ingolstadt",
+     "Bayern",
+     140000
+    ],
+    [
+     "Offenbach am Main",
+     "Hessen",
+     131000
+    ],
+    [
+     "Würzburg",
+     "Bayern",
+     127000
+    ],
+    [
+     "Ulm",
+     "Baden-Württemberg",
+     127000
+    ],
+    [
+     "Wolfsburg",
+     "Niedersachsen",
+     125000
+    ],
+    [
+     "Göttingen",
+     "Niedersachsen",
+     118000
+    ],
+    [
+     "Jena",
+     "Thüringen",
+     110000
+    ],
+    [
+     "Konstanz",
+     "Baden-Württemberg",
+     86000
+    ],
+    [
+     "Bamberg",
+     "Bayern",
+     78000
+    ],
+    [
+     "Marburg",
+     "Hessen",
+     77000
+    ],
+    [
+     "Baden-Baden",
+     "Baden-Württemberg",
+     56000
+    ],
+    [
+     "Bad Homburg",
+     "Hessen",
+     54000
+    ],
+    [
+     "Passau",
+     "Bayern",
+     53000
+    ],
+    [
+     "Lindau",
+     "Bayern",
+     25000
+    ],
+    [
+     "Helgoland",
+     "Schleswig-Holstein",
+     1400
+    ]
+   ]
+  },
+  {
+   "name": "Einwohner von Ländern",
+   "q": "Hat <b>{n}</b> mehr oder weniger Einwohner?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "fmt": "pop",
+   "gap": [
+    "ratio",
+    1.15
+   ],
+   "items": [
+    [
+     "Indien",
+     "Asien",
+     1430000000
+    ],
+    [
+     "China",
+     "Asien",
+     1410000000
+    ],
+    [
+     "USA",
+     "Nordamerika",
+     335000000
+    ],
+    [
+     "Indonesien",
+     "Asien",
+     278000000
+    ],
+    [
+     "Pakistan",
+     "Asien",
+     240000000
+    ],
+    [
+     "Nigeria",
+     "Afrika",
+     225000000
+    ],
+    [
+     "Brasilien",
+     "Südamerika",
+     216000000
+    ],
+    [
+     "Bangladesch",
+     "Asien",
+     173000000
+    ],
+    [
+     "Russland",
+     "Europa/Asien",
+     144000000
+    ],
+    [
+     "Mexiko",
+     "Nordamerika",
+     129000000
+    ],
+    [
+     "Äthiopien",
+     "Afrika",
+     127000000
+    ],
+    [
+     "Japan",
+     "Asien",
+     124000000
+    ],
+    [
+     "Philippinen",
+     "Asien",
+     115000000
+    ],
+    [
+     "Ägypten",
+     "Afrika",
+     113000000
+    ],
+    [
+     "Vietnam",
+     "Asien",
+     99000000
+    ],
+    [
+     "Iran",
+     "Asien",
+     89000000
+    ],
+    [
+     "Türkei",
+     "Europa/Asien",
+     85000000
+    ],
+    [
+     "Deutschland",
+     "Europa",
+     84000000
+    ],
+    [
+     "Thailand",
+     "Asien",
+     70000000
+    ],
+    [
+     "Frankreich",
+     "Europa",
+     68000000
+    ],
+    [
+     "Großbritannien",
+     "Europa",
+     68000000
+    ],
+    [
+     "Südafrika",
+     "Afrika",
+     62000000
+    ],
+    [
+     "Italien",
+     "Europa",
+     59000000
+    ],
+    [
+     "Kenia",
+     "Afrika",
+     55000000
+    ],
+    [
+     "Kolumbien",
+     "Südamerika",
+     52000000
+    ],
+    [
+     "Südkorea",
+     "Asien",
+     51000000
+    ],
+    [
+     "Spanien",
+     "Europa",
+     48000000
+    ],
+    [
+     "Argentinien",
+     "Südamerika",
+     46000000
+    ],
+    [
+     "Kanada",
+     "Nordamerika",
+     40000000
+    ],
+    [
+     "Polen",
+     "Europa",
+     37000000
+    ],
+    [
+     "Marokko",
+     "Afrika",
+     37000000
+    ],
+    [
+     "Australien",
+     "Ozeanien",
+     27000000
+    ],
+    [
+     "Niederlande",
+     "Europa",
+     18000000
+    ],
+    [
+     "Belgien",
+     "Europa",
+     11800000
+    ],
+    [
+     "Schweden",
+     "Europa",
+     10500000
+    ],
+    [
+     "Österreich",
+     "Europa",
+     9100000
+    ],
+    [
+     "Schweiz",
+     "Europa",
+     8900000
+    ],
+    [
+     "Dänemark",
+     "Europa",
+     5900000
+    ],
+    [
+     "Norwegen",
+     "Europa",
+     5500000
+    ],
+    [
+     "Irland",
+     "Europa",
+     5300000
+    ],
+    [
+     "Neuseeland",
+     "Ozeanien",
+     5200000
+    ],
+    [
+     "Luxemburg",
+     "Europa",
+     660000
+    ],
+    [
+     "Malta",
+     "Europa",
+     540000
+    ],
+    [
+     "Island",
+     "Europa",
+     390000
+    ],
+    [
+     "Monaco",
+     "Europa",
+     39000
+    ]
+   ]
+  },
+  {
+   "name": "Fläche von Ländern",
+   "q": "Ist <b>{n}</b> größer oder kleiner?",
+   "up": "Größer",
+   "down": "Kleiner",
+   "fmt": "km2",
+   "gap": [
+    "ratio",
+    1.15
+   ],
+   "items": [
+    [
+     "Russland",
+     "Europa/Asien",
+     17100000
+    ],
+    [
+     "Kanada",
+     "Nordamerika",
+     9985000
+    ],
+    [
+     "China",
+     "Asien",
+     9597000
+    ],
+    [
+     "USA",
+     "Nordamerika",
+     9834000
+    ],
+    [
+     "Brasilien",
+     "Südamerika",
+     8516000
+    ],
+    [
+     "Australien",
+     "Ozeanien",
+     7692000
+    ],
+    [
+     "Indien",
+     "Asien",
+     3287000
+    ],
+    [
+     "Argentinien",
+     "Südamerika",
+     2780000
+    ],
+    [
+     "Algerien",
+     "Afrika",
+     2382000
+    ],
+    [
+     "Mexiko",
+     "Nordamerika",
+     1964000
+    ],
+    [
+     "Ägypten",
+     "Afrika",
+     1002000
+    ],
+    [
+     "Frankreich",
+     "Europa",
+     552000
+    ],
+    [
+     "Spanien",
+     "Europa",
+     506000
+    ],
+    [
+     "Schweden",
+     "Europa",
+     450000
+    ],
+    [
+     "Japan",
+     "Asien",
+     378000
+    ],
+    [
+     "Deutschland",
+     "Europa",
+     357600
+    ],
+    [
+     "Polen",
+     "Europa",
+     313000
+    ],
+    [
+     "Italien",
+     "Europa",
+     302000
+    ],
+    [
+     "Großbritannien",
+     "Europa",
+     244000
+    ],
+    [
+     "Griechenland",
+     "Europa",
+     132000
+    ],
+    [
+     "Island",
+     "Europa",
+     103000
+    ],
+    [
+     "Portugal",
+     "Europa",
+     92000
+    ],
+    [
+     "Österreich",
+     "Europa",
+     83900
+    ],
+    [
+     "Irland",
+     "Europa",
+     70300
+    ],
+    [
+     "Dänemark (ohne Grönland)",
+     "Europa",
+     43000
+    ],
+    [
+     "Schweiz",
+     "Europa",
+     41300
+    ],
+    [
+     "Belgien",
+     "Europa",
+     30700
+    ],
+    [
+     "Luxemburg",
+     "Europa",
+     2590
+    ],
+    [
+     "Malta",
+     "Europa",
+     316
+    ],
+    [
+     "Monaco",
+     "Europa",
+     2
+    ],
+    [
+     "Vatikanstadt",
+     "Europa",
+     0.44
+    ]
+   ]
+  },
+  {
+   "name": "Höhe von Bergen",
+   "q": "Ist <b>{n}</b> höher oder niedriger?",
+   "up": "Höher",
+   "down": "Niedriger",
+   "fmt": "m",
+   "gap": [
+    "ratio",
+    1.12
+   ],
+   "items": [
+    [
+     "Mount Everest",
+     "Nepal/China",
+     8849
+    ],
+    [
+     "K2",
+     "Pakistan/China",
+     8611
+    ],
+    [
+     "Annapurna",
+     "Nepal",
+     8091
+    ],
+    [
+     "Aconcagua",
+     "Argentinien",
+     6961
+    ],
+    [
+     "Chimborazo",
+     "Ecuador",
+     6263
+    ],
+    [
+     "Denali",
+     "USA",
+     6190
+    ],
+    [
+     "Kilimandscharo",
+     "Tansania",
+     5895
+    ],
+    [
+     "Elbrus",
+     "Russland",
+     5642
+    ],
+    [
+     "Pico de Orizaba",
+     "Mexiko",
+     5636
+    ],
+    [
+     "Mount Kenya",
+     "Kenia",
+     5199
+    ],
+    [
+     "Ararat",
+     "Türkei",
+     5137
+    ],
+    [
+     "Mount Vinson",
+     "Antarktis",
+     4892
+    ],
+    [
+     "Mont Blanc",
+     "Frankreich/Italien",
+     4806
+    ],
+    [
+     "Dufourspitze",
+     "Schweiz",
+     4634
+    ],
+    [
+     "Matterhorn",
+     "Schweiz/Italien",
+     4478
+    ],
+    [
+     "Mount Rainier",
+     "USA",
+     4392
+    ],
+    [
+     "Mauna Kea",
+     "Hawaii",
+     4207
+    ],
+    [
+     "Eiger",
+     "Schweiz",
+     3967
+    ],
+    [
+     "Großglockner",
+     "Österreich",
+     3798
+    ],
+    [
+     "Fuji",
+     "Japan",
+     3776
+    ],
+    [
+     "Aoraki / Mount Cook",
+     "Neuseeland",
+     3724
+    ],
+    [
+     "Teide",
+     "Teneriffa",
+     3715
+    ],
+    [
+     "Zugspitze",
+     "Deutschland",
+     2962
+    ],
+    [
+     "Olymp",
+     "Griechenland",
+     2918
+    ],
+    [
+     "Watzmann",
+     "Deutschland",
+     2713
+    ],
+    [
+     "Säntis",
+     "Schweiz",
+     2502
+    ],
+    [
+     "Mount Kosciuszko",
+     "Australien",
+     2228
+    ],
+    [
+     "Feldberg",
+     "Schwarzwald",
+     1493
+    ],
+    [
+     "Großer Arber",
+     "Bayerischer Wald",
+     1456
+    ],
+    [
+     "Ben Nevis",
+     "Schottland",
+     1345
+    ],
+    [
+     "Vesuv",
+     "Italien",
+     1281
+    ],
+    [
+     "Fichtelberg",
+     "Erzgebirge",
+     1215
+    ],
+    [
+     "Brocken",
+     "Harz",
+     1141
+    ],
+    [
+     "Tafelberg",
+     "Kapstadt",
+     1085
+    ],
+    [
+     "Wasserkuppe",
+     "Rhön",
+     950
+    ],
+    [
+     "Großer Feldberg",
+     "Taunus",
+     879
+    ]
+   ]
+  },
+  {
+   "name": "Höhe von Bauwerken",
+   "q": "Ist <b>{n}</b> höher oder niedriger?",
+   "up": "Höher",
+   "down": "Niedriger",
+   "fmt": "m",
+   "gap": [
+    "ratio",
+    1.15
+   ],
+   "items": [
+    [
+     "Burj Khalifa",
+     "Dubai",
+     828
+    ],
+    [
+     "Merdeka 118",
+     "Kuala Lumpur",
+     679
+    ],
+    [
+     "Tokyo Skytree",
+     "Tokio",
+     634
+    ],
+    [
+     "Shanghai Tower",
+     "Shanghai",
+     632
+    ],
+    [
+     "Abraj Al-Bait",
+     "Mekka",
+     601
+    ],
+    [
+     "Lotte World Tower",
+     "Seoul",
+     555
+    ],
+    [
+     "CN Tower",
+     "Toronto",
+     553
+    ],
+    [
+     "One World Trade Center",
+     "New York",
+     541
+    ],
+    [
+     "Ostankino-Turm",
+     "Moskau",
+     540
+    ],
+    [
+     "Taipei 101",
+     "Taipeh",
+     508
+    ],
+    [
+     "Petronas Towers",
+     "Kuala Lumpur",
+     452
+    ],
+    [
+     "Berliner Fernsehturm",
+     "Berlin",
+     368
+    ],
+    [
+     "Europaturm",
+     "Frankfurt",
+     338
+    ],
+    [
+     "Eiffelturm",
+     "Paris",
+     330
+    ],
+    [
+     "Burj Al Arab",
+     "Dubai",
+     321
+    ],
+    [
+     "Chrysler Building",
+     "New York",
+     319
+    ],
+    [
+     "The Shard",
+     "London",
+     310
+    ],
+    [
+     "Olympiaturm",
+     "München",
+     291
+    ],
+    [
+     "Messeturm",
+     "Frankfurt",
+     257
+    ],
+    [
+     "Golden Gate Bridge (Pfeiler)",
+     "San Francisco",
+     227
+    ],
+    [
+     "Space Needle",
+     "Seattle",
+     184
+    ],
+    [
+     "Washington Monument",
+     "Washington",
+     169
+    ],
+    [
+     "Ulmer Münster",
+     "Ulm",
+     162
+    ],
+    [
+     "Kölner Dom",
+     "Köln",
+     157
+    ],
+    [
+     "Cheops-Pyramide",
+     "Gizeh",
+     139
+    ],
+    [
+     "Petersdom",
+     "Rom",
+     137
+    ],
+    [
+     "Elbphilharmonie",
+     "Hamburg",
+     110
+    ],
+    [
+     "Atomium",
+     "Brüssel",
+     102
+    ],
+    [
+     "Big Ben (Elizabeth Tower)",
+     "London",
+     96
+    ],
+    [
+     "Freiheitsstatue mit Sockel",
+     "New York",
+     93
+    ],
+    [
+     "Völkerschlachtdenkmal",
+     "Leipzig",
+     91
+    ],
+    [
+     "Siegessäule",
+     "Berlin",
+     67
+    ],
+    [
+     "Tower Bridge",
+     "London",
+     65
+    ],
+    [
+     "Schiefer Turm",
+     "Pisa",
+     56
+    ],
+    [
+     "Arc de Triomphe",
+     "Paris",
+     50
+    ],
+    [
+     "Cristo Redentor",
+     "Rio de Janeiro",
+     38
+    ],
+    [
+     "Brandenburger Tor",
+     "Berlin",
+     26
+    ]
+   ]
+  },
+  {
+   "name": "Alter von Promis",
+   "q": "Ist <b>{n}</b> älter oder jünger?",
+   "up": "Älter",
+   "down": "Jünger",
+   "fmt": "date",
+   "inv": true,
+   "items": [
+    [
+     "Thomas Gottschalk",
+     "Moderator",
+     19500518
+    ],
+    [
+     "Donald Trump",
+     "Politik",
+     19460614
+    ],
+    [
+     "Arnold Schwarzenegger",
+     "Schauspieler",
+     19470730
+    ],
+    [
+     "Dieter Bohlen",
+     "Musik",
+     19540207
+    ],
+    [
+     "Angela Merkel",
+     "Politik",
+     19540717
+    ],
+    [
+     "Friedrich Merz",
+     "Politik",
+     19551111
+    ],
+    [
+     "Papst Leo XIV.",
+     "Kirche",
+     19550914
+    ],
+    [
+     "Günther Jauch",
+     "Moderator",
+     19560713
+    ],
+    [
+     "Herbert Grönemeyer",
+     "Musik",
+     19560412
+    ],
+    [
+     "Olaf Scholz",
+     "Politik",
+     19580614
+    ],
+    [
+     "Madonna",
+     "Musik",
+     19580816
+    ],
+    [
+     "Barack Obama",
+     "Politik",
+     19610804
+    ],
+    [
+     "Tom Cruise",
+     "Schauspieler",
+     19620703
+    ],
+    [
+     "Brad Pitt",
+     "Schauspieler",
+     19631218
+    ],
+    [
+     "Til Schweiger",
+     "Schauspieler",
+     19631219
+    ],
+    [
+     "Stefan Raab",
+     "Entertainer",
+     19661020
+    ],
+    [
+     "Jürgen Klopp",
+     "Trainer",
+     19670616
+    ],
+    [
+     "Boris Becker",
+     "Tennis",
+     19671122
+    ],
+    [
+     "Michael Schumacher",
+     "Formel 1",
+     19690103
+    ],
+    [
+     "Steffi Graf",
+     "Tennis",
+     19690614
+    ],
+    [
+     "Elon Musk",
+     "Unternehmer",
+     19710628
+    ],
+    [
+     "Heidi Klum",
+     "Model",
+     19730601
+    ],
+    [
+     "Barbara Schöneberger",
+     "Moderatorin",
+     19740305
+    ],
+    [
+     "Leonardo DiCaprio",
+     "Schauspieler",
+     19741111
+    ],
+    [
+     "Dirk Nowitzki",
+     "Basketball",
+     19780619
+    ],
+    [
+     "Joko Winterscheidt",
+     "Moderator",
+     19790126
+    ],
+    [
+     "Kim Kardashian",
+     "TV",
+     19801021
+    ],
+    [
+     "Jan Böhmermann",
+     "Satiriker",
+     19810223
+    ],
+    [
+     "Matthias Schweighöfer",
+     "Schauspieler",
+     19810311
+    ],
+    [
+     "Roger Federer",
+     "Tennis",
+     19810808
+    ],
+    [
+     "Beyoncé",
+     "Musik",
+     19810904
+    ],
+    [
+     "Serena Williams",
+     "Tennis",
+     19810926
+    ],
+    [
+     "Elyas M’Barek",
+     "Schauspieler",
+     19820529
+    ],
+    [
+     "Prinz William",
+     "Royals",
+     19820621
+    ],
+    [
+     "Klaas Heufer-Umlauf",
+     "Moderator",
+     19830922
+    ],
+    [
+     "Mark Forster",
+     "Musik",
+     19840111
+    ],
+    [
+     "Helene Fischer",
+     "Musik",
+     19840805
+    ],
+    [
+     "LeBron James",
+     "Basketball",
+     19841230
+    ],
+    [
+     "Cristiano Ronaldo",
+     "Fußball",
+     19850205
+    ],
+    [
+     "Manuel Neuer",
+     "Fußball",
+     19860327
+    ],
+    [
+     "Lady Gaga",
+     "Musik",
+     19860328
+    ],
+    [
+     "Usain Bolt",
+     "Leichtathletik",
+     19860821
+    ],
+    [
+     "Lionel Messi",
+     "Fußball",
+     19870624
+    ],
+    [
+     "Sebastian Vettel",
+     "Formel 1",
+     19870703
+    ],
+    [
+     "Rihanna",
+     "Musik",
+     19880220
+    ],
+    [
+     "Thomas Müller",
+     "Fußball",
+     19890913
+    ],
+    [
+     "Taylor Swift",
+     "Musik",
+     19891213
+    ],
+    [
+     "Toni Kroos",
+     "Fußball",
+     19900104
+    ],
+    [
+     "Ed Sheeran",
+     "Musik",
+     19910217
+    ],
+    [
+     "Lena Meyer-Landrut",
+     "Musik",
+     19910523
+    ],
+    [
+     "Harry Styles",
+     "Musik",
+     19940201
+    ],
+    [
+     "Justin Bieber",
+     "Musik",
+     19940301
+    ],
+    [
+     "Zendaya",
+     "Schauspielerin",
+     19960901
+    ],
+    [
+     "Billie Eilish",
+     "Musik",
+     20011218
+    ]
+   ]
+  },
+  {
+   "name": "Entfernung von Frankfurt (Luftlinie)",
+   "q": "Ist <b>{n}</b> weiter weg oder näher?",
+   "up": "Weiter",
+   "down": "Näher",
+   "fmt": "kmca",
+   "items": [
+    [
+     "Berlin",
+     "Deutschland",
+     420
+    ],
+    [
+     "Hamburg",
+     "Deutschland",
+     390
+    ],
+    [
+     "München",
+     "Deutschland",
+     300
+    ],
+    [
+     "Köln",
+     "Deutschland",
+     150
+    ],
+    [
+     "Stuttgart",
+     "Deutschland",
+     150
+    ],
+    [
+     "Düsseldorf",
+     "Deutschland",
+     180
+    ],
+    [
+     "Leipzig",
+     "Deutschland",
+     290
+    ],
+    [
+     "Dresden",
+     "Deutschland",
+     370
+    ],
+    [
+     "Hannover",
+     "Deutschland",
+     260
+    ],
+    [
+     "Nürnberg",
+     "Deutschland",
+     190
+    ],
+    [
+     "Bremen",
+     "Deutschland",
+     330
+    ],
+    [
+     "Kassel",
+     "Deutschland",
+     140
+    ],
+    [
+     "Heidelberg",
+     "Deutschland",
+     80
+    ],
+    [
+     "Freiburg",
+     "Deutschland",
+     240
+    ],
+    [
+     "Sylt (Westerland)",
+     "Deutschland",
+     530
+    ],
+    [
+     "Konstanz",
+     "Deutschland",
+     270
+    ],
+    [
+     "Paris",
+     "Frankreich",
+     480
+    ],
+    [
+     "London",
+     "England",
+     640
+    ],
+    [
+     "Amsterdam",
+     "Niederlande",
+     360
+    ],
+    [
+     "Brüssel",
+     "Belgien",
+     320
+    ],
+    [
+     "Wien",
+     "Österreich",
+     600
+    ],
+    [
+     "Zürich",
+     "Schweiz",
+     300
+    ],
+    [
+     "Rom",
+     "Italien",
+     960
+    ],
+    [
+     "Mailand",
+     "Italien",
+     520
+    ],
+    [
+     "Barcelona",
+     "Spanien",
+     1090
+    ],
+    [
+     "Madrid",
+     "Spanien",
+     1450
+    ],
+    [
+     "Lissabon",
+     "Portugal",
+     1890
+    ],
+    [
+     "Palma",
+     "Mallorca",
+     1260
+    ],
+    [
+     "Prag",
+     "Tschechien",
+     410
+    ],
+    [
+     "Warschau",
+     "Polen",
+     890
+    ],
+    [
+     "Kopenhagen",
+     "Dänemark",
+     670
+    ],
+    [
+     "Stockholm",
+     "Schweden",
+     1190
+    ],
+    [
+     "Oslo",
+     "Norwegen",
+     1100
+    ],
+    [
+     "Athen",
+     "Griechenland",
+     1800
+    ],
+    [
+     "Istanbul",
+     "Türkei",
+     1870
+    ],
+    [
+     "Dubrovnik",
+     "Kroatien",
+     1100
+    ],
+    [
+     "Antalya",
+     "Türkei",
+     2290
+    ],
+    [
+     "Budapest",
+     "Ungarn",
+     810
+    ],
+    [
+     "Dublin",
+     "Irland",
+     1090
+    ],
+    [
+     "Reykjavík",
+     "Island",
+     2380
+    ],
+    [
+     "Moskau",
+     "Russland",
+     2020
+    ],
+    [
+     "Marrakesch",
+     "Marokko",
+     2470
+    ],
+    [
+     "Kairo",
+     "Ägypten",
+     2920
+    ],
+    [
+     "New York",
+     "USA",
+     6200
+    ],
+    [
+     "Los Angeles",
+     "USA",
+     9300
+    ],
+    [
+     "Dubai",
+     "VAE",
+     4840
+    ],
+    [
+     "Bangkok",
+     "Thailand",
+     8970
+    ],
+    [
+     "Tokio",
+     "Japan",
+     9330
+    ],
+    [
+     "Sydney",
+     "Australien",
+     16480
+    ],
+    [
+     "Kapstadt",
+     "Südafrika",
+     9390
+    ],
+    [
+     "Rio de Janeiro",
+     "Brasilien",
+     9590
+    ],
+    [
+     "Malé",
+     "Malediven",
+     7880
+    ],
+    [
+     "Bali (Denpasar)",
+     "Indonesien",
+     11920
+    ],
+    [
+     "Mexiko-Stadt",
+     "Mexiko",
+     9560
+    ]
+   ]
+  },
+  {
+   "name": "Kalorien",
+   "q": "Hat <b>{n}</b> mehr oder weniger Kalorien?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "fmt": "kcal",
+   "items": [
+    [
+     "Gurke",
+     "100 g",
+     14
+    ],
+    [
+     "Wassermelone",
+     "100 g",
+     30
+    ],
+    [
+     "Erdbeeren",
+     "100 g",
+     32
+    ],
+    [
+     "Brokkoli",
+     "100 g",
+     34
+    ],
+    [
+     "Karotte",
+     "100 g",
+     40
+    ],
+    [
+     "Cola",
+     "100 ml",
+     42
+    ],
+    [
+     "Bier (Pils)",
+     "100 ml",
+     42
+    ],
+    [
+     "Orangensaft",
+     "100 ml",
+     45
+    ],
+    [
+     "Apfel",
+     "100 g",
+     52
+    ],
+    [
+     "Vollmilch",
+     "100 ml",
+     64
+    ],
+    [
+     "Weintrauben",
+     "100 g",
+     70
+    ],
+    [
+     "Kartoffeln (gekocht)",
+     "100 g",
+     70
+    ],
+    [
+     "Magerquark",
+     "100 g",
+     70
+    ],
+    [
+     "Rotwein",
+     "100 ml",
+     80
+    ],
+    [
+     "Banane",
+     "100 g",
+     90
+    ],
+    [
+     "Ketchup",
+     "100 g",
+     100
+    ],
+    [
+     "Thunfisch (Dose, im eigenen Saft)",
+     "100 g",
+     110
+    ],
+    [
+     "Tofu",
+     "100 g",
+     120
+    ],
+    [
+     "Reis (gekocht)",
+     "100 g",
+     130
+    ],
+    [
+     "Ei",
+     "100 g",
+     150
+    ],
+    [
+     "Nudeln (gekocht)",
+     "100 g",
+     150
+    ],
+    [
+     "Avocado",
+     "100 g",
+     160
+    ],
+    [
+     "Hähnchenbrust (gebraten)",
+     "100 g",
+     165
+    ],
+    [
+     "Lachs",
+     "100 g",
+     200
+    ],
+    [
+     "Vollkornbrot",
+     "100 g",
+     220
+    ],
+    [
+     "Big Mac",
+     "100 g",
+     230
+    ],
+    [
+     "Mozzarella",
+     "100 g",
+     250
+    ],
+    [
+     "Pizza Margherita",
+     "100 g",
+     250
+    ],
+    [
+     "Toastbrot",
+     "100 g",
+     260
+    ],
+    [
+     "Laugenbrezel",
+     "100 g",
+     270
+    ],
+    [
+     "Pommes frites",
+     "100 g",
+     290
+    ],
+    [
+     "Sahne (30 %)",
+     "100 g",
+     290
+    ],
+    [
+     "Honig",
+     "100 g",
+     305
+    ],
+    [
+     "Gummibärchen",
+     "100 g",
+     343
+    ],
+    [
+     "Gouda",
+     "100 g",
+     360
+    ],
+    [
+     "Haferflocken",
+     "100 g",
+     370
+    ],
+    [
+     "Zucker",
+     "100 g",
+     400
+    ],
+    [
+     "Croissant",
+     "100 g",
+     400
+    ],
+    [
+     "Salami",
+     "100 g",
+     410
+    ],
+    [
+     "Vollmilchschokolade",
+     "100 g",
+     530
+    ],
+    [
+     "Nutella",
+     "100 g",
+     539
+    ],
+    [
+     "Kartoffelchips",
+     "100 g",
+     540
+    ],
+    [
+     "Mandeln",
+     "100 g",
+     600
+    ],
+    [
+     "Mayonnaise",
+     "100 g",
+     680
+    ],
+    [
+     "Butter",
+     "100 g",
+     741
+    ],
+    [
+     "Olivenöl",
+     "100 ml",
+     890
+    ]
+   ]
+  },
+  {
+   "name": "Gewicht von Tieren",
+   "q": "Ist <b>{n}</b> schwerer oder leichter?",
+   "up": "Schwerer",
+   "down": "Leichter",
+   "fmt": "kg",
+   "items": [
+    [
+     "Blauwal",
+     "ausgewachsen",
+     150000
+    ],
+    [
+     "Afrikanischer Elefant",
+     "Bulle",
+     6000
+    ],
+    [
+     "Orca",
+     "Männchen",
+     5000
+    ],
+    [
+     "Asiatischer Elefant",
+     "Bulle",
+     4000
+    ],
+    [
+     "Breitmaulnashorn",
+     "ausgewachsen",
+     2300
+    ],
+    [
+     "Nilpferd",
+     "ausgewachsen",
+     1500
+    ],
+    [
+     "Giraffe",
+     "Bulle",
+     1200
+    ],
+    [
+     "Weißer Hai",
+     "ausgewachsen",
+     1000
+    ],
+    [
+     "Milchkuh",
+     "ausgewachsen",
+     650
+    ],
+    [
+     "Pferd",
+     "ausgewachsen",
+     500
+    ],
+    [
+     "Leistenkrokodil",
+     "Männchen",
+     500
+    ],
+    [
+     "Eisbär",
+     "Männchen",
+     450
+    ],
+    [
+     "Elch",
+     "Bulle",
+     450
+    ],
+    [
+     "Grizzlybär",
+     "Männchen",
+     300
+    ],
+    [
+     "Tiger",
+     "Männchen",
+     220
+    ],
+    [
+     "Löwe",
+     "Männchen",
+     190
+    ],
+    [
+     "Gorilla",
+     "Männchen",
+     160
+    ],
+    [
+     "Strauß",
+     "ausgewachsen",
+     120
+    ],
+    [
+     "Hausschwein",
+     "schlachtreif",
+     120
+    ],
+    [
+     "Wildschwein",
+     "Keiler",
+     100
+    ],
+    [
+     "Mensch",
+     "Mann, Durchschnitt",
+     85
+    ],
+    [
+     "Hausschaf",
+     "ausgewachsen",
+     75
+    ],
+    [
+     "Rotes Känguru",
+     "Männchen",
+     70
+    ],
+    [
+     "Wolf",
+     "ausgewachsen",
+     40
+    ],
+    [
+     "Schäferhund",
+     "ausgewachsen",
+     35
+    ],
+    [
+     "Kaiserpinguin",
+     "ausgewachsen",
+     30
+    ],
+    [
+     "Dackel",
+     "ausgewachsen",
+     9
+    ],
+    [
+     "Rotfuchs",
+     "ausgewachsen",
+     7
+    ],
+    [
+     "Steinadler",
+     "ausgewachsen",
+     5
+    ],
+    [
+     "Hauskatze",
+     "ausgewachsen",
+     4.5
+    ],
+    [
+     "Huhn",
+     "Legehenne",
+     2.5
+    ],
+    [
+     "Kaninchen",
+     "Hauskaninchen",
+     2.5
+    ],
+    [
+     "Igel",
+     "ausgewachsen",
+     1
+    ],
+    [
+     "Goldhamster",
+     "ausgewachsen",
+     0.12
+    ],
+    [
+     "Hausmaus",
+     "ausgewachsen",
+     0.02
+    ],
+    [
+     "Bienenelfe",
+     "Kolibri",
+     0.002
+    ]
+   ]
+  },
+  {
+   "name": "Körpergröße von Promis",
+   "q": "Ist <b>{n}</b> größer oder kleiner?",
+   "up": "Größer",
+   "down": "Kleiner",
+   "fmt": "cm",
+   "gap": [
+    "abs",
+    6
+   ],
+   "items": [
+    [
+     "Shaquille O’Neal",
+     "Basketball",
+     216
+    ],
+    [
+     "Dirk Nowitzki",
+     "Basketball",
+     213
+    ],
+    [
+     "LeBron James",
+     "Basketball",
+     206
+    ],
+    [
+     "Wladimir Klitschko",
+     "Boxen",
+     198
+    ],
+    [
+     "Michael Jordan",
+     "Basketball",
+     198
+    ],
+    [
+     "Dwayne Johnson",
+     "Schauspieler",
+     196
+    ],
+    [
+     "Usain Bolt",
+     "Leichtathletik",
+     195
+    ],
+    [
+     "Zlatan Ibrahimović",
+     "Fußball",
+     195
+    ],
+    [
+     "Manuel Neuer",
+     "Fußball",
+     193
+    ],
+    [
+     "Jürgen Klopp",
+     "Trainer",
+     193
+    ],
+    [
+     "Boris Becker",
+     "Tennis",
+     190
+    ],
+    [
+     "Arnold Schwarzenegger",
+     "Schauspieler",
+     188
+    ],
+    [
+     "Hugh Jackman",
+     "Schauspieler",
+     188
+    ],
+    [
+     "Cristiano Ronaldo",
+     "Fußball",
+     187
+    ],
+    [
+     "Barack Obama",
+     "Politik",
+     185
+    ],
+    [
+     "Thomas Müller",
+     "Fußball",
+     185
+    ],
+    [
+     "Taylor Swift",
+     "Musik",
+     180
+    ],
+    [
+     "Nicole Kidman",
+     "Schauspielerin",
+     180
+    ],
+    [
+     "Gal Gadot",
+     "Schauspielerin",
+     178
+    ],
+    [
+     "Heidi Klum",
+     "Model",
+     176
+    ],
+    [
+     "Steffi Graf",
+     "Tennis",
+     176
+    ],
+    [
+     "Sebastian Vettel",
+     "Formel 1",
+     175
+    ],
+    [
+     "Michael Schumacher",
+     "Formel 1",
+     174
+    ],
+    [
+     "Ed Sheeran",
+     "Musik",
+     173
+    ],
+    [
+     "Mark Zuckerberg",
+     "Unternehmer",
+     171
+    ],
+    [
+     "Lionel Messi",
+     "Fußball",
+     170
+    ],
+    [
+     "Tom Cruise",
+     "Schauspieler",
+     170
+    ],
+    [
+     "Angela Merkel",
+     "Politik",
+     165
+    ],
+    [
+     "Daniel Radcliffe",
+     "Schauspieler",
+     165
+    ],
+    [
+     "Bruno Mars",
+     "Musik",
+     165
+    ],
+    [
+     "Billie Eilish",
+     "Musik",
+     161
+    ],
+    [
+     "Kim Kardashian",
+     "TV",
+     159
+    ],
+    [
+     "Prince",
+     "Musik",
+     157
+    ],
+    [
+     "Lady Gaga",
+     "Musik",
+     155
+    ],
+    [
+     "Ariana Grande",
+     "Musik",
+     153
+    ],
+    [
+     "Kylie Minogue",
+     "Musik",
+     152
+    ],
+    [
+     "Danny DeVito",
+     "Schauspieler",
+     147
+    ],
+    [
+     "Peter Dinklage",
+     "Schauspieler",
+     135
+    ]
+   ]
+  }
+ ],
+ "emoji_kino": [
+  {
+   "emoji": "🚢🧊💔",
+   "titel": "Titanic"
+  },
+  {
+   "emoji": "🦁👑🌅",
+   "titel": "Der König der Löwen"
+  },
+  {
+   "emoji": "🕷️🧑🏙️",
+   "titel": "Spider-Man"
+  },
+  {
+   "emoji": "🦖🏝️🚙",
+   "titel": "Jurassic Park"
+  },
+  {
+   "emoji": "👻🚫🔫",
+   "titel": "Ghostbusters"
+  },
+  {
+   "emoji": "💍🌋🧙‍♂️",
+   "titel": "Der Herr der Ringe"
+  },
+  {
+   "emoji": "⚡👓🧙‍♂️",
+   "titel": "Harry Potter"
+  },
+  {
+   "emoji": "🦈🏖️🎵",
+   "titel": "Der weiße Hai"
+  },
+  {
+   "emoji": "🐠🔍🌊",
+   "titel": "Findet Nemo"
+  },
+  {
+   "emoji": "👽📞🏠",
+   "titel": "E.T."
+  },
+  {
+   "emoji": "🏠🎈👴",
+   "titel": "Oben"
+  },
+  {
+   "emoji": "❄️👸⛄",
+   "titel": "Die Eiskönigin"
+  },
+  {
+   "emoji": "🦇🃏🌃",
+   "titel": "The Dark Knight"
+  },
+  {
+   "emoji": "🤠🧸🚀",
+   "titel": "Toy Story"
+  },
+  {
+   "emoji": "🍫🏭🎩",
+   "titel": "Charlie und die Schokoladenfabrik"
+  },
+  {
+   "emoji": "🐀👨‍🍳🍲",
+   "titel": "Ratatouille"
+  },
+  {
+   "emoji": "🚗⚡🏁",
+   "titel": "Cars"
+  },
+  {
+   "emoji": "🐼🥋🥟",
+   "titel": "Kung Fu Panda"
+  },
+  {
+   "emoji": "🟢👹🧅",
+   "titel": "Shrek"
+  },
+  {
+   "emoji": "🧞‍♂️🪔🐒",
+   "titel": "Aladdin"
+  },
+  {
+   "emoji": "🧜‍♀️🐚🦀",
+   "titel": "Arielle, die Meerjungfrau"
+  },
+  {
+   "emoji": "🏴‍☠️⚓🌊",
+   "titel": "Fluch der Karibik"
+  },
+  {
+   "emoji": "🦍🏙️✈️",
+   "titel": "King Kong"
+  },
+  {
+   "emoji": "🤖🌱❤️",
+   "titel": "WALL·E"
+  },
+  {
+   "emoji": "💊🕶️💻",
+   "titel": "Matrix"
+  },
+  {
+   "emoji": "🥊🇺🇸🏃",
+   "titel": "Rocky"
+  },
+  {
+   "emoji": "👰⚔️💛",
+   "titel": "Kill Bill"
+  },
+  {
+   "emoji": "🧠😡😢",
+   "titel": "Alles steht Kopf"
+  },
+  {
+   "emoji": "🐘👂🎪",
+   "titel": "Dumbo"
+  },
+  {
+   "emoji": "🌪️👠🦁",
+   "titel": "Der Zauberer von Oz"
+  },
+  {
+   "emoji": "👨‍🚀🌽🕳️",
+   "titel": "Interstellar"
+  },
+  {
+   "emoji": "🛡️🇺🇸💪",
+   "titel": "Captain America"
+  },
+  {
+   "emoji": "🔨⚡👱‍♂️",
+   "titel": "Thor"
+  },
+  {
+   "emoji": "🦹‍♂️🍌💛",
+   "titel": "Ich – Einfach unverbesserlich"
+  },
+  {
+   "emoji": "🐉🧒🔥",
+   "titel": "Drachenzähmen leicht gemacht"
+  },
+  {
+   "emoji": "🏃‍♂️🍫🪶",
+   "titel": "Forrest Gump"
+  },
+  {
+   "emoji": "🎈🤡🌧️",
+   "titel": "Es"
+  },
+  {
+   "emoji": "💃🎹🌆",
+   "titel": "La La Land"
+  },
+  {
+   "emoji": "🦊🐰🚓",
+   "titel": "Zoomania"
+  },
+  {
+   "emoji": "🌹🏰🐻",
+   "titel": "Die Schöne und das Biest"
+  },
+  {
+   "emoji": "🍝🐕🐕",
+   "titel": "Susi und Strolch"
+  },
+  {
+   "emoji": "🐶⚫⚪",
+   "titel": "101 Dalmatiner"
+  },
+  {
+   "emoji": "🚀🌕⚠️",
+   "titel": "Apollo 13"
+  },
+  {
+   "emoji": "👦🏠🎄",
+   "titel": "Kevin – Allein zu Haus"
+  },
+  {
+   "emoji": "⭐⚔️🚀",
+   "titel": "Star Wars"
+  },
+  {
+   "emoji": "🚗⏰🔙",
+   "titel": "Zurück in die Zukunft"
+  },
+  {
+   "emoji": "🔍🎩🕵️",
+   "titel": "Sherlock Holmes"
+  },
+  {
+   "emoji": "🍄👨‍🔧🐢",
+   "titel": "Der Super Mario Bros. Film"
+  },
+  {
+   "emoji": "🦁🦓🦒🦛",
+   "titel": "Madagascar"
+  },
+  {
+   "emoji": "🐧💃🎶",
+   "titel": "Happy Feet"
+  },
+  {
+   "emoji": "🦸‍♀️⚔️👑",
+   "titel": "Wonder Woman"
+  },
+  {
+   "emoji": "🐜🦸‍♂️",
+   "titel": "Ant-Man"
+  },
+  {
+   "emoji": "🧊🐿️🌰",
+   "titel": "Ice Age"
+  },
+  {
+   "emoji": "🐒🌍🔫",
+   "titel": "Planet der Affen"
+  },
+  {
+   "emoji": "☔💃🎶",
+   "titel": "Singin’ in the Rain"
+  },
+  {
+   "emoji": "🐔🏃‍♀️🥧",
+   "titel": "Chicken Run"
+  },
+  {
+   "emoji": "🛸👽🇺🇸💥",
+   "titel": "Independence Day"
+  },
+  {
+   "emoji": "☄️🌍💥",
+   "titel": "Armageddon"
+  },
+  {
+   "emoji": "🌪️🐄🚗",
+   "titel": "Twister"
+  },
+  {
+   "emoji": "🐢🍕🥷",
+   "titel": "Teenage Mutant Ninja Turtles"
+  },
+  {
+   "emoji": "🧛🦇🏰",
+   "titel": "Dracula"
+  },
+  {
+   "emoji": "⚡🔩🧟‍♂️",
+   "titel": "Frankenstein"
+  },
+  {
+   "emoji": "🗡️🐉👧",
+   "titel": "Mulan"
+  },
+  {
+   "emoji": "🎤👑🎸",
+   "titel": "Bohemian Rhapsody"
+  },
+  {
+   "emoji": "🕴️🍸🔫",
+   "titel": "James Bond"
+  },
+  {
+   "emoji": "⏰🐿️🔁",
+   "titel": "Und täglich grüßt das Murmeltier"
+  },
+  {
+   "emoji": "🐺💰📈",
+   "titel": "The Wolf of Wall Street"
+  },
+  {
+   "emoji": "🃏🤡🪜",
+   "titel": "Joker"
+  },
+  {
+   "emoji": "🌊🚣‍♀️🐓",
+   "titel": "Vaiana"
+  },
+  {
+   "emoji": "👠🕛🎃",
+   "titel": "Cinderella"
+  },
+  {
+   "emoji": "🍎👸🧙‍♀️",
+   "titel": "Schneewittchen"
+  },
+  {
+   "emoji": "💤👸🌹",
+   "titel": "Dornröschen"
+  },
+  {
+   "emoji": "🦌🌲🐰",
+   "titel": "Bambi"
+  },
+  {
+   "emoji": "🐻👦🐍",
+   "titel": "Das Dschungelbuch"
+  },
+  {
+   "emoji": "👨‍🚀🥔🔴",
+   "titel": "Der Marsianer"
+  },
+  {
+   "emoji": "🦢⚫🩰",
+   "titel": "Black Swan"
+  },
+  {
+   "emoji": "👨‍👩‍👧‍👦🦸🔥",
+   "titel": "Die Unglaublichen"
+  },
+  {
+   "emoji": "🤠🐍🏺",
+   "titel": "Indiana Jones"
+  },
+  {
+   "emoji": "🏔️👗🎶",
+   "titel": "Meine Lieder, meine Träume"
+  },
+  {
+   "emoji": "🎰💰1️⃣1️⃣",
+   "titel": "Ocean’s Eleven"
+  },
+  {
+   "emoji": "🐟🔵🧠",
+   "titel": "Findet Dorie"
+  },
+  {
+   "emoji": "🧸🍯🐝",
+   "titel": "Winnie Puuh"
+  },
+  {
+   "emoji": "🏝️🏐📦",
+   "titel": "Cast Away"
+  },
+  {
+   "emoji": "👻💰🏠",
+   "titel": "Casper"
+  },
+  {
+   "emoji": "🚂🎄🎅",
+   "titel": "Der Polarexpress"
+  },
+  {
+   "emoji": "👨‍🍳🍔🧽",
+   "titel": "SpongeBob Schwammkopf"
+  },
+  {
+   "emoji": "🐭🧀🐱",
+   "titel": "Tom und Jerry"
+  },
+  {
+   "emoji": "🦁🧙‍♂️🚪",
+   "titel": "Die Chroniken von Narnia"
+  },
+  {
+   "emoji": "👊🧼",
+   "titel": "Fight Club"
+  },
+  {
+   "emoji": "🎬🦈🌪️",
+   "titel": "Sharknado"
+  },
+  {
+   "emoji": "🐷🕸️🕷️",
+   "titel": "Schweinchen Wilbur"
+  },
+  {
+   "emoji": "🎭👻🎵",
+   "titel": "Das Phantom der Oper"
+  },
+  {
+   "emoji": "🌌🛸🦝",
+   "titel": "Guardians of the Galaxy"
+  }
+ ],
+ "red_flags": [
+  "putzt nur einmal pro Tag Zähne",
+  "lässt die Zahnpastatube immer offen",
+  "duscht abends nie vor dem Schlafengehen",
+  "wechselt die Bettwäsche zweimal im Jahr",
+  "lässt benutzte Teller tagelang in der Spüle stehen",
+  "stellt die leere Milchpackung zurück in den Kühlschrank",
+  "wechselt nie die Klopapierrolle",
+  "lässt nasse Handtücher auf dem Bett liegen",
+  "legt die Wäsche nie zusammen",
+  "lässt Mama noch die Wäsche waschen",
+  "hat einen Stuhl, auf dem sich seit Monaten Klamotten stapeln",
+  "lässt nach dem Kochen die Küche wie ein Schlachtfeld zurück",
+  "trägt Straßenschuhe in der Wohnung",
+  "schneidet sich die Fußnägel im Wohnzimmer",
+  "antwortet auf Nachrichten erst nach fünf Tagen",
+  "antwortet nur mit fünfminütigen Sprachnachrichten",
+  "schreibt nur „ok“ und sonst nichts",
+  "liest Nachrichten sofort und antwortet nie",
+  "benutzt in jeder Nachricht mindestens fünf Emojis",
+  "schreibt „hdl“ statt „Ich liebe dich“",
+  "telefoniert nur auf Lautsprecher, auch im Zug",
+  "hat 12.000 ungelesene Mails",
+  "schaut beim Essen dauernd aufs Handy",
+  "hat den Handyton immer auf voller Lautstärke",
+  "schickt dir um 3 Uhr nachts Reels",
+  "hat 47 offene Tabs und schließt nie einen",
+  "liked nachts um 2 alte Fotos vom Ex",
+  "redet bei jedem Date über den Ex",
+  "ist mit allen Exen noch „super gut befreundet“",
+  "fragt dich, ob du ihn auch als Wurm noch lieben würdest",
+  "folgt 900 Leuten, die nicht zurückfolgen",
+  "schlägt nie selbst ein Treffen vor",
+  "fragt jedes Mal, wo ihr essen geht, und sagt dann „egal“",
+  "sagt bei jeder Restaurantwahl „egal“ und mag dann nichts davon",
+  "bringt zu jedem Treffen Mama mit",
+  "hat noch nie „Entschuldigung“ gesagt",
+  "postet eure Streits als Story",
+  "schaut eure Serie heimlich ohne dich weiter",
+  "spoilert jede Serie",
+  "hat den Namen des Ex tätowiert",
+  "nennt dich in der Öffentlichkeit „Hasenpups“",
+  "erzählt Fremden deine Geheimnisse",
+  "gibt nie zu, sich verfahren zu haben",
+  "gießt erst die Milch und dann die Cornflakes ein",
+  "isst Cornflakes mit Wasser",
+  "isst Pizza mit Messer und Gabel",
+  "findet Pizza eklig",
+  "will Ananas auf allem",
+  "schmatzt beim Essen",
+  "isst dir das Essen vom Teller",
+  "sagt „Ich hab keinen Hunger“ und isst dann deine Pommes",
+  "fotografiert jedes Essen, bevor es gegessen werden darf",
+  "bestellt in jedem Restaurant Schnitzel mit Pommes",
+  "findet Pfeffer zu scharf",
+  "isst nur beige Lebensmittel",
+  "isst Nutella mit Senf",
+  "lässt immer genau einen Bissen auf dem Teller übrig",
+  "trinkt deinen letzten Schluck aus",
+  "knabbert sich die Haut von den Lippen",
+  "kommt immer genau zehn Minuten zu spät",
+  "ist bei allem eine halbe Stunde zu früh da",
+  "steht jeden Tag um 5 Uhr auf und weckt dich",
+  "klatscht, wenn das Flugzeug landet",
+  "jammert über wirklich alles",
+  "kommentiert alles mit „Das hätte ich anders gemacht“",
+  "erklärt dir Dinge, die du studiert hast",
+  "gewinnt jede Diskussion mit „Ich hab da mal was gelesen“",
+  "erzählt jeden Witz zweimal",
+  "lacht über die eigenen Witze, bevor die Pointe kommt",
+  "spricht von sich in der dritten Person",
+  "singt unter der Dusche laut und falsch",
+  "pfeift ständig vor sich hin",
+  "kann nicht flüstern",
+  "kommentiert im Kino jede Szene laut",
+  "hört Podcasts in doppelter Geschwindigkeit und erzählt dir alles nach",
+  "liest dir jeden Abend dein Horoskop vor",
+  "fragt bei jeder Panne zuerst, welches Sternzeichen du bist",
+  "schläft bei jedem Film nach zehn Minuten ein",
+  "will jeden Film erst nach 40 Minuten Trailer-Suche aussuchen",
+  "zieht nachts die komplette Bettdecke zu sich",
+  "schnarcht wie ein Presslufthammer",
+  "dreht die Heizung im Sommer auf 26 Grad",
+  "reißt im Winter alle Fenster auf",
+  "verliert ständig den Schlüssel",
+  "kann sich im Restaurant nie entscheiden",
+  "plant jeden Urlaub minutengenau in Excel",
+  "packt erst eine Stunde vor dem Flug",
+  "fährt auf der Autobahn immer auf der Mittelspur",
+  "benutzt nie den Blinker",
+  "hupt bei jeder roten Ampel",
+  "stellt sich im Supermarkt in jede Schlange und wechselt dauernd",
+  "bezahlt beim Bäcker mit Karte für ein Brötchen",
+  "rechnet bei jeder Rechnung auf den Cent genau auf",
+  "teilt jede Rechnung per App, auch einen Kaffee",
+  "sammelt Plastiktüten in einer Plastiktüte",
+  "hält jedes Kabel und jeden Karton „für später“ auf",
+  "feiert Weihnachten schon ab September",
+  "ist Fan vom größten Rivalen deines Lieblingsvereins",
+  "wirft bei Brettspielen das Brett um, sobald es knapp wird",
+  "schummelt bei jedem Spieleabend",
+  "will jeden Sonntag um 6 Uhr wandern gehen",
+  "redet laut mit den Pflanzen",
+  "duzt jeden, auch die Polizei",
+  "trägt Socken in Sandalen",
+  "trägt zu jedem Anlass Crocs",
+  "schenkt dir jedes Jahr Socken",
+  "benutzt heimlich deine Zahnbürste",
+  "hört ausschließlich Schlager",
+  "postet täglich auf TikTok, obwohl es keiner schaut",
+  "hat noch nie einen Harry-Potter-Film gesehen und will es auch nicht",
+  "geht nie ohne Powerbank, Pflaster und Regenschirm aus dem Haus",
+  "beendet jedes Telefonat mit „Tschüss, tschüss, tschü-üss“"
+ ],
+ "minigames": [
+  {
+   "id": "quiz",
+   "name": "Wissensfrage",
+   "regel": "Die App stellt eine Frage. Wer zuerst die richtige Antwort ruft, kriegt den Punkt. Wer zuerst 2 Punkte hat, gewinnt."
+  },
+  {
+   "id": "schaetzen",
+   "name": "Schätzfrage",
+   "regel": "Beide tippen geheim eine Zahl ein. Wer näher an der Lösung liegt, gewinnt."
+  },
+  {
+   "id": "nennen",
+   "name": "Wer nennt mehr …",
+   "regel": "Abwechselnd etwas zum Thema nennen. Nach dem Thema entscheidet ihr, ob mit Timer (6 Sekunden pro Zug) oder ohne. Wer stockt, etwas doppelt sagt oder Quatsch nennt, verliert."
+  },
+  {
+   "id": "koffer",
+   "name": "Ich packe meinen Koffer",
+   "regel": "Abwechselnd alle bisherigen Sachen in der richtigen Reihenfolge aufsagen und eine neue dazupacken. Die App schreibt mit. Wer einen Fehler macht, verliert."
+  },
+  {
+   "id": "hoeher",
+   "name": "Höher oder tiefer",
+   "regel": "Ein Thema wird gezogen, z. B. Berge, Städte oder Promi-Größen. Ihr schätzt abwechselnd, ob der nächste Wert höher oder tiefer ist. Wer zuerst falsch liegt, verliert."
+  },
+  {
+   "id": "zeit",
+   "name": "Zeitstrahl",
+   "regel": "Vier zufällige Ereignisse. Ruft die Reihenfolge vom ältesten zum neuesten, z. B. „3, 1, 4, 2“. Wer zuerst komplett richtig liegt, gewinnt. Die Auflösung zeigt alle Jahreszahlen."
+  },
+  {
+   "id": "kopf",
+   "name": "Kopfrechnen",
+   "regel": "Wer zuerst das richtige Ergebnis ruft, kriegt den Punkt. Wer zuerst 3 Punkte hat, gewinnt."
+  },
+  {
+   "id": "zahlen",
+   "name": "Zahlen merken",
+   "regel": "Eine Zahlenfolge blinkt kurz auf, dann tippst du sie ein. Jede Runde kommt eine Ziffer dazu. Wer patzt, während der andere es schafft, verliert."
+  },
+  {
+   "id": "blind",
+   "name": "10 Sekunden blind",
+   "regel": "Stoppuhr starten und nach genau 10 Sekunden stoppen. Nach 3 Sekunden verschwindet die Anzeige. Wer näher an 10,00 liegt, gewinnt."
+  },
+  {
+   "id": "schnapp",
+   "name": "Schnapp!",
+   "regel": "Das Handy liegt zwischen euch und zeigt Wörter. Erscheint „SCHNAPP“, tippt ihr so schnell wie möglich auf euren eigenen Namen (es bleibt 3 Sekunden stehen). Wer zuerst tippt, gewinnt. Wer bei einem falschen Wort tippt, verliert."
+  },
+  {
+   "id": "rueck",
+   "name": "Rückwärts buchstabieren",
+   "regel": "Jemand Neutrales liest ein Wort vor, du buchstabierst es rückwärts, ohne aufs Handy zu schauen. Die Wörter werden länger. Wer patzt, während der andere es schafft, verliert."
+  },
+  {
+   "id": "begriff",
+   "name": "Begriff erfinden",
+   "regel": "Gesucht ist der Name für etwas Obskures. Beide erfinden geheim einen Namen, die App mischt sie mit dem echten. Die Wettenden raten, welcher echt ist. Wer mehr Leute reinlegt, gewinnt."
+  },
+  {
+   "id": "starr",
+   "name": "Starr-Duell",
+   "regel": "Ihr schaut euch in die Augen. Wer zuerst blinzelt, lacht oder wegschaut, verliert. Die Wettenden dürfen versuchen, den Duellanten zum Lachen zu bringen, auf den sie nicht gesetzt haben (ohne Anfassen)."
+  },
+  {
+   "id": "welle",
+   "name": "Wellenlänge",
+   "regel": "Eine neutrale Person bewertet geheim Situationen von 1 bis 10: mit wem aus der Runde sie den Ernstfall meistern würde, mit welchem Tier sie verreist, welches Urlaubsziel, welches Thema bei der Millionenfrage oder welche Macke beim Traumpartner. Die Duellanten schätzen geheim, welche Zahl sie gewählt hat. Wer näher dran ist, holt den Punkt. Wer zuerst 2 Punkte hat, gewinnt. Die neutrale Person wettet diese Runde nicht, setzt aber darauf, dass bei der ersten Situation einer genau trifft."
+  },
+  {
+   "id": "farbe",
+   "name": "Farbe, nicht Wort",
+   "regel": "Ein Farbwort erscheint in einer anderen Farbe. Tippe auf die Farbe, die das Wort nennt, nicht auf die Schriftfarbe. Pro Wort hast du 3 Sekunden. Es geht weiter, bis du danebentippst. Wer mehr in Folge schafft, gewinnt."
+  },
+  {
+   "id": "salat",
+   "name": "Buchstabensalat",
+   "regel": "Ein Wort erscheint mit vertauschten Buchstaben. Wer es zuerst richtig ruft, holt den Punkt. Wer zuerst 2 Punkte hat, gewinnt."
+  },
+  {
+   "id": "slf",
+   "name": "Stadt-Land-Fluss Blitz",
+   "regel": "Die App zieht einen Buchstaben und eine Kategorie. Wer zuerst etwas Passendes ruft, holt den Punkt. Wer zuerst 3 Punkte hat, gewinnt."
+  },
+  {
+   "id": "emoji",
+   "name": "Emoji-Kino",
+   "regel": "Ein Filmtitel als Emoji-Rätsel. Wer zuerst den richtigen Film ruft, holt den Punkt. Wer zuerst 2 Punkte hat, gewinnt."
+  }
+ ],
+ "_hinweis": "Aus der App extrahiert. Regeltexte enthalten teils alte Wörter (Wettende, gesetzt): beim Texten immer umformulieren (Tippende, getippt)."
+}

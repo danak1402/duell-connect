@@ -1,0 +1,557 @@
+{
+ "hinweis": "Redaktionsplan. status: offen | entwurf | geplant | live. Nur der Prüfer setzt entwurf, nur Daniels ok setzt geplant.",
+ "advent": [
+  {
+   "date": "2026-12-01",
+   "slot": "18",
+   "day": 1,
+   "spiel": "schaetzfrage",
+   "spiel_name": "Schätzfrage",
+   "bg": "gruen",
+   "morgen": "Zeitstrahl",
+   "status": "geplant"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "18",
+   "day": 2,
+   "spiel": "zeitstrahl",
+   "spiel_name": "Zeitstrahl",
+   "bg": "rot",
+   "morgen": "Höher oder tiefer",
+   "status": "geplant"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "18",
+   "day": 3,
+   "spiel": "hoeher_tiefer",
+   "spiel_name": "Höher oder tiefer",
+   "bg": "weiss",
+   "morgen": "Emoji-Kino",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "18",
+   "day": 4,
+   "spiel": "emoji_kino",
+   "spiel_name": "Emoji-Kino",
+   "bg": "gruen",
+   "morgen": "Wissensfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "18",
+   "day": 5,
+   "spiel": "wissensfrage",
+   "spiel_name": "Wissensfrage",
+   "bg": "rot",
+   "morgen": "Schätzfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "18",
+   "day": 6,
+   "spiel": "schaetzfrage",
+   "spiel_name": "Schätzfrage",
+   "bg": "weiss",
+   "morgen": "Zeitstrahl",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "18",
+   "day": 7,
+   "spiel": "zeitstrahl",
+   "spiel_name": "Zeitstrahl",
+   "bg": "gruen",
+   "morgen": "Höher oder tiefer",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "18",
+   "day": 8,
+   "spiel": "hoeher_tiefer",
+   "spiel_name": "Höher oder tiefer",
+   "bg": "rot",
+   "morgen": "Emoji-Kino",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "18",
+   "day": 9,
+   "spiel": "emoji_kino",
+   "spiel_name": "Emoji-Kino",
+   "bg": "weiss",
+   "morgen": "Wissensfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "18",
+   "day": 10,
+   "spiel": "wissensfrage",
+   "spiel_name": "Wissensfrage",
+   "bg": "gruen",
+   "morgen": "Schätzfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "18",
+   "day": 11,
+   "spiel": "schaetzfrage",
+   "spiel_name": "Schätzfrage",
+   "bg": "rot",
+   "morgen": "Zeitstrahl",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "18",
+   "day": 12,
+   "spiel": "zeitstrahl",
+   "spiel_name": "Zeitstrahl",
+   "bg": "weiss",
+   "morgen": "Höher oder tiefer",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "18",
+   "day": 13,
+   "spiel": "hoeher_tiefer",
+   "spiel_name": "Höher oder tiefer",
+   "bg": "gruen",
+   "morgen": "Emoji-Kino",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "18",
+   "day": 14,
+   "spiel": "emoji_kino",
+   "spiel_name": "Emoji-Kino",
+   "bg": "rot",
+   "morgen": "Wissensfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "18",
+   "day": 15,
+   "spiel": "wissensfrage",
+   "spiel_name": "Wissensfrage",
+   "bg": "weiss",
+   "morgen": "Schätzfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "18",
+   "day": 16,
+   "spiel": "schaetzfrage",
+   "spiel_name": "Schätzfrage",
+   "bg": "gruen",
+   "morgen": "Zeitstrahl",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "18",
+   "day": 17,
+   "spiel": "zeitstrahl",
+   "spiel_name": "Zeitstrahl",
+   "bg": "rot",
+   "morgen": "Höher oder tiefer",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "18",
+   "day": 18,
+   "spiel": "hoeher_tiefer",
+   "spiel_name": "Höher oder tiefer",
+   "bg": "weiss",
+   "morgen": "Emoji-Kino",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "18",
+   "day": 19,
+   "spiel": "emoji_kino",
+   "spiel_name": "Emoji-Kino",
+   "bg": "gruen",
+   "morgen": "Wissensfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "18",
+   "day": 20,
+   "spiel": "wissensfrage",
+   "spiel_name": "Wissensfrage",
+   "bg": "rot",
+   "morgen": "Schätzfrage",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "18",
+   "day": 21,
+   "spiel": "schaetzfrage",
+   "spiel_name": "Schätzfrage",
+   "bg": "weiss",
+   "morgen": "Zeitstrahl",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "18",
+   "day": 22,
+   "spiel": "zeitstrahl",
+   "spiel_name": "Zeitstrahl",
+   "bg": "gruen",
+   "morgen": "Höher oder tiefer",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "18",
+   "day": 23,
+   "spiel": "hoeher_tiefer",
+   "spiel_name": "Höher oder tiefer",
+   "bg": "rot",
+   "morgen": "Großes Finale",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "18",
+   "day": 24,
+   "spiel": "finale",
+   "spiel_name": "Großes Finale",
+   "bg": "weiss",
+   "morgen": null,
+   "status": "offen"
+  }
+ ],
+ "parallel": [
+  {
+   "date": "2026-12-01",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
+   "thema": "Liste: 5 Spiele für die WG-Weihnachtsfeier",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "geplant"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "13",
+   "format": "typen",
+   "beschreibung": "Typen am Tisch: 5 bis 6 Typen, die jeder kennt",
+   "thema": "Typen: Die 6 Typen bei jeder Weihnachtsfeier",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
+   "thema": "Minigame: Spiel 01/18 Schnapp!",
+   "minigame_nr": 1,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "13",
+   "format": "red_flags",
+   "beschreibung": "\"Er ist eine 10/10, aber ...\": Red Flags zum Abstimmen",
+   "thema": "Red Flags: 10/10 aber ... (Weihnachtsedition)",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO)",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "13",
+   "format": "gericht",
+   "beschreibung": "Duell-Gericht oder Wochenrückblick",
+   "thema": "Gericht: Nikolaus-Rückblick",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\": ein Minigame aus der App vorstellen",
+   "thema": "Minigame: Spiel 02/18 Starr-Duell",
+   "minigame_nr": 2,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "13",
+   "format": "typen",
+   "beschreibung": "Typen am Tisch: 5 bis 6 Typen, die jeder kennt",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
+   "thema": null,
+   "minigame_nr": 3,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13",
+   "format": "red_flags",
+   "beschreibung": "\"Er ist eine 10/10, aber ...\": Red Flags zum Abstimmen",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO)",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "13",
+   "format": "gericht",
+   "beschreibung": "Duell-Gericht oder Wochenrückblick",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\": ein Minigame aus der App vorstellen",
+   "thema": null,
+   "minigame_nr": 4,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13",
+   "format": "typen",
+   "beschreibung": "Typen am Tisch: 5 bis 6 Typen, die jeder kennt",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
+   "thema": null,
+   "minigame_nr": 5,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13",
+   "format": "red_flags",
+   "beschreibung": "\"Er ist eine 10/10, aber ...\": Red Flags zum Abstimmen",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO)",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "13",
+   "format": "gericht",
+   "beschreibung": "Duell-Gericht oder Wochenrückblick",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\": ein Minigame aus der App vorstellen",
+   "thema": null,
+   "minigame_nr": 6,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "13",
+   "format": "typen",
+   "beschreibung": "Typen am Tisch: 5 bis 6 Typen, die jeder kennt",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
+   "thema": null,
+   "minigame_nr": 7,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "13",
+   "format": "red_flags",
+   "beschreibung": "\"Er ist eine 10/10, aber ...\": Red Flags zum Abstimmen",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO)",
+   "thema": "Silvester-Liste: Spiele für die Silvesterparty",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "13",
+   "format": "gericht",
+   "beschreibung": "Duell-Gericht oder Wochenrückblick",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\": ein Minigame aus der App vorstellen",
+   "thema": null,
+   "minigame_nr": 8,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "13",
+   "format": "liste",
+   "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
+   "thema": "Silvester-Liste: Spiele für die Silvesterparty",
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "13",
+   "format": "typen",
+   "beschreibung": "Typen am Tisch: 5 bis 6 Typen, die jeder kennt",
+   "thema": null,
+   "minigame_nr": null,
+   "bg": "schwarz",
+   "status": "offen"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "13",
+   "format": "minigame",
+   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
+   "thema": null,
+   "minigame_nr": 9,
+   "bg": "schwarz",
+   "status": "offen"
+  }
+ ]
+}
