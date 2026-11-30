@@ -67,7 +67,14 @@ Höher oder tiefer: ein Thema aus `hoeher_tiefer`, ein Startwert sichtbar, 3 bis
 - `typen`: Cover-zettel, 5 bis 6 `item`s ohne Nummer oder mit, End-zettel „Wer bist du? Markier ihn.“ Kein App-Bezug, Footer `none`.
 - `minigame`: Spiel NN/18 aus `pool.minigames` (nicht Kopfrechnen, nicht Buchstabensalat zuerst). Cover-zettel mit Name, `rules` mit der Regel in 3 Schritten (umformuliert!), `card` „Wer gewinnt bei euch?“, End-zettel. Footer nur auf letzter Slide.
 - `red_flags`: Cover „Er ist eine 10/10, aber ...“ bzw. „Sie ist ...“, 5 bis 6 `card`s mit einem Satz aus `red_flags`, End-zettel „Ab welcher bist du raus?“. Footer `none`.
+- `reel` (Sonderformat, 9:16 Video): siehe unten.
 - `gericht`: `bon` mit einem Streitfall aus dem Alltag am Spieletisch, Urteil zum Abstimmen in den Kommentaren. Footer `none`.
+
+**Reel** (`"format": "reel"` in der spec, 1080x1920, Video ohne Ton). Gleiche Bausteine wie im Carousel, die 4:5-Bühne liegt 200px unter der Oberkante, Bons hängen trotzdem von ganz oben. Jede Slide hat `dauer` in Sekunden.
+- Aufbau Quiz-Reel: Hook-`zettel` (2,0 s), dann 2 bis 3 Runden aus Frage (`card` oder `four_cards`, 3,5 bis 4,5 s) und Auflösung (`solution` oder `bon`, 2,5 s), dann End-`zettel` mit Weiterschick-Aufforderung (2,5 s, Footer nur hier).
+- Gesamt 12 bis 22 Sekunden, maximal 8 Slides. Wenig Text pro Slide, alles in 2 Sekunden lesbar. Erste Slide muss ohne Ton sofort neugierig machen.
+- `stage.py` baut automatisch `reel.mp4` und `cover.jpg`. Layout-Prüfung meldet zusätzlich, wenn Papier unten in der TikTok-Leiste liegt.
+- Buffer: Instagram `metadata {"instagram":{"type":"reel","shouldShareToFeed":true}}`, TikTok `{"tiktok":{"title":"..."}}`, Asset `{"video":{"url": <reel.mp4>}}`.
 
 ## Checkliste (Prüfer, alles muss stimmen)
 
@@ -94,6 +101,6 @@ Design
 Organisation „My organization“ (6b0dd895a6d47fe0833c5d54), Zeitzone Europe/Berlin.
 - Instagram 6b0dd9008541f09ecbfbf9d3: `metadata {"instagram":{"type":"post","shouldShareToFeed":true}}`
 - TikTok 6b0dd94b8541f09ecbfbfe0c: `metadata {"tiktok":{"title":"..."}}`
-- Bilder als `assets.images[{url, altText}]` mit den raw-URLs aus `buffer.json`.
-- Pipeline legt nur Entwürfe an (`mode: "saveToDraft"`). Einplanen (`customScheduled` mit `dueAt`) nur nach Daniels „ok“. Nie `shareNow`.
+- Carousel: Bilder als `assets: [{"image":{"url":...,"metadata":{"altText":...}}}]` mit den raw-URLs aus `buffer.json`. Reel: `assets: [{"video":{"url":...}}]`.
+- Pipeline legt nur Entwürfe an (`saveToDraft: true`, `schedulingType: "automatic"`). Einplanen (`customScheduled` mit `dueAt`) nur nach Daniels „ok“. Nie `shareNow`.
 - Free-Plan: höchstens 10 geplante Posts pro Kanal. Vorher mit `list_posts` zählen.

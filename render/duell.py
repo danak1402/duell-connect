@@ -41,20 +41,24 @@ def teeth(w, size=22):
     return f'<svg width="{w}" height="{size}" viewBox="0 0 {w} {size}" style="display:block"><path d="{d} Z" fill="{PAPER}"/></svg>'
 
 # ---------- Grundseite ----------
-def css(bg):
+REEL_TOP = 200   # 4:5-Bühne im 9:16-Bild, oben 200px Luft, unten Platz für die TikTok-Leiste
+
+def css(bg, reel=False):
+    H = 1920 if reel else 1350
     light = bg in ('weiss', 'sand')
     fg = INK if light else PAPER
     shadow = 'rgba(0,0,0,.22)' if light else 'rgba(0,0,0,.33)'
     return f"""
 @import url('{A}/fonts.css');
 *{{box-sizing:border-box;margin:0;padding:0}}
-body{{width:1080px;height:1350px;overflow:hidden;position:relative;background:url('{A}/felt/felt-{bg}.png');font-family:'IBM Plex Mono';color:{INK}}}
+body{{width:1080px;height:{H}px;overflow:hidden;position:relative;background:url('{A}/felt/felt-{bg}.png');font-family:'IBM Plex Mono';color:{INK}}}
 .grain{{position:absolute;inset:0;background:url('{A}/grain.png');pointer-events:none;mix-blend-mode:multiply}}
 .foot{{position:absolute;left:70px;bottom:52px;display:flex;align-items:center;gap:20px;color:{fg}}}
 .foot img{{width:72px;height:72px;border-radius:17px;box-shadow:0 6px 14px rgba(0,0,0,.3)}}
 .foot b{{display:block;font:700 34px/1.05 'Oswald';text-transform:uppercase;letter-spacing:.02em}}
 .foot span{{display:block;font:500 20px 'IBM Plex Mono';letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-top:4px}}
 .onbg{{color:{fg}}}
+.stage{{position:absolute;left:0;top:{REEL_TOP if reel else 0}px;width:1080px;height:1350px}}
 .piece{{position:absolute;filter:drop-shadow(8px 14px 10px {shadow})}}
 .paper{{background:{PAPER};position:relative}}
 .sm{{font-size:24px;letter-spacing:.12em;line-height:1.6;text-transform:uppercase}}
@@ -78,14 +82,17 @@ body{{width:1080px;height:1350px;overflow:hidden;position:relative;background:ur
 
 FOOT = f'<div class="foot"><img src="{A}/icon.png"><div><b>Duell App</b><span>Bald erhältlich</span></div></div>'
 
-def page(bg, body, foot):
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css(bg)}</style></head><body>'
-            f'{body}{FOOT if foot else ""}<div class="grain"></div></body></html>')
+def page(bg, body, foot, reel=False):
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css(bg, reel)}</style></head><body>'
+            f'<div class="stage">{body}{FOOT if foot else ""}</div><div class="grain"></div></body></html>')
 
 # ---------- Bausteine ----------
 class Ctx:
     def __init__(self, spec):
-        self.spec = spec; self.day = spec.get('day', 0); self.i = 0
+        self.spec = spec; self.day = spec.get('day', 0); self.i = 0; self.reel = spec.get('format') == 'reel'
+    def up(self, top, pad):
+        """Bon hängt immer von der Oberkante des Bildes, auch im Reel."""
+        return (top - REEL_TOP, pad + REEL_TOP) if self.reel else (top, pad)
     def head(self):
         r = self.spec.get('header_right') or (f'Türchen {self.day:02d}' if self.day else 'Duell')
         return f'<div class="row sm" style="font-size:22px"><span>Duell</span><span>{r}</span></div><div class="hr" style="margin-top:14px"></div>'
@@ -93,9 +100,9 @@ class Ctx:
         return s.get('rot', ROT[(self.i * 3 + self.day) % len(ROT)])
 
 def advent_cover(c, s):
-    d = c.day
-    return (f'<div class="piece" style="left:250px;top:-30px;width:600px;transform:rotate({s.get("rot", 3.2 if d % 2 else -2.4)}deg)">'
-        '<div class="paper" style="padding:70px 54px 190px">'
+    d = c.day; t, pt = c.up(-30, 70)
+    return (f'<div class="piece fromtop" style="left:250px;top:{t}px;width:600px;transform:rotate({s.get("rot", 3.2 if d % 2 else -2.4)}deg)">'
+        f'<div class="paper" style="padding:{pt}px 54px 190px">'
         '<div class="c sm">DUELL<br>ADVENTSKALENDER 2026</div><div class="hr"></div>'
         f'<div class="row"><span>TÜRCHEN</span><span>{d:02d} / 24</span></div>'
         f'<div class="row"><span>DATUM</span><span>{d:02d}.12.</span></div><div class="hr"></div>'
@@ -137,8 +144,9 @@ def four_cards(c, s):
 
 def solution(c, s):
     rows = ''.join(f'<div class="ans"><span>{a}</span><b>{b}</b></div>' for a, b in s['rows'])
-    return (f'<div class="piece" style="left:240px;top:-40px;width:620px;transform:rotate(-2.4deg)">'
-        f'<div class="paper" style="padding:80px 54px 120px">{c.head()}'
+    t, pt = c.up(-40, 80)
+    return (f'<div class="piece fromtop" style="left:240px;top:{t}px;width:620px;transform:rotate(-2.4deg)">'
+        f'<div class="paper" style="padding:{pt}px 54px 120px">{c.head()}'
         f'<div class="big" style="font-size:96px">{s.get("title","Auflösung.")}</div><div class="hr"></div>{rows}<div class="hr"></div>'
         f'<div class="sm" style="font-size:24px;line-height:1.5">{s.get("note","")}</div>'
         f'<div class="stamp" style="right:40px;bottom:46px;transform:rotate(-9deg)">{s.get("stamp","Geholt")}</div>'
@@ -176,8 +184,9 @@ def bon(c, s):
     """Freier Kassenbon von oben (Rückblick, Ergebnis, Gericht)."""
     rows = ''.join(f'<div class="row"><span>{a}</span><span>{b}</span></div>' for a, b in s.get('rows', []))
     st = f'<div class="stamp" style="right:40px;bottom:46px;transform:rotate(-9deg)">{s["stamp"]}</div>' if s.get('stamp') else ''
-    return (f'<div class="piece" style="left:200px;top:-40px;width:680px;transform:rotate({s.get("rot",-1.8)}deg)">'
-        f'<div class="paper" style="padding:80px 54px 180px">{c.head()}'
+    t, pt = c.up(-40, 80)
+    return (f'<div class="piece fromtop" style="left:200px;top:{t}px;width:680px;transform:rotate({s.get("rot",-1.8)}deg)">'
+        f'<div class="paper" style="padding:{pt}px 54px 180px">{c.head()}'
         f'<div class="big" style="font-size:{s.get("size",96)}px">{s["title"]}</div><div class="hr"></div>{rows}'
         f'{"<div class=hr></div>" if rows else ""}<div class="body" style="font-size:30px">{s.get("text","")}</div>{st}'
         f'</div>{edge(680, "bottom")}</div>')
@@ -191,12 +200,12 @@ def build(spec):
     for i, s in enumerate(spec['slides']):
         c.i = i
         f = foot == 'all' or (isinstance(foot, list) and (i + 1) in foot) or s.get('footer') is True
-        pages.append(page(spec['bg'], TYPES[s['type']](c, s), f))
+        pages.append(page(spec['bg'], TYPES[s['type']](c, s), f, spec.get('format') == 'reel'))
     return pages
 
 # ---------- Layout-Prüfung im Browser ----------
 CHECK_JS = r"""() => {
-  const W=1080,H=1350, out=[];
+  const W=1080,H=document.body.clientHeight, reel=H>1500, out=[];
   const pieces=[...document.querySelectorAll('.piece')];
   const foot=document.querySelector('.foot');
   const fr=foot?foot.getBoundingClientRect():null;
@@ -204,6 +213,8 @@ CHECK_JS = r"""() => {
     const r=p.getBoundingClientRect();
     if(r.left<-10||r.right>W+10) out.push(`Papier ${i+1} ragt seitlich aus dem Bild`);
     if(r.bottom>H-20) out.push(`Papier ${i+1} ragt unten aus dem Bild`);
+    if(reel && r.bottom>H-330) out.push(`Papier ${i+1} liegt in der TikTok-Leiste unten (Reel)`);
+    if(reel && r.top<120 && !p.classList.contains('fromtop')) out.push(`Papier ${i+1} liegt oben unter der App-Leiste (Reel)`);
     if(fr && r.bottom>fr.top-14 && r.right>fr.left && r.left<fr.right) out.push(`Papier ${i+1} überdeckt den Footer`);
   });
   document.querySelectorAll('.big,.q,.letter,.body,.rule span,.ans b').forEach(e=>{
@@ -239,7 +250,7 @@ async def render(spec_path):
     pages = build(spec); report = {}
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path=CHROME, args=['--allow-file-access-from-files'])
-        pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
+        pg = await b.new_page(viewport={'width': 1080, 'height': 1920 if spec.get('format') == 'reel' else 1350})
         for n, html in enumerate(pages, 1):
             fn = out / f'_slide{n}.html'; fn.write_text(html, encoding='utf-8')
             await pg.goto(fn.as_uri()); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)

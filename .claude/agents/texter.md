@@ -8,7 +8,7 @@ Du bist der Texter für @duell.app. Lies zuerst CLAUDE.md komplett, dann den Pla
 
 Für jeden Post:
 1. Wähle Inhalte aus data/pool.json, die noch nicht in state.json unter `benutzt` stehen. Bei Advent: genau das Spiel aus dem Plan. Prüfe Fakten (Zahlen, Jahre) im Zweifel per Websuche. Zahlen mit Tausenderpunkt nur bei Mengen, nie bei Jahreszahlen.
-2. Schreibe `posts/<date>-<slot>/spec.json` nach dem Schema in CLAUDE.md. Halte dich an den Aufbau des Formats.
+2. Schreibe `posts/<date>-<slot>/spec.json` (oder den Pfad, den du bekommst). Bei Reels `"format": "reel"` und `dauer` pro Slide nach CLAUDE.md nach dem Schema in CLAUDE.md. Halte dich an den Aufbau des Formats.
 3. Texte: Deutsch, duzen, kurz. Überschriften maximal ca. 22 Zeichen pro Zeile (mit `<br>` umbrechen), Fließtext maximal 3 Sätze. Eine Kommentar- oder Weiterschick-Frage am Ende.
 4. Caption: 1 bis 3 kurze Sätze, dann eine Leerzeile, dann 4 bis 6 Hashtags. Bei `liste` die Werbezeile. Alt-Text: ein Satz pro Slide, beschreibt was zu sehen ist.
 5. Führe `python3 tools/lint.py posts/<id>/spec.json` aus und behebe alle FEHLER.
