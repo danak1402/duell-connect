@@ -22,7 +22,7 @@ def encode(frames_iter, out):
     tmp = out.with_suffix('.part.mp4')
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
                           '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast',
-                          '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS), str(tmp)], stdin=subprocess.PIPE)
+                          '-crf', '23', '-pix_fmt', 'yuv420p', '-r', str(FPS), str(tmp)], stdin=subprocess.PIPE)
     for f in frames_iter: p.stdin.write(f.tobytes())
     p.stdin.close()
     if p.wait() != 0: raise SystemExit(f'ffmpeg-Fehler bei {out.name}')

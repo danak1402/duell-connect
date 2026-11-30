@@ -54,7 +54,7 @@ def lint(spec):
     return hard, warn
 
 if __name__ == '__main__':
-    p = Path(sys.argv[1]); spec = json.loads(p.read_text(encoding='utf-8'))
+    p = Path(sys.argv[1]); p = p / 'spec.json' if p.is_dir() else p; spec = json.loads(p.read_text(encoding='utf-8'))
     hard, warn = lint(spec)
     for h in hard: print('FEHLER ', h)
     for w in warn: print('HINWEIS', w)
