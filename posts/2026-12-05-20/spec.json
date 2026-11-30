@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-05",
+ "slot": "20",
+ "kind": "parallel",
+ "format": "reel",
+ "bg": "schwarz",
+ "header_right": "Quiz",
+ "footer": [
+  6
+ ],
+ "werbung": false,
+ "slides": [
+  {
+   "type": "zettel",
+   "dauer": 2.0,
+   "rot": -1.6,
+   "title": "Höher oder tiefer<br>als der<br><span class=\"red\">Kölner Dom?</span>",
+   "mute": "Startwert: 157 m. Zwei Runden. Tipp schnell.",
+   "top": 300,
+   "size": 96
+  },
+  {
+   "type": "card",
+   "dauer": 4.0,
+   "rot": 1.4,
+   "label": "Kölner Dom: 157 m",
+   "text": "Elbphilharmonie?",
+   "sub": "Höher oder tiefer?",
+   "top": 420
+  },
+  {
+   "type": "solution",
+   "dauer": 2.5,
+   "rows": [
+    [
+     "Kölner Dom",
+     "157 m"
+    ],
+    [
+     "Elbphilharmonie",
+     "110 m"
+    ]
+   ],
+   "note": "Tiefer. Ganze 47 m drunter.<br><br>",
+   "stamp": "Tiefer"
+  },
+  {
+   "type": "card",
+   "dauer": 4.0,
+   "rot": -1.2,
+   "label": "Elbphilharmonie: 110 m",
+   "text": "Cheops-Pyramide?",
+   "sub": "Höher oder tiefer?",
+   "top": 420
+  },
+  {
+   "type": "solution",
+   "dauer": 2.5,
+   "rows": [
+    [
+     "Elbphilharmonie",
+     "110 m"
+    ],
+    [
+     "Cheops-Pyramide",
+     "139 m"
+    ]
+   ],
+   "note": "Höher. Früher sogar 147 m,<br>die Spitze fehlt heute.<br><br>",
+   "stamp": "Höher"
+  },
+  {
+   "type": "zettel",
+   "dauer": 2.5,
+   "rot": 1.0,
+   "title": "Schick das deinem<br><span class=\"red\">Duellpartner.</span>",
+   "mute": "Wer mehr richtig hat, holt die Runde. Wer hatte beide?",
+   "top": 330,
+   "size": 92
+  }
+ ],
+ "caption": "Höher oder tiefer, Bauwerke-Edition. Ein Startwert, zwei Runden. Schick es deinem Duellpartner: Wer hat beide richtig?\n\n#quiz #höherodertiefer #allgemeinwissen #bauwerke #freunde",
+ "tiktok_title": "Höher oder tiefer als der Kölner Dom? Schaffst du beide Runden?",
+ "alts": [
+  "Zettel auf schwarzem Filz: Höher oder tiefer als der Kölner Dom? Startwert 157 Meter, zwei Runden.",
+  "Tippschein: Kölner Dom 157 Meter, ist die Elbphilharmonie höher oder tiefer?",
+  "Kassenbon mit Auflösung: Kölner Dom 157 Meter, Elbphilharmonie 110 Meter, Stempel Tiefer.",
+  "Tippschein: Elbphilharmonie 110 Meter, ist die Cheops-Pyramide höher oder tiefer?",
+  "Kassenbon mit Auflösung: Elbphilharmonie 110 Meter, Cheops-Pyramide 139 Meter, Stempel Höher.",
+  "Zettel: Schick das deinem Duellpartner, wer mehr richtig hat, holt die Runde."
+ ]
+}
