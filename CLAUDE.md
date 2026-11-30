@@ -3,7 +3,11 @@
 Dieses Repo baut die täglichen Carousels für Instagram und TikTok (@duell.app) und hostet die Bilder für Buffer.
 Zielgruppe 18 bis 26. Gesichtslos, Filz und Papier, kein KI-Look.
 
-## Ablauf eines Content-Laufs (täglich 14:00)
+## Status: Praktikumsmodus (seit 30.11.2026)
+
+Die Agenten bauen und veröffentlichen gerade **nichts selbst**. Daniel und Claude erstellen den Content gemeinsam. Jeder Post, den Daniel freigibt, wird mit spec, Bildern und Daniels Kommentaren unter `data/beispiele/<datum>-<thema>/` abgelegt (`notiz.md`: was Daniel gut fand, was er geändert haben wollte, warum). Jede Kritik landet zusätzlich als Regel in `data/feedback.md`. Das ist der Lernstoff, bevor die Agenten wieder eingesetzt werden.
+
+## Ablauf eines Content-Laufs (pausiert)
 
 1. `python3 tools/next.py` zeigt die Posts für **morgen** (13:00 Parallel, 18:00 Advent). Nur Posts mit `"bauen": true` bauen. Posts mit Status `geplant` oder `live` nie anfassen.
 2. **texter** schreibt `posts/<YYYY-MM-DD>-<HH>/spec.json`.

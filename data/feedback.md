@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-11-30, Whamageddon-Carousel (Texter hat Thema selbst gewählt)
+- Daniel: "krautig schlecht, hat überhaupt nichts mit App zu tun".
+- Regel: Jeder Post hat einen klaren Bezug zu Duell: zum Spielprinzip (zwei werden gezogen, Minigame, alle tippen, Showdown), zu den Minigames oder zu Situationen am Spieletisch, die man mit Duell lösen würde. Reine Trend- oder Popkultur-Themen ohne App-Bezug sind raus, auch wenn sie Reichweite versprechen.
+- Regel: Reichweite ist kein Selbstzweck. Ein Post, der nichts über Duell erzählt, ist für uns wertlos.
+
+## 2026-11-30, Praktikumsmodus
+- Daniel: Die Agenten sind "im Schülerpraktikum". Daniel und Claude bauen den Content gemeinsam, die Agenten lernen nur mit. Erst wenn eine Zeit lang Content entstanden ist, der Daniel gefällt, werden sie wieder selbst eingesetzt.
+- Lernstoff: data/beispiele/ (freigegebene Posts mit Daniels Kommentaren) und diese Datei.
+
 ## 2026-11-30, Test-Reel "Höher oder tiefer" (Slideshow aus Carousel-Slides)
 - Daniel: "sieht aus als hätte es ein 5-Jähriger geschnitten", "das Format ist arsch für ein Reel".
 - Regel: Ein Reel ist nie ein animiertes Carousel. Keine 4:5-Zettel mit Zoom und Wisch im Hochformat.
