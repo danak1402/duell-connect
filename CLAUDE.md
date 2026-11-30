@@ -21,6 +21,8 @@ Montags 9:00 läuft zusätzlich **trend-scout** und schreibt `data/trends.md`.
 | `state.json` | Bereits benutzte Fragen, Ereignisse, Filme, vorgestellte Minigames |
 | `data/pool.json` | Fragenpool aus der App: schaetzfrage, wissensfrage, zeitstrahl_sets, zeitstrahl_einzeln, hoeher_tiefer, emoji_kino, red_flags, minigames |
 | `data/trends.md` | Wochen-Trends vom trend-scout |
+| `data/feedback.md` | Daniels Feedback und Regeln daraus. **Jeder Agent liest das zuerst.** |
+| `data/reel-playbook.md` | Wie gute Reels gebaut werden (Hook, Schnitt, Ton), mit Quellen |
 | `render/duell.py` | Renderer: spec.json zu 1080x1350 JPGs plus Layout-Prüfung |
 | `tools/lint.py` | Text-Prüfung (verbotene Wörter, Zeichen) |
 | `tools/stage.py` | lint, render, push, schreibt `buffer.json` |
@@ -70,11 +72,7 @@ Höher oder tiefer: ein Thema aus `hoeher_tiefer`, ein Startwert sichtbar, 3 bis
 - `reel` (Sonderformat, 9:16 Video): siehe unten.
 - `gericht`: `bon` mit einem Streitfall aus dem Alltag am Spieletisch, Urteil zum Abstimmen in den Kommentaren. Footer `none`.
 
-**Reel** (`"format": "reel"` in der spec, 1080x1920, Video ohne Ton). Gleiche Bausteine wie im Carousel, die 4:5-Bühne liegt 200px unter der Oberkante, Bons hängen trotzdem von ganz oben. Jede Slide hat `dauer` in Sekunden.
-- Aufbau Quiz-Reel: Hook-`zettel` (2,0 s), dann 2 bis 3 Runden aus Frage (`card` oder `four_cards`, 3,5 bis 4,5 s) und Auflösung (`solution` oder `bon`, 2,5 s), dann End-`zettel` mit Weiterschick-Aufforderung (2,5 s, Footer nur hier).
-- Gesamt 12 bis 22 Sekunden, maximal 8 Slides. Wenig Text pro Slide, alles in 2 Sekunden lesbar. Erste Slide muss ohne Ton sofort neugierig machen.
-- `stage.py` baut automatisch `reel.mp4` und `cover.jpg`. Layout-Prüfung meldet zusätzlich, wenn Papier unten in der TikTok-Leiste liegt.
-- Buffer: Instagram `metadata {"instagram":{"type":"reel","shouldShareToFeed":true}}`, TikTok `{"tiktok":{"title":"..."}}`, Asset `{"video":{"url": <reel.mp4>}}`.
+**Reel** (9:16 Video): Das alte Slideshow-Reel ist verworfen (siehe data/feedback.md). Reels folgen data/reel-playbook.md. Ablauf: Recherche, dann Skript (`posts/<id>/script.md`), Daniel gibt "go", erst dann wird das Video gebaut.
 
 ## Checkliste (Prüfer, alles muss stimmen)
 
