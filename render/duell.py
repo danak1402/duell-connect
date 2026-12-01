@@ -80,7 +80,7 @@ body{{width:1080px;height:{H}px;overflow:hidden;position:relative;background:url
 .chip{{display:inline-block;border:3px solid {INK};padding:6px 16px;margin:0 12px 12px 0;font:500 24px 'IBM Plex Mono';letter-spacing:.08em;text-transform:uppercase}}
 """
 
-FOOT = f'<div class="foot"><img src="{A}/icon.png"><div><b>Duell App</b><span>Bald erhältlich</span></div></div>'
+FOOT = f'<div class="foot"><img src="{A}/icon.png"><div><b>Duell App</b><span>Jetzt im App Store</span></div></div>'
 
 def page(bg, body, foot, reel=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css(bg, reel)}</style></head><body>'
