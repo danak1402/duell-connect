@@ -95,7 +95,7 @@ Design
 - Farben nur aus dem Design System: Papier #F3F0E8, Tinte #2a2622, Grau #5E584D, Duell-Rot #B3341F.
 - Platz über Umlauten: Großbuchstaben mit Umlaut dürfen nicht in die Zeile darüber ragen.
 - Stempel liegt nie auf Text. Papier überdeckt nie den Footer. Nichts ragt seitlich aus dem Bild.
-- Footer „Duell App / Bald erhältlich“: Advent auf allen Slides, Parallel nur auf der Duell-Slide. Kein Stempel „Unsere eigene App“.
+- Footer „Duell App / Jetzt im App Store“: Advent auf allen Slides, Parallel nur auf der Duell-Slide. Kein Stempel „Unsere eigene App“.
 - Maximal 10 Slides.
 
 ## Buffer

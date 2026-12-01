@@ -35,7 +35,7 @@ Spalte "Voiceover" gilt für Version 1 (Daniel spricht). In Version 2 (nur Text)
 | 12,5 bis 13,3 | App-Einschub als flache Grafik: Titel-Karte "10 Sekunden blind" aus dem Screen, kräftiger Zoom rein bis der Titel das Bild füllt. | kein zusätzlicher Text | (Pause) | Musik bricht ab, nur noch Ticken |
 | 13,3 bis 19,5 | Showdown, längste Einstellung. Split auf Papier: oben Bon Lena, unten Bon Sina, beide drucken langsam von oben ins Bild. Bon Lena stoppt bei 9,87. Kamera fährt nah. Dann Bon Sina: Ziffern laufen, Pause, 10,02. | 13,4 s "Wer stoppt näher an 10,00?" / 15,5 s "Lena: 9,87" / 18,0 s "Sina: 10,02" | "Showdown. Zehn Sekunden stoppen, ohne Anzeige." (Pause) "Lena." (Pause) "Sina." | Ticken, Bondrucker-Surren beim Ausdrucken, Stille vor 10,02 |
 | 19,5 bis 21,5 | Payoff: Stempel "SINA GEWINNT" knallt quer über Sinas Bon. Harter Schnitt auf den Tisch: Zwei Hände schieben die zwei Sina-Tippscheine zu sich, der Lena-Tippschein wird zerknüllt. | 19,6 s "Richtig getippt?" / 20,4 s "Du räumst ab." | "Wer richtig lag, räumt ab." | Stempel-Knall, Musik kommt mit vollem Beat zurück, Zerknüll-Geräusch |
-| 21,5 bis 25,0 | Close: Ein Zettel wird von unten ins Bild geschoben und füllt es. Auf 23,5 s Footer "Duell App / Bald erhältlich" unten im Safe-Bereich. Letztes Bild bleibt 1 s stehen, kein abruptes Ende. | 21,6 s "Schick das der Person," / 22,3 s "gegen die du antreten willst." / 23,5 s Footer | "Schick das der Person, gegen die du antreten willst." | Zettel-Rascheln, letzter Beat der Musik, ein leiser Stempel auf den Footer |
+| 21,5 bis 25,0 | Close: Ein Zettel wird von unten ins Bild geschoben und füllt es. Auf 23,5 s Footer "Duell App / Jetzt im App Store" unten im Safe-Bereich. Letztes Bild bleibt 1 s stehen, kein abruptes Ende. | 21,6 s "Schick das der Person," / 22,3 s "gegen die du antreten willst." / 23,5 s Footer | "Schick das der Person, gegen die du antreten willst." | Zettel-Rascheln, letzter Beat der Musik, ein leiser Stempel auf den Footer |
 
 Zahlen im Showdown: Lena liegt 0,13 daneben, Sina 0,02. Sina gewinnt, das passt zur Regel aus pool.json ("Wer näher an 10,00 liegt, gewinnt").
 
@@ -84,7 +84,7 @@ Alle Screens als flache Grafik, kein Handy-Rahmen, keine Hand, die ein Handy hä
 - 3 Tippscheine mit Zähnen: "Tom: Lena", "Max: Sina", "Jonas: Sina".
 - 2 Bons für den Showdown: "Lena 9,87" und "Sina 10,02", in voller Länge zum Ausdrucken-Animieren.
 - 2 Stempel in Duell-Rot: "LENA VS SINA" und "SINA GEWINNT".
-- 1 End-Zettel mit dem Send-Ask, Footer "Duell App / Bald erhältlich".
+- 1 End-Zettel mit dem Send-Ask, Footer "Duell App / Jetzt im App Store".
 - Filz grün als Tisch (assets/felt), Papier füllt aber in fast jedem Frame das Bild.
 
 **Gefilmt (falls echt gedreht wird)**
