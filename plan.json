@@ -266,12 +266,13 @@
   {
    "date": "2026-12-03",
    "slot": "13",
-   "format": "minigame",
-   "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
-   "thema": "Minigame: Spiel 01/18 Schnapp!",
-   "minigame_nr": 1,
+   "format": "reel",
+   "beschreibung": "Papierfiguren-Reel mit Stimme (Christian Plasa, ElevenLabs)",
+   "thema": "Reel 02: Welcher Freund glaubt nicht an dich",
+   "minigame_nr": null,
    "bg": "schwarz",
-   "status": "offen"
+   "status": "geplant",
+   "notiz": "Minigame Spiel 01/18 Schnapp! braucht neuen Termin"
   },
   {
    "date": "2026-12-04",
