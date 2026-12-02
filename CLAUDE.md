@@ -26,6 +26,7 @@ Montags 9:00 läuft zusätzlich **trend-scout** und schreibt `data/trends.md`.
 | `data/pool.json` | Fragenpool aus der App: schaetzfrage, wissensfrage, zeitstrahl_sets, zeitstrahl_einzeln, hoeher_tiefer, emoji_kino, red_flags, minigames |
 | `data/trends.md` | Wochen-Trends vom trend-scout |
 | `data/feedback.md` | Daniels Feedback und Regeln daraus. **Jeder Agent liest das zuerst.** |
+| `data/hooks.md` | Hook-Vorlagen auf Deutsch, nach Kategorie, mit Duell-Versionen. Für Slide 1 und erste Caption-Zeile |
 | `data/reel-playbook.md` | Wie gute Reels gebaut werden (Hook, Schnitt, Ton), mit Quellen |
 | `render/duell.py` | Renderer: spec.json zu 1080x1350 JPGs plus Layout-Prüfung |
 | `tools/lint.py` | Text-Prüfung (verbotene Wörter, Zeichen) |

@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-03",
+ "slot": "18",
+ "kind": "advent",
+ "day": 3,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 03",
+ "werbung": false,
+ "status": "offen",
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Höher oder tiefer",
+   "menge_label": "Karten",
+   "menge": "4",
+   "headline": "Karte D<br>ist fies."
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Tipps an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Karten richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "STARTKARTE",
+   "text": "Heidi Klum",
+   "size": 110,
+   "sub": "Geboren 1973.<br>Ist jede nächste Person älter oder jünger als die Person davor?"
+  },
+  {
+   "type": "four_cards",
+   "title": "Älter oder jünger?",
+   "size": 48,
+   "items": [
+    [
+     "A",
+     "Leonardo DiCaprio"
+    ],
+    [
+     "B",
+     "Elon Musk"
+    ],
+    [
+     "C",
+     "Brad Pitt"
+    ],
+    [
+     "D",
+     "Til Schweiger"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "A  DiCaprio: jünger",
+     "11.11.1974"
+    ],
+    [
+     "B  Musk: älter",
+     "28.06.1971"
+    ],
+    [
+     "C  Pitt: älter",
+     "18.12.1963"
+    ],
+    [
+     "D  Schweiger: jünger",
+     "19.12.1963"
+    ]
+   ],
+   "note": "Start: Heidi Klum, 01.06.1973.<br>Schweiger: einen Tag nach Pitt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Emoji-Kino",
+   "teaser": "Welcher Film versteckt sich hinter den Emojis?"
+  }
+ ],
+ "caption": "Brad Pitt oder Til Schweiger: Wer ist älter? Türchen 03 von 24. Vier Promis, immer älter oder jünger als die Karte davor. Schick deine Tipps an deinen Duellpartner, bevor er die Lösung sieht.\n\n#adventskalender #höherodertiefer #quiz #promis #freunde",
+ "tiktok_title": "Türchen 03: Brad Pitt oder Til Schweiger, wer ist älter?",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 03, Spiel Höher oder tiefer, Karte D ist fies",
+  "Regeln für Türchen 03",
+  "Startkarte: Heidi Klum, geboren 1973. Ist jede nächste Person älter oder jünger als die davor?",
+  "Älter oder jünger als die Karte davor? A Leonardo DiCaprio, B Elon Musk, C Brad Pitt, D Til Schweiger",
+  "Auflösung: Heidi Klum 01.06.1973, A DiCaprio jünger 11.11.1974, B Musk älter 28.06.1971, C Pitt älter 18.12.1963, D Schweiger jünger 19.12.1963",
+  "Morgen: Türchen 04, Emoji-Kino"
+ ]
+}
