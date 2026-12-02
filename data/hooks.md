@@ -2,7 +2,7 @@
 
 Daniel hat am 2.12.2026 eine Sammlung von 50 Hook-Vorlagen geschickt (Instagram-Carousel „200+ hook templates“, Kategorien Warning, Proof + Story, Curiosity, Relatable, List + How-to). Hier sind sie auf Deutsch und auf Duell zugeschnitten. Jeder Hook muss den Bezug zur App behalten (siehe feedback.md) und die Sprachregeln einhalten: kein Wett-Vokabular, kein Alkohol, kein „·“, keine Gedankenstriche, Hooks unter 8 Wörtern.
 
-Wo der Hook steht: auf Slide 1 (Advent: Feld `headline` im `advent_cover`) und in der ersten Caption-Zeile. Beide dürfen verschieden sein.
+**Nur für Videos und Reels** (Daniel, 2.12.2026). Der Hook steht in den ersten 1 bis 2 Sekunden des Reels, als Text im Bild und gesprochen. Carousels bleiben wie sie sind: Das Advent-Titelbild behält Aufbau und Text („24 Tage. 24 Duelle.“), Captions starten wie bisher mit „Türchen NN von 24.“
 
 ## Warnung
 | Vorlage | Duell-Version |
@@ -74,12 +74,8 @@ Wo der Hook steht: auf Slide 1 (Advent: Feld `headline` im `advent_cover`) und i
 | Genau das sagst du, wenn X. | Genau das sagst du, wenn du verloren hast. |
 | Probier das heute Abend, danke mir morgen. | Probier das heute Abend. Dank mir morgen. |
 
-## Welche Kategorie für welches Format
-- **Adventskalender:** Neugier oder Warnung auf dem Bon („Karte D ist fies.“, „Wir lagen alle falsch.“). In der Caption die Frage selbst als Hook („Brad Pitt oder Til Schweiger: Wer ist älter?“).
-- **Listen (13 Uhr):** Liste und Anleitung („Speicher das für …“, „5 Spiele, die nichts kosten.“).
-- **Typen am Tisch / Red Flags:** Wiedererkennen („POV: …“, „Dieser Moment, wenn …“).
-- **Reels:** Warnung oder Wiedererkennen in den ersten 1 bis 2 Sekunden.
+## Welche Kategorie für welche Reel-Art
+- **Minigame-Reels und Showdown-Momente:** Wiedererkennen („POV: Dein Name wird als Nächstes gezogen.“, „Dieser Moment, wenn alle gegen dich tippen.“).
+- **App-Vorstellung:** Neugier oder Warnung („Du brauchst kein Brettspiel. Du brauchst Gegner.“, „Spiel nicht Werwolf, bevor du das kennst.“).
+- **Quiz-Reels:** Neugier („Klingt dumm, holt aber das Türchen.“).
 - **Kommentar-Hook am Ende** (wie das Original „Comment HOOKS“): nur wenn wir wirklich etwas schicken. Sonst eine echte Frage an die Runde.
-
-## Eingesetzt
-- 2026-12-03, Türchen 03 (Höher oder tiefer, Promi-Alter): Bon „Karte D ist fies.“ (Neugier), Caption „Brad Pitt oder Til Schweiger: Wer ist älter?“

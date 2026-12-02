@@ -2,6 +2,12 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-02, Türchen 03 (Höher oder tiefer) und Hooks
+- Daniel: Hooks nur für Videos und Reels übernehmen. Titelslide des Adventskalenders von Aufbau und Text her gleich lassen.
+- Regel: `advent_cover` immer ohne eigene `headline` („24 Tage. 24 Duelle.“). Caption startet mit „Türchen NN von 24.“ Hook-Vorlagen (data/hooks.md) nur in Reels.
+- Daniel: Bei Höher oder tiefer sollen alle Karten mit der Startkarte verglichen werden, nicht jeweils mit der Karte davor.
+- Regel: Höher oder tiefer im Adventskalender = Startkarte plus 4 Karten, jede Karte wird nur mit der Startkarte verglichen („Älter als Klum?“).
+
 ## 2026-11-30, Whamageddon-Carousel (Texter hat Thema selbst gewählt)
 - Daniel: "krautig schlecht, hat überhaupt nichts mit App zu tun".
 - Regel: Jeder Post hat einen klaren Bezug zu Duell: zum Spielprinzip (zwei werden gezogen, Minigame, alle tippen, Showdown), zu den Minigames oder zu Situationen am Spieletisch, die man mit Duell lösen würde. Reine Trend- oder Popkultur-Themen ohne App-Bezug sind raus, auch wenn sie Reichweite versprechen.

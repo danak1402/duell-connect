@@ -26,7 +26,7 @@ Montags 9:00 läuft zusätzlich **trend-scout** und schreibt `data/trends.md`.
 | `data/pool.json` | Fragenpool aus der App: schaetzfrage, wissensfrage, zeitstrahl_sets, zeitstrahl_einzeln, hoeher_tiefer, emoji_kino, red_flags, minigames |
 | `data/trends.md` | Wochen-Trends vom trend-scout |
 | `data/feedback.md` | Daniels Feedback und Regeln daraus. **Jeder Agent liest das zuerst.** |
-| `data/hooks.md` | Hook-Vorlagen auf Deutsch, nach Kategorie, mit Duell-Versionen. Für Slide 1 und erste Caption-Zeile |
+| `data/hooks.md` | Hook-Vorlagen auf Deutsch, nach Kategorie, mit Duell-Versionen. Nur für Reels |
 | `data/reel-playbook.md` | Wie gute Reels gebaut werden (Hook, Schnitt, Ton), mit Quellen |
 | `render/duell.py` | Renderer: spec.json zu 1080x1350 JPGs plus Layout-Prüfung |
 | `tools/lint.py` | Text-Prüfung (verbotene Wörter, Zeichen) |
@@ -67,7 +67,7 @@ Alle Bausteine nehmen optional `rot` (Grad, nur aus der festen Liste -2.4, -1.8,
 1. `advent_cover` 2. `rules` (Beitrag an Duellpartner schicken, er schickt seine Antwort bevor er die Lösung sieht, wer näher dran/mehr richtig hat holt das Türchen) 3. Frage(n) als `card` oder `four_cards` 4. `solution` 5. `tomorrow` mit dem Spiel von morgen.
 
 Rotation: Schätzfrage 1, 6, 11, 16, 21. Zeitstrahl 2, 7, 12, 17, 22. Höher oder tiefer 3, 8, 13, 18, 23. Emoji-Kino 4, 9, 14, 19. Wissensfrage 5, 10, 15, 20. Großes Finale 24 (je eine Frage aus jedem Spiel).
-Höher oder tiefer: ein Thema aus `hoeher_tiefer`, ein Startwert sichtbar, 3 bis 4 Karten „höher oder tiefer?“, Auflösung mit allen Werten. Jahreszahlen nie mit Tausenderpunkt.
+Höher oder tiefer: ein Thema aus `hoeher_tiefer`, ein Startwert sichtbar, 4 Karten, die jeweils **nur mit der Startkarte** verglichen werden (z. B. „Älter als Klum?“), Auflösung mit allen Werten. Titelbild immer ohne eigene `headline`. Jahreszahlen nie mit Tausenderpunkt.
 
 **Parallel 13:00** (immer schwarzer Filz, header_right passend z. B. „Spieleabend“, „Typen am Tisch“, „Spiel 03/18“, „Red Flags“):
 - `liste`: Cover-zettel, 5 `item`s, End-zettel mit Kommentarfrage. Duell ist einer der Plätze (nicht immer Platz 1), Footer nur auf dieser Slide, `"werbung": true` und Caption-Zeile „Werbung: Duell (Platz X) ist unsere eigene App.“ Duell-Text: „Jede Runde: Zwei Namen. Ein Minigame. Alle tippen. Wer richtig liegt, räumt ab. So wird aus jedem Duell ein Showdown.“ Chips: „3 bis 10 Leute“, „Ein Handy“.
