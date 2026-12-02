@@ -5,6 +5,7 @@ from pathlib import Path
 
 HART = [
     (r'\bwett\w*|\bgewett\w*', 'Wett-Vokabular (Tipp/tippen verwenden)'),
+    (r'partyspiel', 'Duell nie Partyspiel nennen'),
     (r'\beinsatz\b|\beinsätze\b|\bpot\b|\bquoten?\b|\bjackpot\b|\bzocken\b|\bglücksspiel', 'Glücksspiel-Vokabular'),
     (r'alkohol|\bbier\b|\bshots?\b|\bwein\b|\bsaufen|\bbesoffen|\btrinkspiel|vortrinken|\bprost\b|\bschnaps|\bvodka|\bcocktail|\bkater\b',
      'Alkohol, auch angedeutet'),
