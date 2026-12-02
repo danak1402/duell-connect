@@ -2,6 +2,11 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-02, Grün im Reel vs. Adventskalender
+- Daniel: Das Grün im Reel vom 2.12. (13 Uhr) ist ein anderes als bei Türchen 01. Einheitlich nach CI bleiben.
+- Befund: Reel-Filz im Mittel etwa RGB 17/40/29 mit dunkler Vignette, Türchen 01 und `felt-gruen.png` etwa RGB 31/77/58.
+- Regel: Reels und Carousels nutzen denselben Filz aus `assets/felt/` in Originalhelligkeit. Kein Abdunkeln, keine Vignette, kein Spotlight. Vor dem Rendern eines Reels den Filzwert gegen `felt-gruen.png` prüfen.
+
 ## 2026-12-02, Türchen 03 (Höher oder tiefer) und Hooks
 - Daniel: Hooks nur für Videos und Reels übernehmen. Titelslide des Adventskalenders von Aufbau und Text her gleich lassen.
 - Regel: `advent_cover` immer ohne eigene `headline` („24 Tage. 24 Duelle.“). Caption startet mit „Türchen NN von 24.“ Hook-Vorlagen (data/hooks.md) nur in Reels.

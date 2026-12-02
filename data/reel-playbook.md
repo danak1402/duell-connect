@@ -189,3 +189,7 @@ Billig-Signale (jedes einzelne ist ein Grund zur Ablehnung)
 [S28] https://wyzowl.com/kinetic-typography/
 [S29] https://studioliddell.com/news/advertising-an-app-the-creative-first-playbook
 [S30] /home/claude/duell-connect/data/feedback.md
+
+
+## CI-Regel Filz (2.12.2026)
+Der Hintergrund im Reel ist exakt der Filz aus `assets/felt/` (Grün: `felt-gruen.png`, etwa RGB 31/77/58), ohne Abdunkeln, Vignette oder Spotlight. Daniel hat den dunkleren Grünton im Reel vom 2.12. beanstandet.
