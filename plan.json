@@ -277,12 +277,13 @@
   {
    "date": "2026-12-04",
    "slot": "13",
-   "format": "red_flags",
-   "beschreibung": "\"Er ist eine 10/10, aber ...\": Red Flags zum Abstimmen",
-   "thema": "Red Flags: 10/10 aber ... (Weihnachtsedition)",
+   "format": "reel",
+   "beschreibung": "Antwort-Reel auf Kommentar, Daniel postet selbst per „Mit Video antworten“ (Leon)",
+   "thema": "Reel 03: Kostet Duell was?",
    "minigame_nr": null,
    "bg": "schwarz",
-   "status": "offen"
+   "status": "geplant",
+   "notiz": "Red Flags (Weihnachtsedition) braucht neuen Termin"
   },
   {
    "date": "2026-12-05",
