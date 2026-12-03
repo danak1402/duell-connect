@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-06",
+ "slot": "18",
+ "kind": "advent",
+ "day": 6,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 06",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Wer ist das?",
+   "menge_label": "Hinweise",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag an deinen Duellpartner.",
+    "Er schreibt dir, nach welchem Hinweis er es wusste, bevor er die Lösung anschaut.",
+    "Wer weniger Hinweise braucht, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "HINWEIS 1",
+   "text": "Ich lebte im 4. Jahrhundert in einer Stadt, die heute in der Türkei liegt.",
+   "size": 60
+  },
+  {
+   "type": "card",
+   "label": "HINWEIS 2",
+   "text": "Ich war dort Bischof.",
+   "size": 80
+  },
+  {
+   "type": "card",
+   "label": "HINWEIS 3",
+   "text": "Der Legende nach warf ich drei armen Schwestern heimlich Gold ins Haus.",
+   "size": 60
+  },
+  {
+   "type": "card",
+   "label": "HINWEIS 4",
+   "text": "Mein Gedenktag ist heute.",
+   "size": 80
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Wer",
+     "Nikolaus von Myra"
+    ],
+    [
+     "Was",
+     "Bischof"
+    ],
+    [
+     "Wann",
+     "4. Jahrhundert"
+    ]
+   ],
+   "note": "Darum stehen heute Stiefel vor der Tür."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Zeitstrahl",
+   "teaser": "Was kam zuerst?"
+  }
+ ],
+ "caption": "Türchen 06 von 24. Wer ist das? Vier Hinweise, einer nach dem anderen. Schreib deinem Duellpartner, nach welchem Hinweis du es wusstest. Wer braucht weniger?\n\n#adventskalender #nikolaus #werbinich #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 06: Wer ist das?",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 06, Spiel Wer ist das?",
+  "Regeln für Türchen 06",
+  "Hinweis 1: Ich lebte im 4. Jahrhundert in einer Stadt, die heute in der Türkei liegt.",
+  "Hinweis 2: Ich war dort Bischof.",
+  "Hinweis 3: Der Legende nach warf ich drei armen Schwestern heimlich Gold ins Haus.",
+  "Hinweis 4: Mein Gedenktag ist heute.",
+  "Auflösung: Nikolaus von Myra, Bischof, 4. Jahrhundert. Darum stehen heute Stiefel vor der Tür.",
+  "Morgen: Türchen 07, Zeitstrahl"
+ ]
+}
