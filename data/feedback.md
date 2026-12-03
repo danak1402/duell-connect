@@ -2,6 +2,10 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-03, KI-Kennzeichnung
+- Daniel: KI-Kennzeichnung immer aus.
+- Regel: In Buffer bei Instagram und TikTok immer `isAiGenerated: false` setzen.
+
 ## 2026-12-03, Reel 02 „Welcher Freund glaubt nicht an dich“ (bisher bester Post)
 - Ergebnis am Abend des Posting-Tags: über 7.000 Aufrufe, 130 Mal an Freunde geschickt, 130 Mal gespeichert, über 115 Likes, Account bei 24 Followern.
 - Was drin war: Hook mit sozialem Konflikt (Freund glaubt nicht an dich), Papierfiguren auf Filz, Stimme Christian Plasa (ElevenLabs), Spielerklärung in einem Zug, Verrats-Pointe (bester Freund tippt gegen dich), Schluss „Schick das dem Freund, der garantiert gegen dich tippen würde“.
