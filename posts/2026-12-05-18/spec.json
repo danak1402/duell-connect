@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-05",
+ "slot": "18",
+ "kind": "advent",
+ "day": 5,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 05",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Wissensfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Antworten an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Wie heißt die Hauptstadt von Australien?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Welches ist das größte Organ des Menschen?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Welches Element hat das chemische Symbol „Fe“?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "Canberra"
+    ],
+    [
+     "Frage 2",
+     "Die Haut"
+    ],
+    [
+     "Frage 3",
+     "Eisen"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Wer ist das?",
+   "teaser": ""
+  }
+ ],
+ "caption": "Türchen 05 von 24. Drei Wissensfragen, eine davon ist eine Falle. Schick deine Antworten an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #wissensquiz #allgemeinwissen #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 05: Drei Wissensfragen",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 05, Spiel Wissensfrage",
+  "Regeln für Türchen 05",
+  "Frage 1: Wie heißt die Hauptstadt von Australien?",
+  "Frage 2: Welches ist das größte Organ des Menschen?",
+  "Frage 3: Welches Element hat das chemische Symbol Fe?",
+  "Auflösung: Canberra, die Haut, Eisen",
+  "Morgen: Türchen 06, Wer ist das?"
+ ]
+}
