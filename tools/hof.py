@@ -25,9 +25,9 @@ INTRO = page(f'''<div class="p" style="left:0;right:0;top:250px;text-align:cente
 <div style="font:700 210px/0.92 Oswald;color:{PAPER};text-transform:uppercase">Hall of<br><span style="color:#F2C14E">Fame</span></div>
 <div style="font:500 30px 'IBM Plex Mono';letter-spacing:.16em;text-transform:uppercase;color:{PAPER};margin-top:26px">So kommst du rein</div></div>
 {step_html}
-<div class="p" style="left:170px;top:1500px;width:740px;transform:rotate(1.4deg)">{zet(740, '<div style="font:500 34px/1.45 IBM Plex Mono;text-align:center">Wir prüfen deinen Score.<br>Landest du in den <b>Top 3</b>,<br>kommst du in die Hall of Fame.</div>', '18px 30px 20px')}</div>''')
+<div class="p" style="left:170px;top:1500px;width:740px;transform:rotate(1.4deg)">{zet(740, '<div style="font:500 34px/1.45 IBM Plex Mono;text-align:center">Wir prüfen deinen Score.<br>Landest du in den <b>Top 5</b>,<br>kommst du in die Hall of Fame.</div>', '18px 30px 20px')}</div>''')
 
-GAMES = {'takt': ('Takt halten', 'Abweichung im Schnitt', '00 ms'), 'blind': ('10 Sekunden blind', 'Gestoppte Zeit', '00,00 s'), 'zahlen': ('Zahlen merken', 'Längste Folge', '00 Ziffern')}
+GAMES = {'takt': ('Takt halten', 'Abweichung im Schnitt', '00 ms'), 'blind': ('10 Sekunden blind', 'Gestoppte Zeit', '00,00 s'), 'zahlen': ('Zahlen merken', 'Längste Folge', '00 Ziffern'), 'wort': ('Wort, nicht Farbe', 'Richtige Wörter in Folge', '00 Wörter')}
 def score(key, handle='', value=None):
     name, lab, v0 = GAMES[key]; v = value or v0
     return page(f'''<div class="p" style="left:0;right:0;top:250px;text-align:center"><div style="font:700 110px/1 Oswald;color:{PAPER};text-transform:uppercase;filter:drop-shadow(0 6px 0 rgba(0,0,0,.3))">Hall of <span style="color:#F2C14E">Fame</span></div></div>
@@ -48,6 +48,7 @@ bars = ''.join(f'<div style="width:62px;height:{h}px;background:{INK if i!=2 els
 COVERS = {
  'takt': cover(f'<div style="display:flex;gap:30px;align-items:flex-end;height:150px">{bars}</div><div style="font:700 110px/1 Oswald;text-transform:uppercase;margin-top:28px">Takt</div>'),
  'blind': cover(f'<div style="font:700 210px/1 Oswald;letter-spacing:-4px">10<span style="color:{RED}">,</span>00</div><div style="font:700 70px/1 Oswald;text-transform:uppercase;margin-top:10px;color:{MUTE}">blind</div>'),
+ 'wort': cover(f'<div style="font:700 230px/1 Oswald;color:{INK};letter-spacing:4px">ROT</div><div style="font:700 56px/1 Oswald;text-transform:uppercase;margin-top:14px;color:{MUTE}">Wort, nicht Farbe</div>'),
  'zahlen': cover(f'<div style="font:700 180px/1 Oswald;letter-spacing:6px">47<span style="color:{RED}">1</span>9</div><div style="font:700 70px/1 Oswald;text-transform:uppercase;margin-top:16px;color:{MUTE}">Ziffern</div>'),
 }
 import sys as _s

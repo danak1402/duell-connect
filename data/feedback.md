@@ -3,8 +3,8 @@
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
 ## 2026-12-03, Hall of Fame (Story-Highlights)
-- Drei Highlights: Takt halten (ms), 10 Sekunden blind (s, Abstand zu 10,00), Zahlen merken (Ziffern). Je die 3 besten Scores sichtbar, schlechtere Story fliegt raus. Gemeinsame Intro-Story, runde Cover mit „Hall of Fame“.
-- Workflow: Daniel schreibt „neuer Hall of Fame in Spiel X, Score Y“. Story erzeugen mit `python3 tools/hof.py "takt=142 ms"` (Schlüssel takt, blind, zahlen). „Aufgestellt von“ bleibt immer leer, Daniel markiert die Person selbst.
+- Drei Highlights: Takt halten (ms), 10 Sekunden blind (s, Abstand zu 10,00), Wort, nicht Farbe (richtige Wörter in Folge). Je die 3 besten Scores sichtbar, schlechtere Story fliegt raus. Gemeinsame Intro-Story, runde Cover mit „Hall of Fame“.
+- Workflow: Daniel schreibt „neuer Hall of Fame in Spiel X, Score Y“. Story erzeugen mit `python3 tools/hof.py "takt=142 ms"` (Schlüssel takt, blind, wort). „Aufgestellt von“ bleibt immer leer, Daniel markiert die Person selbst.
 
 ## 2026-12-03, KI-Kennzeichnung
 - Daniel: KI-Kennzeichnung immer aus.
