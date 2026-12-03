@@ -299,12 +299,12 @@
   {
    "date": "2026-12-06",
    "slot": "13",
-   "format": "gericht",
-   "beschreibung": "Duell-Gericht oder Wochenrückblick",
-   "thema": "Gericht: Nikolaus-Rückblick",
+   "format": "reel",
+   "beschreibung": "Papierfiguren-Reel, Christian, Freundschafts-Anzeige",
+   "thema": "Reel 05: Unpopular Opinion, dieses Spiel macht Freundschaften kaputt",
    "minigame_nr": null,
    "bg": "schwarz",
-   "status": "offen"
+   "status": "geplant"
   },
   {
    "date": "2026-12-07",
