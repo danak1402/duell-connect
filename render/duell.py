@@ -156,7 +156,7 @@ def tomorrow(c, s):
     return (f'<div class="piece" style="left:90px;top:180px;width:820px;transform:rotate(-2deg)">'
         f'{edge(820, "top")}<div class="paper" style="padding:40px 60px 60px">{c.head()}'
         f'<div class="big" style="line-height:1.18">Morgen:<br><span class="red">Türchen {c.day+1:02d}.</span></div>'
-        f'<div class="mute" style="margin-top:26px">{s["spiel"]}. {s["teaser"]}</div>'
+        f'<div class="mute" style="margin-top:26px">{s["spiel"] if s["spiel"][-1] in "?!." else s["spiel"] + "."}{" " + s["teaser"] if s.get("teaser") else ""}</div>'
         f'</div>{edge(820, "bottom")}</div>'
         '<div class="onbg" style="position:absolute;left:90px;top:960px;font:500 34px/1.4 IBM Plex Mono">'
         f'{s.get("cta","Folg uns, damit dein<br>Duellpartner nicht vorne liegt.")}</div>')
