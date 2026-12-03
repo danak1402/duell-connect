@@ -2,6 +2,11 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-03, Reel 02 „Welcher Freund glaubt nicht an dich“ (bisher bester Post)
+- Ergebnis am Abend des Posting-Tags: über 7.000 Aufrufe, 130 Mal an Freunde geschickt, 130 Mal gespeichert, über 115 Likes, Account bei 24 Followern.
+- Was drin war: Hook mit sozialem Konflikt (Freund glaubt nicht an dich), Papierfiguren auf Filz, Stimme Christian Plasa (ElevenLabs), Spielerklärung in einem Zug, Verrats-Pointe (bester Freund tippt gegen dich), Schluss „Schick das dem Freund, der garantiert gegen dich tippen würde“.
+- Regel: Reels mit Freundschafts-Konflikt als Hook und Teil-Aufforderung am Ende sind der Maßstab. Neue Reels daran messen.
+
 ## 2026-12-02, Grün im Reel vs. Adventskalender
 - Daniel: Das Grün im Reel vom 2.12. (13 Uhr) ist ein anderes als bei Türchen 01. Einheitlich nach CI bleiben.
 - Befund: Reel-Filz im Mittel etwa RGB 17/40/29 mit dunkler Vignette, Türchen 01 und `felt-gruen.png` etwa RGB 31/77/58.
