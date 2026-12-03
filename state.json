@@ -13,8 +13,16 @@
    "Höhe von Bauwerken: Kölner Dom, Elbphilharmonie, Cheops-Pyramide",
    "Alter von Promis: Heidi Klum vs Klaas Heufer-Umlauf, Boris Becker, Roger Federer, Claudia Schiffer"
   ],
-  "emoji_kino": [],
-  "wissensfrage": [],
+  "emoji_kino": [
+   "Interstellar",
+   "Oben",
+   "Fight Club"
+  ],
+  "wissensfrage": [
+   "Wie heißt die Hauptstadt von Australien?",
+   "Welches ist das größte Organ des Menschen?",
+   "Welches Element hat das chemische Symbol „Fe“?"
+  ],
   "red_flags": []
  },
  "minigames_vorgestellt": [],

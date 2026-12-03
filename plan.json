@@ -39,7 +39,7 @@
    "spiel_name": "Emoji-Kino",
    "bg": "gruen",
    "morgen": "Wissensfrage",
-   "status": "offen"
+   "status": "geplant"
   },
   {
    "date": "2026-12-05",
@@ -49,17 +49,18 @@
    "spiel_name": "Wissensfrage",
    "bg": "rot",
    "morgen": "Schätzfrage",
-   "status": "offen"
+   "status": "geplant"
   },
   {
    "date": "2026-12-06",
    "slot": "18",
    "day": 6,
-   "spiel": "schaetzfrage",
+   "spiel": "wer_ist_das",
    "spiel_name": "Schätzfrage",
    "bg": "weiss",
    "morgen": "Zeitstrahl",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Nikolaus von Myra"
   },
   {
    "date": "2026-12-07",
