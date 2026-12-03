@@ -48,7 +48,7 @@ bars = ''.join(f'<div style="width:62px;height:{h}px;background:{INK if i!=2 els
 COVERS = {
  'takt': cover(f'<div style="display:flex;gap:30px;align-items:flex-end;height:150px">{bars}</div><div style="font:700 110px/1 Oswald;text-transform:uppercase;margin-top:28px">Takt</div>'),
  'blind': cover(f'<div style="font:700 210px/1 Oswald;letter-spacing:-4px">10<span style="color:{RED}">,</span>00</div><div style="font:700 70px/1 Oswald;text-transform:uppercase;margin-top:10px;color:{MUTE}">blind</div>'),
- 'wort': cover(f'<div style="font:700 230px/1 Oswald;color:{INK};letter-spacing:4px">ROT</div><div style="font:700 56px/1 Oswald;text-transform:uppercase;margin-top:14px;color:{MUTE}">Wort, nicht Farbe</div>'),
+ 'wort': cover(f'<div style="font:700 210px/1 Oswald;color:#2E5BBA;letter-spacing:4px">GRÜN</div><div style="font:700 56px/1 Oswald;text-transform:uppercase;margin-top:14px;color:{MUTE}">Wort, nicht Farbe</div>'),
  'zahlen': cover(f'<div style="font:700 180px/1 Oswald;letter-spacing:6px">47<span style="color:{RED}">1</span>9</div><div style="font:700 70px/1 Oswald;text-transform:uppercase;margin-top:16px;color:{MUTE}">Ziffern</div>'),
 }
 import sys as _s
