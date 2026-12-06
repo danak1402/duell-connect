@@ -74,6 +74,22 @@ Daniel hat am 2.12.2026 eine Sammlung von 50 Hook-Vorlagen geschickt (Instagram-
 | Genau das sagst du, wenn X. | Genau das sagst du, wenn du verloren hast. |
 | Probier das heute Abend, danke mir morgen. | Probier das heute Abend. Dank mir morgen. |
 
+## Daniels Hooks (6.12.2026)
+Gesprochen dürfen diese länger sein als 8 Wörter. Im Bild steht dann die kurze Version.
+
+| Vorlage | Duell-Version (gesprochen) | Im Bild |
+|---|---|---|
+| Alle sagen dir X, aber keiner sagt dir Y. | Alle sagen dir, beim Spieleabend gewinnt der Klügste. Keiner sagt dir, dass am Ende deine Freunde entscheiden. | Der Klügste gewinnt? Falsch. |
+| Immer mehr Leute merken gerade, dass X. | Immer mehr Leute merken gerade, welcher Freund nie auf sie tippt. | Welcher Freund tippt nie auf dich? |
+| Wir haben X in eine einzige App gepackt. | Wir haben jahrelange Spieleabende in eine einzige App gepackt. Hier ist, warum sie alles vereint. | Jahre voller Spieleabende. Eine App. |
+| Fang nie X an, wenn du nicht Y. | Fang nie ein Spiel mit deinen Freunden an, wenn du nicht wissen willst, wer gegen dich tippt. | Fang dieses Spiel nicht an. |
+| Beweis mit Zahlen | Tag 1: Top 50 der Quizspiele im App Store. Nach drei Tagen dreistellige Downloads. Und bisher nur 5 Sterne. | Tag 1: Top 50. |
+| X Gründe, warum Y | 3 Gründe, warum gerade alle Duell spielen: eins gegen eins, alle am Tisch tippen, und du kannst dich rauskaufen. | 3 Gründe für Duell |
+
+Regeln dazu:
+- Zahlen (Charts, Downloads, Sterne) nur so verwenden, wie sie am Tag des Postings stimmen. Daniel bestätigt sie vor dem Bau.
+- Kein unbelegter Superlativ wie „die gehypteste App“. Lieber „warum gerade alle Duell spielen“.
+
 ## Welche Kategorie für welche Reel-Art
 - **Minigame-Reels und Showdown-Momente:** Wiedererkennen („POV: Dein Name wird als Nächstes gezogen.“, „Dieser Moment, wenn alle gegen dich tippen.“).
 - **App-Vorstellung:** Neugier oder Warnung („Du brauchst kein Brettspiel. Du brauchst Gegner.“, „Spiel nicht Werwolf, bevor du das kennst.“).
