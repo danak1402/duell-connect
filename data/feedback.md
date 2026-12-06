@@ -2,6 +2,12 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-06, Reel-Baukasten (Daniel)
+- Aufbau ab jetzt: Hook (ein Satz, sofort Text im Bild) -> fester Mittelteil „So geht's in 15 Sekunden“ mit Timer (zeigt 15 s, läuft gestreckt über die ganze Erklärung) -> lustiger Bezug zur Hook plus Schick-CTA.
+- Mittelteil wird nicht neu erzeugt (Stimme: posts/2026-12-07-13, Build: work/reel14.py). Pro Reel nur Hook und Schluss neu, Übergänge liegen an den Timer-Schnitten.
+- Keine lange Story vorweg, wie das Minigame zustande kommt. Da schalten die Leute ab.
+- Fanlager müssen klar zu sehen sein: große „Team“-Banner, VS, Licht auf beide Lager, danach auf das Gewinnerlager.
+
 ## 2026-12-06, Auswertung Reels 01 bis 05 (Instagram, Stand 6.12. nachmittags)
 | Reel | Aufrufe | Shares | Saves | Ø Watch | Länge |
 |---|---|---|---|---|---|
