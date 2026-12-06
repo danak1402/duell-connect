@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-06, Auswertung Reels 01 bis 05 (Instagram, Stand 6.12. nachmittags)
+| Reel | Aufrufe | Shares | Saves | Ø Watch | Länge |
+|---|---|---|---|---|---|
+| 01 Erklär (Leon) | 351 | 11 | 2 | 11,1 s | 32 s |
+| 02 Verrat (Christian) | 34.000 | 722 | 314 | 16,7 s | 38 s |
+| 03 Kostet was (Leon, Kommentar-Antwort) | 3.180 | 58 | 28 | 10,1 s | 46 s |
+| 04 Heute Abend (Christian) | 1.746 | 25 | 8 | 11,0 s | 40 s |
+| 05 Unpopular Opinion (Christian, erst 3 h alt) | 1.717 | 0 | 10 | 11,6 s | 45 s |
+- Regeln: Konkreter Verrat durch eine bestimmte Person schlägt alles. Kürzer ist besser (Ziel 25 bis 35 s). Schluss „Schick das dem Freund, der …“ bringt die meisten Shares. TikTok läuft bisher kaum (unter 120 Aufrufe pro Post).
+
 ## 2026-12-03, Hall of Fame (Story-Highlights)
 - Drei Highlights: Takt halten (ms), 10 Sekunden blind (s, Abstand zu 10,00), Wort, nicht Farbe (richtige Wörter in Folge). Je die 3 besten Scores sichtbar, schlechtere Story fliegt raus. Gemeinsame Intro-Story, runde Cover mit „Hall of Fame“.
 - Workflow: Daniel schreibt „neuer Hall of Fame in Spiel X, Score Y“. Story erzeugen mit `python3 tools/hof.py "takt=142 ms"` (Schlüssel takt, blind, wort). „Aufgestellt von“ bleibt immer leer, Daniel markiert die Person selbst.
