@@ -5,6 +5,7 @@ Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt h
 ## 2026-12-06, Reel-Baukasten (Daniel)
 - Aufbau ab jetzt: Hook (ein Satz, sofort Text im Bild) -> fester Mittelteil „So geht's in 15 Sekunden“ mit Timer (zeigt 15 s, läuft gestreckt über die ganze Erklärung) -> lustiger Bezug zur Hook plus Schick-CTA.
 - Mittelteil wird nicht neu erzeugt (Stimme: posts/2026-12-07-13, Build: work/reel14.py). Pro Reel nur Hook und Schluss neu, Übergänge liegen an den Timer-Schnitten.
+- Hooks betonen, dass Duell neu und spannend ist („In diesem neuen Spiel …“).
 - Keine lange Story vorweg, wie das Minigame zustande kommt. Da schalten die Leute ab.
 - Fanlager müssen klar zu sehen sein: große „Team“-Banner, VS, Licht auf beide Lager, danach auf das Gewinnerlager.
 
