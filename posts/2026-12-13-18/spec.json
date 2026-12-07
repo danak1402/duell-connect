@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-13",
+ "slot": "18",
+ "kind": "advent",
+ "day": 13,
+ "bg": "gruen",
+ "footer": "all",
+ "header_right": "Türchen 13",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Höher oder tiefer",
+   "menge_label": "Karten",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Tipps an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Karten richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "STARTKARTE",
+   "text": "Löwe",
+   "size": 110,
+   "sub": "Männchen, ca. 190 kg.<br>Sind die nächsten vier Tiere schwerer oder leichter?"
+  },
+  {
+   "type": "four_cards",
+   "title": "Schwerer als Löwe?",
+   "size": 48,
+   "items": [
+    [
+     "A",
+     "Tiger"
+    ],
+    [
+     "B",
+     "Strauß"
+    ],
+    [
+     "C",
+     "Eisbär"
+    ],
+    [
+     "D",
+     "Kaiserpinguin"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "A  Tiger: schwerer",
+     "ca. 220 kg"
+    ],
+    [
+     "B  Strauß: leichter",
+     "ca. 120 kg"
+    ],
+    [
+     "C  Eisbär: schwerer",
+     "ca. 450 kg"
+    ],
+    [
+     "D  Pinguin: leichter",
+     "ca. 30 kg"
+    ]
+   ],
+   "note": "Löwe:<br>ca. 190 kg."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Emoji-Kino",
+   "teaser": "Welcher Film versteckt sich hinter den Emojis?"
+  }
+ ],
+ "caption": "Türchen 13 von 24. Der Löwe gegen vier Tiere: Wer ist schwerer, wer leichter? Schick deine Tipps an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #höherodertiefer #quiz #tiere #freunde",
+ "tiktok_title": "Adventskalender Türchen 13: Schwerer oder leichter als ein Löwe?",
+ "alts": [
+  "Kassenbon auf grünem Filz: Duell Adventskalender, Türchen 13, Spiel Höher oder tiefer",
+  "Regeln für Türchen 13",
+  "Startkarte: Löwe, Männchen, ca. 190 kg. Sind die nächsten vier Tiere schwerer oder leichter?",
+  "Schwerer als Löwe? A Tiger, B Strauß, C Eisbär, D Kaiserpinguin",
+  "Auflösung: A Tiger: schwerer ca. 220 kg, B Strauß: leichter ca. 120 kg, C Eisbär: schwerer ca. 450 kg, D Pinguin: leichter ca. 30 kg, Löwe: ca. 190 kg.",
+  "Morgen: Türchen 14, Emoji-Kino"
+ ]
+}
