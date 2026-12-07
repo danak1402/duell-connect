@@ -70,7 +70,8 @@
    "spiel_name": "Zeitstrahl",
    "bg": "gruen",
    "morgen": "Höher oder tiefer",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Konsolen"
   },
   {
    "date": "2026-12-08",
@@ -80,17 +81,19 @@
    "spiel_name": "Höher oder tiefer",
    "bg": "rot",
    "morgen": "Emoji-Kino",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Größe Promis (Lanz)"
   },
   {
    "date": "2026-12-09",
    "slot": "18",
    "day": 9,
    "spiel": "emoji_kino",
-   "spiel_name": "Emoji-Kino",
+   "spiel_name": "Emoji-Kino Xmas Edition",
    "bg": "weiss",
    "morgen": "Wissensfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Xmas Edition"
   },
   {
    "date": "2026-12-10",
@@ -100,7 +103,8 @@
    "spiel_name": "Wissensfrage",
    "bg": "gruen",
    "morgen": "Schätzfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "3 Fragen"
   },
   {
    "date": "2026-12-11",
@@ -110,7 +114,8 @@
    "spiel_name": "Schätzfrage",
    "bg": "rot",
    "morgen": "Zeitstrahl",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "3 Schätzfragen"
   },
   {
    "date": "2026-12-12",
@@ -120,7 +125,8 @@
    "spiel_name": "Zeitstrahl",
    "bg": "weiss",
    "morgen": "Höher oder tiefer",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Social-Media-Starts"
   },
   {
    "date": "2026-12-13",
@@ -130,7 +136,8 @@
    "spiel_name": "Höher oder tiefer",
    "bg": "gruen",
    "morgen": "Emoji-Kino",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Gewicht Tiere (Löwe)"
   },
   {
    "date": "2026-12-14",

@@ -1,27 +1,40 @@
 {
  "benutzt": {
   "schaetzfrage": [
-   "Wie hoch ist der Eiffelturm (in Metern, mit Antennen)?"
+   "Wie hoch ist der Eiffelturm (in Metern, mit Antennen)?",
+   "Wie viele Tasten hat ein Klavier?",
+   "Wie viele Stufen führen im Kölner Dom auf die Aussichtsplattform?",
+   "Wie lang ist der Rhein (in km)?"
   ],
   "zeitstrahl": [
    "Breaking Bad",
    "Die Simpsons",
    "Stranger Things",
-   "Friends"
+   "Friends",
+   "Game Boy, PlayStation, Wii, Pokémon Go",
+   "YouTube, Twitter, Instagram, Snapchat"
   ],
   "hoeher_tiefer": [
    "Höhe von Bauwerken: Kölner Dom, Elbphilharmonie, Cheops-Pyramide",
-   "Alter von Promis: Heidi Klum vs Klaas Heufer-Umlauf, Boris Becker, Roger Federer, Claudia Schiffer"
+   "Alter von Promis: Heidi Klum vs Klaas Heufer-Umlauf, Boris Becker, Roger Federer, Claudia Schiffer",
+   "Körpergröße von Promis: Lanz vs Johnson, Cruise, Swift, Sheeran",
+   "Gewicht von Tieren: Löwe vs Tiger, Strauß, Eisbär, Kaiserpinguin"
   ],
   "emoji_kino": [
    "Interstellar",
    "Oben",
-   "Fight Club"
+   "Fight Club",
+   "Kevin allein zu Haus",
+   "Der Grinch",
+   "Tatsächlich … Liebe"
   ],
   "wissensfrage": [
    "Wie heißt die Hauptstadt von Australien?",
    "Welches ist das größte Organ des Menschen?",
-   "Welches Element hat das chemische Symbol „Fe“?"
+   "Welches Element hat das chemische Symbol „Fe“?",
+   "Welches ist das schnellste Landtier?",
+   "Wie heißt die Hauptstadt von Kanada?",
+   "Wie viele Herzen hat ein Oktopus?"
   ],
   "red_flags": []
  },
