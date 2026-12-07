@@ -7,6 +7,7 @@ Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt h
 - Mittelteil wird nicht neu erzeugt (Stimme: posts/2026-12-07-13, Build: work/reel14.py). Pro Reel nur Hook und Schluss neu, Übergänge liegen an den Timer-Schnitten.
 - Hooks betonen, dass Duell neu und spannend ist („In diesem neuen Spiel …“).
 - Keine lange Story vorweg, wie das Minigame zustande kommt. Da schalten die Leute ab.
+- Zettel und Karten dürfen nie hinter Figuren oder Namensschildern durchlaufen oder sie verdecken. Vor dem Rendern die Einzelbilder genau darauf prüfen.
 - Fanlager müssen klar zu sehen sein: große „Team“-Banner, VS, Licht auf beide Lager, danach auf das Gewinnerlager.
 
 ## 2026-12-06, Auswertung Reels 01 bis 05 (Instagram, Stand 6.12. nachmittags)
