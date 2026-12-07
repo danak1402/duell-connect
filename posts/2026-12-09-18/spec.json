@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-09",
+ "slot": "18",
+ "kind": "advent",
+ "day": 9,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 09",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Emoji-Kino Xmas Edition",
+   "menge_label": "Filme",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Filmen an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "RUNDE 1  LEICHT",
+   "text": "👦🏠🎄",
+   "size": 150,
+   "sub": "Welcher Film?"
+  },
+  {
+   "type": "card",
+   "label": "RUNDE 2  MITTEL",
+   "text": "💚🎁😠",
+   "size": 150,
+   "sub": "Welcher Film?"
+  },
+  {
+   "type": "card",
+   "label": "RUNDE 3  SCHWER",
+   "text": "🇬🇧❤️🪧",
+   "size": 150,
+   "sub": "Welcher Film?"
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Runde 1",
+     "Kevin allein zu Haus"
+    ],
+    [
+     "Runde 2",
+     "Der Grinch"
+    ],
+    [
+     "Runde 3",
+     "Tatsächlich … Liebe"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Wissensfrage",
+   "teaser": "Drei Fragen, null Ausreden."
+  }
+ ],
+ "caption": "Türchen 09 von 24. Emoji-Kino, Xmas Edition: drei Weihnachtsfilme in Emojis, leicht, mittel, schwer. Schick deine Lösungen an deinen Duellpartner, bevor er die Auflösung sieht. Wer hat mehr richtig?\n\n#adventskalender #emojiquiz #weihnachtsfilme #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 09: Welche Weihnachtsfilme sind das?",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 09, Spiel Emoji-Kino Xmas Edition",
+  "Regeln für Türchen 09",
+  "Runde 1, Leicht: Junge, Haus, Weihnachtsbaum",
+  "Runde 2, Mittel: grünes Herz, Geschenk, wütendes Gesicht",
+  "Runde 3, Schwer: britische Flagge, Herz, Schild",
+  "Auflösung: Kevin allein zu Haus, Der Grinch, Tatsächlich … Liebe",
+  "Morgen: Türchen 10, Wissensfrage"
+ ]
+}
