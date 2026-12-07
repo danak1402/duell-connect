@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "slot": "18",
+ "kind": "advent",
+ "day": 7,
+ "bg": "gruen",
+ "footer": "all",
+ "header_right": "Türchen 07",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Zeitstrahl",
+   "menge_label": "Ereignisse",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deiner Reihenfolge an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Ereignisse an der richtigen Stelle hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "four_cards",
+   "title": "Was kam zuerst?",
+   "items": [
+    [
+     "A",
+     "Pokémon Go erscheint"
+    ],
+    [
+     "B",
+     "Game Boy erscheint"
+    ],
+    [
+     "C",
+     "Nintendo Wii erscheint"
+    ],
+    [
+     "D",
+     "Erste PlayStation erscheint"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "B  Game Boy erscheint",
+     1989
+    ],
+    [
+     "D  Erste PlayStation erscheint",
+     1994
+    ],
+    [
+     "C  Nintendo Wii erscheint",
+     2006
+    ],
+    [
+     "A  Pokémon Go erscheint",
+     2016
+    ]
+   ],
+   "note": "Richtig: B D C A<br>Mehr richtige Plätze? Türchen geholt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Höher oder tiefer",
+   "teaser": "Was ist größer, höher oder schwerer?"
+  }
+ ],
+ "caption": "Türchen 07 von 24. Vier Konsolen-Momente, eine Reihenfolge. Schick deinem Duellpartner deine Reihenfolge, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #zeitstrahl #gaming #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 07: Was kam zuerst?",
+ "alts": [
+  "Kassenbon auf grünem Filz: Duell Adventskalender, Türchen 07, Spiel Zeitstrahl",
+  "Regeln für Türchen 07",
+  "Was kam zuerst? A: Pokémon Go erscheint, B: Game Boy erscheint, C: Nintendo Wii erscheint, D: Erste PlayStation erscheint",
+  "Auflösung: B Game Boy erscheint 1989, D Erste PlayStation erscheint 1994, C Nintendo Wii erscheint 2006, A Pokémon Go erscheint 2016",
+  "Morgen: Türchen 08, Höher oder tiefer"
+ ]
+}
