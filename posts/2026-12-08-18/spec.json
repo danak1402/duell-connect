@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-08",
+ "slot": "18",
+ "kind": "advent",
+ "day": 8,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 08",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Höher oder tiefer",
+   "menge_label": "Karten",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Tipps an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Karten richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "STARTKARTE",
+   "text": "Markus Lanz",
+   "size": 110,
+   "sub": "1,81 m groß.<br>Sind die nächsten vier Promis größer oder kleiner als er?"
+  },
+  {
+   "type": "four_cards",
+   "title": "Größer als Lanz?",
+   "size": 48,
+   "items": [
+    [
+     "A",
+     "Dwayne Johnson"
+    ],
+    [
+     "B",
+     "Tom Cruise"
+    ],
+    [
+     "C",
+     "Taylor Swift"
+    ],
+    [
+     "D",
+     "Ed Sheeran"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "A  Johnson: größer",
+     "1,96 m"
+    ],
+    [
+     "B  Cruise: kleiner",
+     "1,70 m"
+    ],
+    [
+     "C  Swift: kleiner",
+     "1,80 m"
+    ],
+    [
+     "D  Sheeran: kleiner",
+     "1,73 m"
+    ]
+   ],
+   "note": "Markus Lanz:<br>1,81 m."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Emoji-Kino",
+   "teaser": "Welcher Film versteckt sich hinter den Emojis?"
+  }
+ ],
+ "caption": "Türchen 08 von 24. Markus Lanz gegen vier Promis: Wer ist größer, wer kleiner? Schick deine Tipps an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #höherodertiefer #quiz #promis #freunde",
+ "tiktok_title": "Adventskalender Türchen 08: Größer oder kleiner als Markus Lanz?",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 08, Spiel Höher oder tiefer",
+  "Regeln für Türchen 08",
+  "Startkarte: Markus Lanz, 1,81 m groß. Sind die nächsten vier Promis größer oder kleiner als er?",
+  "Größer als Lanz? A Dwayne Johnson, B Tom Cruise, C Taylor Swift, D Ed Sheeran",
+  "Auflösung: A Johnson: größer 1,96 m, B Cruise: kleiner 1,70 m, C Swift: kleiner 1,80 m, D Sheeran: kleiner 1,73 m, Markus Lanz: 1,81 m.",
+  "Morgen: Türchen 09, Emoji-Kino"
+ ]
+}
