@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-10",
+ "slot": "18",
+ "kind": "advent",
+ "day": 10,
+ "bg": "gruen",
+ "footer": "all",
+ "header_right": "Türchen 10",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Wissensfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Antworten an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Welches ist das schnellste Landtier?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Wie heißt die Hauptstadt von Kanada?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Wie viele Herzen hat ein Oktopus?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "Gepard"
+    ],
+    [
+     "Frage 2",
+     "Ottawa"
+    ],
+    [
+     "Frage 3",
+     "3"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Schätzfrage",
+   "teaser": "Wer schätzt näher dran?"
+  }
+ ],
+ "caption": "Türchen 10 von 24. Drei Wissensfragen, von leicht bis gemein. Schick deine Antworten an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #wissensquiz #allgemeinwissen #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 10: Drei Wissensfragen",
+ "alts": [
+  "Kassenbon auf grünem Filz: Duell Adventskalender, Türchen 10, Spiel Wissensfrage",
+  "Regeln für Türchen 10",
+  "Frage 1: Welches ist das schnellste Landtier?",
+  "Frage 2: Wie heißt die Hauptstadt von Kanada?",
+  "Frage 3: Wie viele Herzen hat ein Oktopus?",
+  "Auflösung: Gepard, Ottawa, 3",
+  "Morgen: Türchen 11, Schätzfrage"
+ ]
+}
