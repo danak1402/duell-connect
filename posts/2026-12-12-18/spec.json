@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-12",
+ "slot": "18",
+ "kind": "advent",
+ "day": 12,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 12",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Zeitstrahl",
+   "menge_label": "Ereignisse",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deiner Reihenfolge an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Ereignisse an der richtigen Stelle hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "four_cards",
+   "title": "Was kam zuerst?",
+   "items": [
+    [
+     "A",
+     "Twitter startet"
+    ],
+    [
+     "B",
+     "Snapchat startet"
+    ],
+    [
+     "C",
+     "YouTube startet"
+    ],
+    [
+     "D",
+     "Instagram startet"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "C  YouTube startet",
+     2005
+    ],
+    [
+     "A  Twitter startet",
+     2006
+    ],
+    [
+     "D  Instagram startet",
+     2010
+    ],
+    [
+     "B  Snapchat startet",
+     2011
+    ]
+   ],
+   "note": "Richtig: C A D B<br>Mehr richtige Plätze? Türchen geholt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Höher oder tiefer",
+   "teaser": "Was ist größer, höher oder schwerer?"
+  }
+ ],
+ "caption": "Türchen 12 von 24. Vier Apps, eine Reihenfolge. Die Jahre liegen eng beieinander. Schick deinem Duellpartner deine Reihenfolge, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #zeitstrahl #socialmedia #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 12: Was startete zuerst?",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 12, Spiel Zeitstrahl",
+  "Regeln für Türchen 12",
+  "Was kam zuerst? A: Twitter startet, B: Snapchat startet, C: YouTube startet, D: Instagram startet",
+  "Auflösung: C YouTube startet 2005, A Twitter startet 2006, D Instagram startet 2010, B Snapchat startet 2011",
+  "Morgen: Türchen 13, Höher oder tiefer"
+ ]
+}
