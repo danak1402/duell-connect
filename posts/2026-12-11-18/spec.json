@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-11",
+ "slot": "18",
+ "kind": "advent",
+ "day": 11,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 11",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Schätzfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Schätzungen an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer bei mehr Fragen näher dran ist, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Wie viele Tasten hat ein Klavier?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Wie viele Stufen führen im Kölner Dom hoch auf die Aussichtsplattform?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Wie lang ist der Rhein (in km)?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "88 Tasten"
+    ],
+    [
+     "Frage 2",
+     "533 Stufen"
+    ],
+    [
+     "Frage 3",
+     "1233 km"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Zeitstrahl",
+   "teaser": "Was kam zuerst?"
+  }
+ ],
+ "caption": "Türchen 11 von 24. Drei Schätzfragen. Wer bei mehr Fragen näher dran ist, holt das Türchen. Schick deine Schätzungen an deinen Duellpartner, bevor er die Lösung sieht.\n\n#adventskalender #schätzfrage #quiz #köln #freunde",
+ "tiktok_title": "Adventskalender Türchen 11: Drei Schätzfragen",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 11, Spiel Schätzfrage",
+  "Regeln für Türchen 11",
+  "Frage 1: Wie viele Tasten hat ein Klavier?",
+  "Frage 2: Wie viele Stufen führen im Kölner Dom hoch auf die Aussichtsplattform?",
+  "Frage 3: Wie lang ist der Rhein (in km)?",
+  "Auflösung: 88 Tasten, 533 Stufen, 1233 km",
+  "Morgen: Türchen 12, Zeitstrahl"
+ ]
+}
