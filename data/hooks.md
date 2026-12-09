@@ -86,6 +86,8 @@ Gesprochen dürfen diese länger sein als 8 Wörter. Im Bild steht dann die kurz
 | Beweis mit Zahlen | Tag 1: Top 50 der Quizspiele im App Store. Nach drei Tagen dreistellige Downloads. Und bisher nur 5 Sterne. | Tag 1: Top 50. |
 | X Gründe, warum Y | 3 Gründe, warum gerade alle Duell spielen: eins gegen eins, alle am Tisch tippen, und du kannst dich rauskaufen. | 3 Gründe für Duell |
 
+| Erklär-Hook (Daniel, 10.12.) | In diesem Spiel tippst du auf den Freund, dem du den Sieg in einem zufälligen Minispiel eher zutraust. Lass es mich erklären: | Auf wen tippst du? |
+
 Regeln dazu:
 - Zahlen (Charts, Downloads, Sterne) nur so verwenden, wie sie am Tag des Postings stimmen. Daniel bestätigt sie vor dem Bau.
 - Kein unbelegter Superlativ wie „die gehypteste App“. Lieber „warum gerade alle Duell spielen“.
