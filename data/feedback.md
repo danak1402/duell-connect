@@ -2,6 +2,22 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-11, Auswertung Reels 01 bis 09 (Instagram, n = 9, nur Korrelation)
+| Reel | Aufrufe | Shares/Reach | Saves/Reach | Ø Watch |
+|---|---|---|---|---|
+| 02 Verrat | 36.049 | 2,6 % | 1,1 % | 16,6 s |
+| 06 Fang nie | 26.217 | 2,9 % | 1,1 % | 11,4 s |
+| 09 Ganzer Tisch (1 Tag) | 3.660 | 1,8 % | 0,8 % | 14,2 s |
+| 03 Kostet was | 3.254 | 2,1 % | 1,0 % | 10,1 s |
+| 05 Unpopular | 2.062 | 1,9 % | 0,7 % | 11,1 s |
+| 07 Neues Spiel glaubt nicht | 1.844 | 2,0 % | 0,7 % | 11,8 s |
+| 04 Heute Abend | 1.801 | 1,7 % | 0,5 % | 10,8 s |
+| 08 Fünf Sterne | 1.476 | 1,4 % | 0,3 % | 8,7 s |
+| 01 Ruhiger Abend | 382 | 6,1 % | 0,7 % | 11,0 s |
+- Stärkster Faktor: Hook mit Verrat in der 2. Person („wer gegen dich tippt“, „wer nicht an dich glaubt“), im Schnitt etwa 7-mal mehr Aufrufe. Danach Ø Watch-Zeit (r = 0,61) und Christians Stimme.
+- Beide Hits haben eine Save-Rate über 1 %. Social Proof (Fünf Sterne) und positive Geschichten liefen am schwächsten.
+- Dieselbe Hook zweimal (Reel 07 nach 02) hat nicht wieder gezündet: Formulierung variieren.
+
 ## 2026-12-11, Reel-Captions (Daniel: „so jetzt immer“)
 Jede Reel-Caption genau so, kurz und als CTA:
 1. Hook als Frage oder kurzer Satz (höchstens etwa 8 Wörter) plus ein passendes Emoji
