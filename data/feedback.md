@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-11, Reel-Captions (Daniel: „so jetzt immer“)
+Jede Reel-Caption genau so, kurz und als CTA:
+1. Hook als Frage oder kurzer Satz (höchstens etwa 8 Wörter) plus ein passendes Emoji
+2. 👇 Schick das an … (der CTA aus dem Video)
+3. Duell: Link in der Bio.
+4. #spieleabend #freunde #quiz #gamenight #appempfehlung
+Keine Erklärung des Spiels in der Caption.
+
 ## 2026-12-06, Reel-Baukasten (Daniel)
 - Aufbau ab jetzt: Hook (ein Satz, sofort Text im Bild) -> fester Mittelteil „So geht's in 15 Sekunden“ mit Timer (zeigt 15 s, läuft gestreckt über die ganze Erklärung) -> lustiger Bezug zur Hook plus Schick-CTA.
 - Mittelteil wird nicht neu erzeugt (Stimme: posts/2026-12-07-13, Build: work/reel14.py). Pro Reel nur Hook und Schluss neu, Übergänge liegen an den Timer-Schnitten.
