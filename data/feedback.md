@@ -8,6 +8,8 @@ Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt h
 - Hooks betonen, dass Duell neu und spannend ist („In diesem neuen Spiel …“).
 - Keine lange Story vorweg, wie das Minigame zustande kommt. Da schalten die Leute ab.
 - Zettel und Karten dürfen nie hinter Figuren oder Namensschildern durchlaufen oder sie verdecken. Vor dem Rendern die Einzelbilder genau darauf prüfen.
+- Mehrere kleine Hooks im Video (11.12.): Hook, „Bleib dran, gleich kommt der Twist“, Twist in der Mitte, Schluss mit Gedankenspiel. Stimme Satz für Satz als einzelne Takes (work/reel19, timeline.json), damit bei einem komischen Wort nur ein Satz neu muss.
+- Konkrete Minigame-Beispiele statt Kategorien: Hauptstädte Europas, besser bluffen, schnellste Reaktionszeit.
 - Fanlager müssen klar zu sehen sein: große „Team“-Banner, VS, Licht auf beide Lager, danach auf das Gewinnerlager.
 
 ## 2026-12-06, Auswertung Reels 01 bis 05 (Instagram, Stand 6.12. nachmittags)
