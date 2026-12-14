@@ -147,7 +147,8 @@
    "spiel_name": "Emoji-Kino",
    "bg": "rot",
    "morgen": "Wissensfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Filme (Zukunft, Marsianer, Murmeltier)"
   },
   {
    "date": "2026-12-15",
@@ -157,7 +158,8 @@
    "spiel_name": "Wissensfrage",
    "bg": "weiss",
    "morgen": "Schätzfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Japan, Fotosynthese, Neuseeland"
   },
   {
    "date": "2026-12-16",
@@ -167,7 +169,8 @@
    "spiel_name": "Schätzfrage",
    "bg": "gruen",
    "morgen": "Zeitstrahl",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Burj Khalifa, Coca-Cola, Goethe"
   },
   {
    "date": "2026-12-17",
@@ -177,7 +180,8 @@
    "spiel_name": "Zeitstrahl",
    "bg": "rot",
    "morgen": "Höher oder tiefer",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Popkultur"
   },
   {
    "date": "2026-12-18",
@@ -187,7 +191,8 @@
    "spiel_name": "Höher oder tiefer",
    "bg": "weiss",
    "morgen": "Emoji-Kino",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Entfernung von Frankfurt (Paris)"
   },
   {
    "date": "2026-12-19",
@@ -197,7 +202,8 @@
    "spiel_name": "Emoji-Kino",
    "bg": "gruen",
    "morgen": "Wissensfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Filme (Jurassic Park, Karibik, Matrix)"
   },
   {
    "date": "2026-12-20",
@@ -207,7 +213,8 @@
    "spiel_name": "Wissensfrage",
    "bg": "rot",
    "morgen": "Schätzfrage",
-   "status": "offen"
+   "status": "geplant",
+   "thema": "Gitarre, Mona Lisa, Marokko, Knochen"
   },
   {
    "date": "2026-12-21",

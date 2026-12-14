@@ -4,7 +4,10 @@
    "Wie hoch ist der Eiffelturm (in Metern, mit Antennen)?",
    "Wie viele Tasten hat ein Klavier?",
    "Wie viele Stufen führen im Kölner Dom auf die Aussichtsplattform?",
-   "Wie lang ist der Rhein (in km)?"
+   "Wie lang ist der Rhein (in km)?",
+   "Wie hoch ist der Burj Khalifa (in Metern)?",
+   "In welchem Jahr wurde Coca-Cola erfunden?",
+   "In welchem Jahr starb Goethe?"
   ],
   "zeitstrahl": [
    "Breaking Bad",
@@ -12,13 +15,15 @@
    "Stranger Things",
    "Friends",
    "Game Boy, PlayStation, Wii, Pokémon Go",
-   "YouTube, Twitter, Instagram, Snapchat"
+   "YouTube, Twitter, Instagram, Snapchat",
+   "Harry Potter, Herr der Ringe, Avatar, Game of Thrones"
   ],
   "hoeher_tiefer": [
    "Höhe von Bauwerken: Kölner Dom, Elbphilharmonie, Cheops-Pyramide",
    "Alter von Promis: Heidi Klum vs Klaas Heufer-Umlauf, Boris Becker, Roger Federer, Claudia Schiffer",
    "Körpergröße von Promis: Lanz vs Johnson, Cruise, Swift, Sheeran",
-   "Gewicht von Tieren: Löwe vs Tiger, Strauß, Eisbär, Kaiserpinguin"
+   "Gewicht von Tieren: Löwe vs Tiger, Strauß, Eisbär, Kaiserpinguin",
+   "Entfernung von Frankfurt: Paris vs London, Amsterdam, Prag, Wien"
   ],
   "emoji_kino": [
    "Interstellar",
@@ -26,7 +31,13 @@
    "Fight Club",
    "Kevin allein zu Haus",
    "Der Grinch",
-   "Tatsächlich … Liebe"
+   "Tatsächlich … Liebe",
+   "Zurück in die Zukunft",
+   "Der Marsianer",
+   "Und täglich grüßt das Murmeltier",
+   "Jurassic Park",
+   "Fluch der Karibik",
+   "Matrix"
   ],
   "wissensfrage": [
    "Wie heißt die Hauptstadt von Australien?",
@@ -34,7 +45,14 @@
    "Welches Element hat das chemische Symbol „Fe“?",
    "Welches ist das schnellste Landtier?",
    "Wie heißt die Hauptstadt von Kanada?",
-   "Wie viele Herzen hat ein Oktopus?"
+   "Wie viele Herzen hat ein Oktopus?",
+   "Welche Währung hat Japan?",
+   "Welches Gas nehmen Pflanzen bei der Fotosynthese auf?",
+   "Wie heißt die Hauptstadt von Neuseeland?",
+   "Wie viele Saiten hat eine normale Gitarre?",
+   "Wer malte die „Mona Lisa“?",
+   "Wie heißt die Hauptstadt von Marokko?",
+   "Wie viele Knochen hat ein erwachsener Mensch?"
   ],
   "red_flags": []
  },
