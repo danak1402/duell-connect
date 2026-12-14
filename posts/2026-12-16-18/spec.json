@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-16",
+ "slot": "18",
+ "kind": "advent",
+ "day": 16,
+ "bg": "gruen",
+ "footer": "all",
+ "header_right": "Türchen 16",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Schätzfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Schätzungen an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer bei mehr Fragen näher dran ist, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Wie hoch ist der Burj Khalifa (in Metern)?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "In welchem Jahr wurde Coca-Cola erfunden?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "In welchem Jahr starb Goethe?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "828 m"
+    ],
+    [
+     "Frage 2",
+     "1886"
+    ],
+    [
+     "Frage 3",
+     "1832"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Zeitstrahl",
+   "teaser": "Was kam zuerst?"
+  }
+ ],
+ "caption": "Türchen 16 von 24. Drei Schätzfragen. Wer bei mehr Fragen näher dran ist, holt das Türchen. Schick deine Schätzungen an deinen Duellpartner, bevor er die Lösung sieht.\n\n#adventskalender #schätzfrage #quiz #allgemeinwissen #freunde",
+ "tiktok_title": "Adventskalender Türchen 16: Drei Schätzfragen",
+ "alts": [
+  "Kassenbon auf grünem Filz: Duell Adventskalender, Türchen 16, Spiel Schätzfrage",
+  "Regeln für Türchen 16",
+  "Frage 1: Wie hoch ist der Burj Khalifa (in Metern)?",
+  "Frage 2: In welchem Jahr wurde Coca-Cola erfunden?",
+  "Frage 3: In welchem Jahr starb Goethe?",
+  "Auflösung: 828 m, 1886, 1832",
+  "Morgen: Türchen 17, Zeitstrahl"
+ ]
+}
