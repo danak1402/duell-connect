@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-18",
+ "slot": "18",
+ "kind": "advent",
+ "day": 18,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 18",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Höher oder tiefer",
+   "menge_label": "Karten",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Tipps an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Karten richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "STARTKARTE",
+   "text": "Paris",
+   "size": 110,
+   "sub": "480 km Luftlinie ab Frankfurt.<br>Liegen die nächsten vier Städte weiter weg oder näher?"
+  },
+  {
+   "type": "four_cards",
+   "title": "Weiter als Paris?",
+   "size": 48,
+   "items": [
+    [
+     "A",
+     "London"
+    ],
+    [
+     "B",
+     "Amsterdam"
+    ],
+    [
+     "C",
+     "Prag"
+    ],
+    [
+     "D",
+     "Wien"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "A  London: weiter",
+     "640 km"
+    ],
+    [
+     "B  Amsterdam: näher",
+     "360 km"
+    ],
+    [
+     "C  Prag: näher",
+     "410 km"
+    ],
+    [
+     "D  Wien: weiter",
+     "600 km"
+    ]
+   ],
+   "note": "Paris:<br>480 km."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Emoji-Kino",
+   "teaser": "Welcher Film versteckt sich hinter den Emojis?"
+  }
+ ],
+ "caption": "Türchen 18 von 24. Paris liegt 480 km Luftlinie von Frankfurt entfernt. Sind die vier Städte weiter weg oder näher? Schick deine Tipps an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #höherodertiefer #quiz #frankfurt #freunde",
+ "tiktok_title": "Adventskalender Türchen 18: Weiter weg als Paris?",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 18, Spiel Höher oder tiefer",
+  "Regeln für Türchen 18",
+  "Startkarte: Paris, 480 km Luftlinie ab Frankfurt. Liegen die nächsten vier Städte weiter weg oder näher?",
+  "Weiter als Paris? A London, B Amsterdam, C Prag, D Wien",
+  "Auflösung: A London: weiter 640 km, B Amsterdam: näher 360 km, C Prag: näher 410 km, D Wien: weiter 600 km, Paris 480 km.",
+  "Morgen: Türchen 19, Emoji-Kino"
+ ]
+}
