@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-15",
+ "slot": "18",
+ "kind": "advent",
+ "day": 15,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 15",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Wissensfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Antworten an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Welche Währung hat Japan?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Welches Gas nehmen Pflanzen bei der Fotosynthese auf?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Wie heißt die Hauptstadt von Neuseeland?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "Yen"
+    ],
+    [
+     "Frage 2",
+     "Kohlendioxid"
+    ],
+    [
+     "Frage 3",
+     "Wellington"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Schätzfrage",
+   "teaser": "Wer liegt näher dran?"
+  }
+ ],
+ "caption": "Türchen 15 von 24. Drei Wissensfragen, von leicht bis gemein. Schick deine Antworten an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #wissensquiz #allgemeinwissen #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 15: Drei Wissensfragen",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 15, Spiel Wissensfrage",
+  "Regeln für Türchen 15",
+  "Frage 1: Welche Währung hat Japan?",
+  "Frage 2: Welches Gas nehmen Pflanzen bei der Fotosynthese auf?",
+  "Frage 3: Wie heißt die Hauptstadt von Neuseeland?",
+  "Auflösung: Yen, Kohlendioxid, Wellington",
+  "Morgen: Türchen 16, Schätzfrage"
+ ]
+}
