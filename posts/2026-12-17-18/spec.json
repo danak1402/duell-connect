@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-17",
+ "slot": "18",
+ "kind": "advent",
+ "day": 17,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 17",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Zeitstrahl",
+   "menge_label": "Ereignisse",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deiner Reihenfolge an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Ereignisse an der richtigen Stelle hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "four_cards",
+   "title": "Was kam zuerst?",
+   "size": 44,
+   "items": [
+    [
+     "A",
+     "Erster „Herr der Ringe“-Film im Kino"
+    ],
+    [
+     "B",
+     "„Game of Thrones“ startet"
+    ],
+    [
+     "C",
+     "Erster „Harry Potter“-Band erscheint"
+    ],
+    [
+     "D",
+     "„Avatar“ kommt ins Kino"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "C  Erster „Harry Potter“-Band erscheint",
+     1997
+    ],
+    [
+     "A  Erster „Herr der Ringe“-Film im Kino",
+     2001
+    ],
+    [
+     "D  „Avatar“ kommt ins Kino",
+     2009
+    ],
+    [
+     "B  „Game of Thrones“ startet",
+     2011
+    ]
+   ],
+   "note": "Richtig: C A D B<br>Mehr richtige Plätze? Türchen geholt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Höher oder tiefer",
+   "teaser": "Mehr oder weniger? Du entscheidest."
+  }
+ ],
+ "caption": "Türchen 17 von 24. Popkultur-Zeitstrahl: Bücher, Filme, Serien. Schick deinem Duellpartner deine Reihenfolge, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #zeitstrahl #filme #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 17: Was kam zuerst?",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 17, Spiel Zeitstrahl",
+  "Regeln für Türchen 17",
+  "Was kam zuerst? A: Erster „Herr der Ringe“-Film im Kino, B: „Game of Thrones“ startet, C: Erster „Harry Potter“-Band erscheint, D: „Avatar“ kommt ins Kino",
+  "Auflösung: C Erster „Harry Potter“-Band erscheint 1997, A Erster „Herr der Ringe“-Film im Kino 2001, D „Avatar“ kommt ins Kino 2009, B „Game of Thrones“ startet 2011",
+  "Morgen: Türchen 18, Höher oder tiefer"
+ ]
+}
