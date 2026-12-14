@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-20",
+ "slot": "18",
+ "kind": "advent",
+ "day": 20,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 20",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Wissensfrage",
+   "menge_label": "Fragen",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Antworten an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Wie viele Saiten hat eine normale Gitarre?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Wer malte die „Mona Lisa“?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Wie heißt die Hauptstadt von Marokko?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 4",
+   "text": "Wie viele Knochen hat ein erwachsener Mensch?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "6"
+    ],
+    [
+     "Frage 2",
+     "Leonardo da Vinci"
+    ],
+    [
+     "Frage 3",
+     "Rabat"
+    ],
+    [
+     "Frage 4",
+     "206"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Schätzfrage",
+   "teaser": "Wer liegt näher dran?"
+  }
+ ],
+ "caption": "Türchen 20 von 24. Vier Wissensfragen, von leicht bis gemein. Schick deine Antworten an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #wissensquiz #allgemeinwissen #quiz #freunde",
+ "tiktok_title": "Adventskalender Türchen 20: Vier Wissensfragen",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 20, Spiel Wissensfrage",
+  "Regeln für Türchen 20",
+  "Frage 1: Wie viele Saiten hat eine normale Gitarre?",
+  "Frage 2: Wer malte die „Mona Lisa“?",
+  "Frage 3: Wie heißt die Hauptstadt von Marokko?",
+  "Frage 4: Wie viele Knochen hat ein erwachsener Mensch?",
+  "Auflösung: 6, Leonardo da Vinci, Rabat, 206",
+  "Morgen: Türchen 21, Schätzfrage"
+ ]
+}
