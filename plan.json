@@ -414,8 +414,8 @@
       "date": "2026-12-16",
       "slot": "13",
       "format": "reel",
-      "beschreibung": "Reel 15: Flaggen-Blitz, Daily Challenge",
-      "thema": "Schlag das (Flaggen-Blitz)",
+      "beschreibung": "Reel 18: Der wahre Grund (Daily)",
+      "thema": "Der wahre Grund",
       "minigame_nr": null,
       "bg": "schwarz",
       "status": "geplant"
@@ -424,8 +424,8 @@
       "date": "2026-12-17",
       "slot": "13",
       "format": "reel",
-      "beschreibung": "Reel 16: Update (Einzelspieler, Daily, Ranglisten)",
-      "thema": "Das Update",
+      "beschreibung": "Reel 15: Flaggen-Blitz, Daily Challenge",
+      "thema": "Schlag das (Flaggen-Blitz)",
       "minigame_nr": 5,
       "bg": "schwarz",
       "status": "geplant"
@@ -434,8 +434,8 @@
       "date": "2026-12-18",
       "slot": "13",
       "format": "reel",
-      "beschreibung": "Reel 17: Weihnachten (Klassiker, Tippen und Joker)",
-      "thema": "Weihnachten",
+      "beschreibung": "Reel 16: Update (Einzelspieler, Daily, Ranglisten)",
+      "thema": "Das Update",
       "minigame_nr": null,
       "bg": "schwarz",
       "status": "geplant"
@@ -443,12 +443,12 @@
     {
       "date": "2026-12-19",
       "slot": "13",
-      "format": "liste",
-      "beschreibung": "Spieleabend-Liste (SEO)",
-      "thema": null,
+      "format": "reel",
+      "beschreibung": "Reel 17: Weihnachten (Klassiker, Tippen und Joker)",
+      "thema": "Weihnachten",
       "minigame_nr": null,
       "bg": "schwarz",
-      "status": "offen"
+      "status": "geplant"
     },
     {
       "date": "2026-12-20",
