@@ -424,14 +424,24 @@
       "date": "2026-12-17",
       "slot": "13",
       "format": "reel",
-      "beschreibung": "Reel 15: Flaggen-Blitz, Daily Challenge",
-      "thema": "Schlag das (Flaggen-Blitz)",
+      "beschreibung": "Reel 19: Zehn Sekunden (Einzelspieler, 10 Sekunden blind)",
+      "thema": "Zehn Sekunden",
       "minigame_nr": 5,
       "bg": "schwarz",
       "status": "geplant"
     },
     {
       "date": "2026-12-18",
+      "slot": "13",
+      "format": "reel",
+      "beschreibung": "Reel 15: Flaggen-Blitz, Daily Challenge",
+      "thema": "Schlag das (Flaggen-Blitz)",
+      "minigame_nr": null,
+      "bg": "schwarz",
+      "status": "geplant"
+    },
+    {
+      "date": "2026-12-19",
       "slot": "13",
       "format": "reel",
       "beschreibung": "Reel 16: Update (Einzelspieler, Daily, Ranglisten)",
@@ -441,7 +451,7 @@
       "status": "geplant"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "slot": "13",
       "format": "reel",
       "beschreibung": "Reel 17: Weihnachten (Klassiker, Tippen und Joker)",
@@ -449,16 +459,6 @@
       "minigame_nr": null,
       "bg": "schwarz",
       "status": "geplant"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "13",
-      "format": "gericht",
-      "beschreibung": "Duell-Gericht oder Wochenrückblick",
-      "thema": null,
-      "minigame_nr": null,
-      "bg": "schwarz",
-      "status": "offen"
     },
     {
       "date": "2026-12-21",
