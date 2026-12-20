@@ -497,12 +497,16 @@
     {
       "date": "2026-12-24",
       "slot": "13",
-      "format": "minigame",
+      "format": "reel",
       "beschreibung": "Minigame-Serie \"Spiel NN/18\"",
-      "thema": null,
+      "thema": "Reel 23 Wichteln ist langweilig",
       "minigame_nr": 7,
       "bg": "schwarz",
-      "status": "offen"
+      "status": "geplant",
+      "buffer": {
+        "ig": "6b2850a1f2c012c1b784ef52",
+        "tt": "6b2850a269ca630ae253ddda"
+      }
     },
     {
       "date": "2026-12-25",
