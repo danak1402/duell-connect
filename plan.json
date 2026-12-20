@@ -465,7 +465,7 @@
    "slot": "13",
    "format": "reel",
    "beschreibung": "Minigame-Serie \"Spiel NN/18\": ein Minigame aus der App vorstellen",
-   "thema": "Das Update",
+   "thema": "Weihnachten",
    "minigame_nr": 6,
    "bg": "schwarz",
    "status": "geplant"
@@ -475,10 +475,10 @@
    "slot": "13",
    "format": "reel",
    "beschreibung": "Spieleabend-Liste (SEO), Duell auf einem Platz mit Werbehinweis",
-   "thema": "Weihnachten",
+   "thema": "offen",
    "minigame_nr": null,
    "bg": "schwarz",
-   "status": "geplant"
+   "status": "offen"
   },
   {
    "date": "2026-12-23",
