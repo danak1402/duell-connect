@@ -79,6 +79,14 @@ Höher oder tiefer: ein Thema aus `hoeher_tiefer`, ein Startwert sichtbar, 4 Kar
 
 **Reel** (9:16 Video): Das alte Slideshow-Reel ist verworfen (siehe data/feedback.md). Reels folgen data/reel-playbook.md. Ablauf: Recherche, dann Skript (`posts/<id>/script.md`), Daniel gibt "go", erst dann wird das Video gebaut.
 
+## Ab 25.12.2026: neues Konzept (nach dem Adventskalender)
+
+Volles Konzept: Projekt-Doc `claude/social-media-konzept.md`. Kurzfassung:
+- **13:00 Duell-Reel:** Gruppenmodus im Fokus (gezogen, alle tippen, Fankurven, Joker). Mix aus Nachbauten viraler Reels, die Daniel schickt, und eigenen Varianten der eigenen Top-Reels (Freundschaft/Verrat-Hooks laufen am besten). Skript zuerst, „go“ abwarten, dann bauen. Inhalt auf 72 % in die sichere Zone zentrieren.
+- **18:00 Challenge-Reel:** fester Baukasten, nur Inhalt und Hook wechseln. Hook (herausfordernd) → Level 1 bis 5 mit steigender Schwierigkeit, Timer, Auflösung → Rehook vor Level 5 („Die letzte schafft fast niemand.“) → CTA Kommentar plus Folgen → App-Bezug („Das gibt's als Minigame in Duell“). Keine erfundenen Quoten wie „nur 0,1 % schaffen das“.
+- Themen nur aus Duell-Minigames. „Wer ist das?“ nur mit Emoji- oder Text-Hinweisen, keine Promi-Fotos.
+- Sonntags Auswertung aus Buffer, dann Wochenvorschlag (7 Reel-Hooks, 7 Challenge-Themen) an Daniel.
+
 ## Checkliste (Prüfer, alles muss stimmen)
 
 Sprache
