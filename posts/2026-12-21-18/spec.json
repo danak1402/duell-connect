@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-21",
+ "slot": "18",
+ "kind": "advent",
+ "day": 21,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 21",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Schätzfrage",
+   "menge_label": "Fragen",
+   "menge": "3"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen drei Schätzungen an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer bei mehr Fragen näher dran ist, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 1",
+   "text": "Wie viele Folgen hat die Serie „Friends“ insgesamt?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 2",
+   "text": "Wie viele Inseln hat Indonesien (ca.)?",
+   "size": 72
+  },
+  {
+   "type": "card",
+   "label": "FRAGE 3",
+   "text": "Wie weit ist der Mond im Schnitt von der Erde entfernt (in km, ca.)?",
+   "size": 72
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Frage 1",
+     "236"
+    ],
+    [
+     "Frage 2",
+     "17.000"
+    ],
+    [
+     "Frage 3",
+     "384.400 km"
+    ]
+   ]
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Zeitstrahl",
+   "teaser": "Was kam zuerst?"
+  }
+ ],
+ "caption": "Türchen 21 von 24. Drei Schätzfragen. Wer bei mehr Fragen näher dran ist, holt das Türchen. Schick deine Schätzungen an deinen Duellpartner, bevor er die Lösung sieht.\n\n#adventskalender #schätzfrage #quiz #allgemeinwissen #freunde",
+ "tiktok_title": "Adventskalender Türchen 21: Drei Schätzfragen",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 21, Spiel Schätzfrage",
+  "Regeln für Türchen 21",
+  "Frage 1: Wie viele Folgen hat die Serie „Friends“ insgesamt?",
+  "Frage 2: Wie viele Inseln hat Indonesien (ca.)?",
+  "Frage 3: Wie weit ist der Mond im Schnitt von der Erde entfernt (in km, ca.)?",
+  "Auflösung: 236, 17.000, 384.400 km",
+  "Morgen: Türchen 22, Zeitstrahl"
+ ]
+}
