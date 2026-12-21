@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-22",
+ "slot": "18",
+ "kind": "advent",
+ "day": 22,
+ "bg": "gruen",
+ "footer": "all",
+ "header_right": "Türchen 22",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Zeitstrahl",
+   "menge_label": "Ereignisse",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deiner Reihenfolge an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Plätze richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "four_cards",
+   "title": "Was kam zuerst?",
+   "size": 48,
+   "items": [
+    [
+     "A",
+     "Facebook startet"
+    ],
+    [
+     "B",
+     "Der Euro wird Bargeld"
+    ],
+    [
+     "C",
+     "WhatsApp startet"
+    ],
+    [
+     "D",
+     "Google wird gegründet"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "D  Google wird gegründet",
+     1998
+    ],
+    [
+     "B  Der Euro wird Bargeld",
+     2002
+    ],
+    [
+     "A  Facebook startet",
+     2004
+    ],
+    [
+     "C  WhatsApp startet",
+     2009
+    ]
+   ],
+   "note": "Richtig: D B A C<br>Mehr richtige Plätze? Türchen geholt."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Höher oder tiefer",
+   "teaser": "Du entscheidest."
+  }
+ ],
+ "caption": "Türchen 22 von 24. Google, Euro, Facebook, WhatsApp: Was kam zuerst? Schick deine Reihenfolge an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr Plätze richtig?\n\n#adventskalender #zeitstrahl #quiz #internet #freunde",
+ "tiktok_title": "Adventskalender Türchen 22: Was kam zuerst?",
+ "alts": [
+  "Kassenbon auf grünem Filz: Duell Adventskalender, Türchen 22, Spiel Zeitstrahl",
+  "Regeln für Türchen 22",
+  "Was kam zuerst? A Facebook startet, B Der Euro wird Bargeld, C WhatsApp startet, D Google wird gegründet",
+  "Auflösung: D Google 1998, B Euro-Bargeld 2002, A Facebook 2004, C WhatsApp 2009",
+  "Morgen: Türchen 23, Höher oder tiefer"
+ ]
+}
