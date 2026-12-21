@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-24",
+ "slot": "18",
+ "kind": "advent",
+ "day": 24,
+ "bg": "weiss",
+ "footer": "all",
+ "header_right": "Türchen 24",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Großes Finale",
+   "menge_label": "Fragen",
+   "menge": "5"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen fünf Antworten an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr richtig hat, holt das letzte Türchen. Bei der Schätzfrage zählt, wer näher dran ist."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "SCHÄTZFRAGE",
+   "text": "Wie viele Haare hat ein Mensch auf dem Kopf (ca.)?",
+   "size": 64
+  },
+  {
+   "type": "card",
+   "label": "ZEITSTRAHL",
+   "text": "Wer wurde zuerst geboren?",
+   "size": 72,
+   "sub": "Mozart, Goethe oder Beethoven"
+  },
+  {
+   "type": "card",
+   "label": "HÖHER ODER TIEFER",
+   "text": "Ist der Kölner Dom höher als die Cheops-Pyramide?",
+   "size": 64
+  },
+  {
+   "type": "card",
+   "label": "EMOJI-KINO",
+   "text": "👦🏠🎄",
+   "size": 130,
+   "sub": "Welcher Film?"
+  },
+  {
+   "type": "card",
+   "label": "WISSENSFRAGE",
+   "text": "In welchem Land wurde der Adventskranz erfunden?",
+   "size": 64
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "Schätzfrage",
+     "100.000"
+    ],
+    [
+     "Zeitstrahl",
+     "Goethe"
+    ],
+    [
+     "Höher/tiefer",
+     "Höher"
+    ],
+    [
+     "Emoji-Kino",
+     "Kevin"
+    ],
+    [
+     "Wissen",
+     "Deutschland"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "type": "zettel",
+   "title": "24 Türchen.<br><span class=\"red\">Danke fürs Mitspielen.</span>",
+   "text": "Morgen geht's weiter: jeden Tag neue Challenges."
+  }
+ ],
+ "caption": "Türchen 24 von 24. Das große Finale: eine Frage aus jedem Spiel. Schick deine Antworten an deinen Duellpartner, bevor er die Lösung sieht. Wer holt das letzte Türchen?\n\nDanke fürs Mitspielen. Frohe Weihnachten! 🎄\n\n#adventskalender #quiz #weihnachten #allgemeinwissen #freunde",
+ "tiktok_title": "Adventskalender Türchen 24: Das große Finale",
+ "alts": [
+  "Kassenbon auf weißem Filz: Duell Adventskalender, Türchen 24, Großes Finale",
+  "Regeln für Türchen 24",
+  "SCHÄTZFRAGE: Wie viele Haare hat ein Mensch auf dem Kopf (ca.)?",
+  "ZEITSTRAHL: Wer wurde zuerst geboren? Mozart, Goethe oder Beethoven",
+  "HÖHER ODER TIEFER: Ist der Kölner Dom höher als die Cheops-Pyramide?",
+  "EMOJI-KINO: 👦🏠🎄 Welcher Film?",
+  "WISSENSFRAGE: In welchem Land wurde der Adventskranz erfunden?",
+  "Auflösung: Schätzfrage 100.000, Zeitstrahl Goethe, Höher oder tiefer: höher, Emoji-Kino Kevin allein zu Haus, Wissensfrage Deutschland",
+  "24 Türchen. Danke fürs Mitspielen. Morgen geht's weiter: jeden Tag neue Challenges."
+ ]
+}
