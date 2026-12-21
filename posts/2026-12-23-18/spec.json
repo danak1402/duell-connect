@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-23",
+ "slot": "18",
+ "kind": "advent",
+ "day": 23,
+ "bg": "rot",
+ "footer": "all",
+ "header_right": "Türchen 23",
+ "werbung": false,
+ "slides": [
+  {
+   "type": "advent_cover",
+   "spiel": "Höher oder tiefer",
+   "menge_label": "Karten",
+   "menge": "4"
+  },
+  {
+   "type": "rules",
+   "rot": -1.6,
+   "lines": [
+    "Schick diesen Beitrag mit deinen vier Tipps an deinen Duellpartner.",
+    "Er schickt dir seine, bevor er die Lösung anschaut.",
+    "Wer mehr Karten richtig hat, holt das Türchen."
+   ]
+  },
+  {
+   "type": "card",
+   "label": "STARTKARTE",
+   "text": "Eiffelturm",
+   "size": 110,
+   "sub": "330 m hoch.<br>Sind die nächsten vier Bauwerke höher oder tiefer?"
+  },
+  {
+   "type": "four_cards",
+   "title": "Höher als Eiffel?",
+   "size": 44,
+   "items": [
+    [
+     "A",
+     "Europaturm (Frankfurt)"
+    ],
+    [
+     "B",
+     "Burj Al Arab (Dubai)"
+    ],
+    [
+     "C",
+     "Berliner Fernsehturm"
+    ],
+    [
+     "D",
+     "Ulmer Münster"
+    ]
+   ]
+  },
+  {
+   "type": "solution",
+   "rows": [
+    [
+     "A  Europaturm: höher",
+     "338 m"
+    ],
+    [
+     "B  Burj Al Arab: tiefer",
+     "321 m"
+    ],
+    [
+     "C  Fernsehturm: höher",
+     "368 m"
+    ],
+    [
+     "D  Ulmer Münster: tiefer",
+     "162 m"
+    ]
+   ],
+   "note": "Eiffelturm:<br>330 m."
+  },
+  {
+   "type": "tomorrow",
+   "spiel": "Großes Finale",
+   "teaser": "Eine Frage aus jedem Spiel. Das letzte Türchen."
+  }
+ ],
+ "caption": "Türchen 23 von 24. Der Eiffelturm ist 330 m hoch. Sind die vier Bauwerke höher oder tiefer? Schick deine Tipps an deinen Duellpartner, bevor er die Lösung sieht. Wer hat mehr richtig?\n\n#adventskalender #höherodertiefer #quiz #eiffelturm #freunde",
+ "tiktok_title": "Adventskalender Türchen 23: Höher als der Eiffelturm?",
+ "alts": [
+  "Kassenbon auf rotem Filz: Duell Adventskalender, Türchen 23, Spiel Höher oder tiefer",
+  "Regeln für Türchen 23",
+  "Startkarte: Eiffelturm, 330 m hoch. Sind die nächsten vier Bauwerke höher oder tiefer?",
+  "Höher als der Eiffelturm? A Europaturm Frankfurt, B Burj Al Arab Dubai, C Berliner Fernsehturm, D Ulmer Münster",
+  "Auflösung: A Europaturm höher 338 m, B Burj Al Arab tiefer 321 m, C Fernsehturm höher 368 m, D Ulmer Münster tiefer 162 m, Eiffelturm 330 m",
+  "Morgen: Türchen 24, Großes Finale"
+ ]
+}
