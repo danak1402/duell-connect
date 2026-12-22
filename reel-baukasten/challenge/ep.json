@@ -1,0 +1,87 @@
+{
+ "voices": {
+  "hook": {
+   "file": "hook.wav",
+   "dur": 1.687
+  },
+  "tease": {
+   "file": "tease.wav",
+   "dur": 4.557
+  },
+  "app": {
+   "file": "app.wav",
+   "dur": 3.652
+  },
+  "warn": {
+   "file": "warn.wav",
+   "dur": 3.385
+  },
+  "follow": {
+   "file": "follow.wav",
+   "dur": 4.114
+  },
+  "l5": {
+   "file": "l5.wav",
+   "dur": 2.113
+  },
+  "endv": {
+   "file": "endv.wav",
+   "dur": 2.156
+  },
+  "ans0": {
+   "file": "ans0.wav",
+   "dur": 0.549
+  },
+  "ans1": {
+   "file": "ans1.wav",
+   "dur": 0.581
+  },
+  "ans2": {
+   "file": "ans2.wav",
+   "dur": 0.837
+  },
+  "ans3": {
+   "file": "ans3.wav",
+   "dur": 0.448
+  }
+ },
+ "kicker": "Flag Challenge",
+ "hook_html": "Can you get<br>all <span class=red>5</span> flags?",
+ "tease_html": "Almost everyone makes it to level 3. <span class=red>After that it gets nasty.</span>",
+ "warn_html": "The last one is <span class=red>almost impossible.</span>",
+ "follow_html": "Got them all so far? <span class=red>Follow us</span> to prove yourself in the next challenges.",
+ "cta_html": "Know it? <span class=red>Drop it in the comments.</span>",
+ "game": "Flag Rush",
+ "app_sub": "Minigame in the Duell app",
+ "end_sub": "Now on the App Store",
+ "link": "Link in bio",
+ "labels": [
+  "Easy",
+  "Medium",
+  "Hard",
+  "Expert",
+  "Almost impossible"
+ ],
+ "items": [
+  {
+   "code": "jp",
+   "name": "Japan"
+  },
+  {
+   "code": "br",
+   "name": "Brazil"
+  },
+  {
+   "code": "kr",
+   "name": "South Korea"
+  },
+  {
+   "code": "ke",
+   "name": "Kenya"
+  },
+  {
+   "code": "sz",
+   "name": "Eswatini"
+  }
+ ]
+}
