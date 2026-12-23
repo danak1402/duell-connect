@@ -11,7 +11,7 @@ while t<DUR-.5: add(kick(),t,.5 if k%2==0 else .3); add(hat(),t+beat/2,.2); t+=b
 bm=S.mix.copy(); S.mix[:]=0
 voice=np.zeros(S.N); env=np.ones(S.N)
 def vo(name,at):
-    v=S.readv(f"{O}/{ep['voices'][name]['file']}"); i=int(at*SR); n=min(len(v),S.N-i); voice[i:i+n]+=v[:n]
+    fp=ep["voices"][name]["file"]; v=S.readv(fp if fp.startswith("/") else f"{O}/{fp}"); i=int(at*SR); n=min(len(v),S.N-i); voice[i:i+n]+=v[:n]
 for s in T['segs']:
     a=s['a']
     if s['kind']=='level':

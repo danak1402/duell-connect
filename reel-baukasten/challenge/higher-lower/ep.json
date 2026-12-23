@@ -83,32 +83,32 @@
    "lead": 0.03
   },
   "tease": {
-   "file": "tease.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/tease-first-free.wav",
    "dur": 4.22,
    "lead": 0.0
   },
   "app": {
-   "file": "app.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/app-higher-lower.wav",
    "dur": 4.34,
    "lead": 0.0
   },
   "warn": {
-   "file": "warn.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/warn-last-impossible.wav",
    "dur": 3.34,
    "lead": 0.04
   },
   "follow": {
-   "file": "follow.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/follow-got-them-all.wav",
    "dur": 4.23,
    "lead": 0.05
   },
   "l5": {
-   "file": "l5.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/l5-higher-lower-comments.wav",
    "dur": 2.4,
    "lead": 0.03
   },
   "endv": {
-   "file": "endv.wav",
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/end-more-in-duell.wav",
    "dur": 2.18,
    "lead": 0.0
   },

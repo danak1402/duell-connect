@@ -1,0 +1,38 @@
+{
+ "tease-first-free": {
+  "text": "The first one is free. The last one fools almost everyone.",
+  "dur": 4.22
+ },
+ "warn-last-impossible": {
+  "text": "Careful: the last one is almost impossible.",
+  "dur": 3.34
+ },
+ "follow-got-them-all": {
+  "text": "Got them all so far? Follow us to prove yourself in the next challenges too.",
+  "dur": 4.23
+ },
+ "end-more-in-duell": {
+  "text": "More of this in Duell. Link in bio.",
+  "dur": 2.18
+ },
+ "app-higher-lower": {
+  "text": "By the way, Higher or Lower is a minigame in the Duell app. Link in bio.",
+  "dur": 4.34
+ },
+ "l5-higher-lower-comments": {
+  "text": "Higher or lower? Drop it in the comments.",
+  "dur": 2.4
+ },
+ "tease-level3-nasty": {
+  "text": "Almost everyone makes it to level 3. After that it gets nasty.",
+  "dur": 4.557
+ },
+ "app-flag-rush": {
+  "text": "(Flag Rush App-Hinweis aus der Flaggen-Challenge)",
+  "dur": 3.652
+ },
+ "l5-know-it-comments": {
+  "text": "Know it? Drop it in the comments.",
+  "dur": 2.113
+ }
+}
