@@ -25,7 +25,7 @@ for s in T['segs']:
         if s['kind']=='hook':
             add(thump(),a+.02,.7); x=0
             while x<s['z']-.05:
-                if not (s['split']<=x<s['split']+.9): add(tick(False,.02),x,.18)
+                if x<s['split']: add(tick(False,.02),x,.18)
                 x+=.085
             add(thump(),a+s['split'],.6)
         if s['kind']=='end': add(ding(),a+.2,.4)

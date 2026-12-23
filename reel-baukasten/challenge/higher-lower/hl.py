@@ -88,21 +88,20 @@ window.setT=function(t){{const s=T.find(x=>t>=x.a&&t<x.z)||T[T.length-1];const r
  $('card').style.filter='none';$('fimg').style.filter='none';$('bh').className='b';$('bl').className='b';
  let cur=-1,done=-1;if(s.kind==='level'){{cur=s.i;done=s.i-1}}else{{done=T.filter(x=>x.kind==='level'&&x.z<=t).length-1}}
  if(!['hook','end','app'].includes(s.kind)){{$('dots').style.opacity=1;[...document.querySelectorAll('.d')].forEach((d,k)=>{{d.className='d'+(k===cur?' on':(k<=done?' done':''))}})}}
- if(!['end','app'].includes(s.kind)){{paper('base',s.kind==='hook'?1:1,-1.2)}}
+ if(!['end','app'].includes(s.kind)){{paper('base',1,0)}}
  if(s.kind==='hook'){{
-  if(r<s.split||r>=s.split+.9){{
+  if(r<s.split){{
    $('kick').style.opacity=1;$('ttl').style.opacity=1;
    // Schnelldurchlauf, verschwommen
    const k=Math.floor(t/0.085);$('fimg').src=FL+EP.blur[k%EP.blur.length]+'.svg';$('fimg').style.filter='blur(16px)';$('cn').textContent='?????';
-   const c=$('card');c.style.opacity=1;c.style.transform=`rotate(1.4deg) translateY(${{Math.sin(t*40)*6}}px)`;$('cn').style.filter='blur(6px)';
+   const c=$('card');c.style.opacity=1;c.style.transform=`rotate(0deg) translateY(${{Math.sin(t*40)*6}}px)`;$('cn').style.filter='blur(6px)';
    $('btns').style.opacity=1;
-   if(r>=s.split+.9){{$('sub').innerHTML='All <span class=red>5</span>?';$('sub').style.opacity=0;$('q').style.opacity=1}}
   }} else {{['base'].forEach(i=>$(i).style.opacity=0);show('big',1,sg(r,s.split,s.split+.25))}}
  }} else $('cn').style.filter='none';
  if(['tease','warn','follow'].includes(s.kind)){{$('mid').innerHTML=EP[s.kind+'_html'];show('mid',1,u)}}
  if(s.kind==='app'||s.kind==='end'){{const a=$('app');a.querySelector('.n').textContent=s.kind==='app'?EP.game:'Duell';a.querySelector('.s').textContent=s.kind==='app'?EP.app_sub:EP.end_sub;a.querySelector('.l').textContent=EP.link;show('app',1,u)}}
  if(s.kind==='level'){{const it=EP.items[s.i];$('lvl').textContent=EP.labels[s.i];show('lvl',1,u);$('q').style.opacity=cl(r*3);
-  $('fimg').src=FL+it.code+'.svg';$('cn').textContent=it.name;paper('card',sg(r,0,.35),s.i%2?1.4:-1.6);
+  $('fimg').src=FL+it.code+'.svg';$('cn').textContent=it.name;paper('card',sg(r,0,.35),0);
   show('btns',1,sg(r,.25,.55),30);
   const c0=.7;
   if(s.reveal===null){{if(r>=c0&&r<s.cta){{const k=Math.floor((r-c0)/CD);$('num').textContent=s.n-k;show('num',1,sg((r-c0)%CD,0,.18),30);$('num').style.color=(s.n-k)===1?'#B3341F':'#F3F0E8'}}
