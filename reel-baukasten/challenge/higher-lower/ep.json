@@ -1,0 +1,137 @@
+{
+ "base": {
+  "code": "de",
+  "name": "Germany",
+  "val": "83.6 M"
+ },
+ "kicker": "Higher or Lower",
+ "title_html": "Population<br><span class=red>edition</span>",
+ "hook_html": "Can you get<br>all <span class=red>5</span>?",
+ "tease_html": "The first one is free. <span class=red>The last one fools almost everyone.</span>",
+ "warn_html": "The last one is <span class=red>almost impossible.</span>",
+ "follow_html": "Got them all so far? <span class=red>Follow us</span> to prove yourself in the next challenges.",
+ "cta_html": "Higher or lower?<br><span class=red>Drop it in the comments.</span>",
+ "game": "Higher or Lower",
+ "app_sub": "Minigame in the Duell app",
+ "end_sub": "Now on the App Store",
+ "link": "Link in bio",
+ "labels": [
+  "Easy",
+  "Medium",
+  "Hard",
+  "Expert",
+  "Almost impossible"
+ ],
+ "items": [
+  {
+   "code": "ca",
+   "name": "Canada",
+   "val": "41.5 M",
+   "hi": false
+  },
+  {
+   "code": "jp",
+   "name": "Japan",
+   "val": "123 M",
+   "hi": true
+  },
+  {
+   "code": "fr",
+   "name": "France",
+   "val": "68.6 M",
+   "hi": false
+  },
+  {
+   "code": "vn",
+   "name": "Vietnam",
+   "val": "101 M",
+   "hi": true
+  },
+  {
+   "code": "tr",
+   "name": "Turkey",
+   "val": "85.7 M",
+   "hi": true
+  }
+ ],
+ "blur": [
+  "us",
+  "br",
+  "in",
+  "cn",
+  "ng",
+  "mx",
+  "id",
+  "pk",
+  "eg",
+  "it",
+  "es",
+  "gb",
+  "pl",
+  "ar",
+  "th",
+  "za",
+  "kr",
+  "ph",
+  "se",
+  "au"
+ ],
+ "voices": {
+  "hook": {
+   "file": "hook.wav",
+   "dur": 3.76,
+   "lead": 0.03
+  },
+  "tease": {
+   "file": "tease.wav",
+   "dur": 4.22,
+   "lead": 0.0
+  },
+  "app": {
+   "file": "app.wav",
+   "dur": 4.34,
+   "lead": 0.0
+  },
+  "warn": {
+   "file": "warn.wav",
+   "dur": 3.34,
+   "lead": 0.04
+  },
+  "follow": {
+   "file": "follow.wav",
+   "dur": 4.23,
+   "lead": 0.05
+  },
+  "l5": {
+   "file": "l5.wav",
+   "dur": 2.4,
+   "lead": 0.03
+  },
+  "endv": {
+   "file": "endv.wav",
+   "dur": 2.18,
+   "lead": 0.0
+  },
+  "ans0": {
+   "file": "ans0.wav",
+   "dur": 2.88,
+   "lead": 0.01
+  },
+  "ans1": {
+   "file": "ans1.wav",
+   "dur": 2.83,
+   "lead": 0.03
+  },
+  "ans2": {
+   "file": "ans2.wav",
+   "dur": 2.76,
+   "lead": 0.01
+  },
+  "ans3": {
+   "file": "ans3.wav",
+   "dur": 2.42,
+   "lead": 0.03
+  }
+ },
+ "hook_split": 2.789
+}
