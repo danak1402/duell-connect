@@ -22,7 +22,7 @@ def W_(txt, seg, n=0):
 R = {f's{k}': SEG[f's{k}']['start'] for k in range(1, 19)}
 for k in range(1, 19): R[f'c{k}'] = R[f's{k}'] - .15
 R['c19'] = DUR + 1
-R.update({'freunde': W_('Freunde', 1), 'gegen1': W_('gegen', 1), 'welcher': W_('welcher', 1), 'tippen1': W_('tippen', 1), 'abz': W_('abzuräumen.', 1),
+R.update({'freunde': W_('Freunde', 1), 'gegen1': W_('gegen', 1), 'welcher': W_('welcher', 1), 'tippen1': W_('tippen', 1), 'um1': W_('um', 1), 'abz': W_('abzuräumen.', 1),
           'duell': W_('Duell.', 2), 'zwei': W_('zwei', 3), 'gruppe': W_('Gruppe.', 3), 'tisch4': W_('Tisch', 4), 'minigame4': W_('Minigame', 4),
           'reak': W_('Reaktion.', 5), 'bluff': W_('Bluffen.', 5), 'wissen': W_('Wissen.', 5), 'geriss': W_('gerissener', 6),
           'tabelle': W_('Tabelle', 7), 'unten': W_('unten.', 7), 'schwerer': W_('schwerer', 8), 'alles': W_('ändert.', 9), 'keiner': W_('Keiner', 10),
@@ -48,6 +48,8 @@ def bubble(i, txt, w, fs, tail='left', col=INK):
     tx = 70 if tail == 'left' else w - 150
     return f'''<div class="piece" id="{i}" style="width:{w}px"><div class="paper" style="border-radius:44px;padding:26px 30px 30px;text-align:center;font:700 {fs}px/1 Oswald;text-transform:uppercase;color:{col};white-space:nowrap">{txt}</div>
  <svg width="80" height="64" style="position:absolute;left:{tx}px;bottom:-56px"><path d="M0,0 L80,0 L{20 if tail=='left' else 60},64 Z" fill="{PAPER}"/></svg></div>'''
+def say(i, txt, fs=96):
+    return f'<div class="piece" id="{i}" style="filter:none;font:700 {fs}px/1 Oswald;text-transform:uppercase;color:{PAPER};white-space:nowrap;text-shadow:0 6px 0 rgba(0,0,0,.4),0 0 18px rgba(0,0,0,.35)">{txt}</div>'
 def stampd(sid, txt, fs, col=RED):
     return f'<div class="piece" id="{sid}" style="filter:none"><div style="border:10px solid {col};border-radius:18px;padding:8px 30px;font:700 {fs}px/1 Oswald;text-transform:uppercase;color:{col};white-space:nowrap;background:rgba(243,240,232,.95)">{txt}</div></div>'
 def icon(i, emo, lab):
@@ -125,8 +127,8 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
  {CHAIRS}
  {figs()}
  <div class="piece" id="cl1" style="width:120px;height:600px;filter:none">{CLAW}</div><div class="piece" id="cl2" style="width:120px;height:600px;filter:none">{CLAW}</div>
- {bubble('q1', '?', 130, 90)}{bubble('q2', '?', 130, 90, 'right')}{bubble('q3', '?', 130, 90)}
- {bubble('b1', 'Niemals du', 470, 76)}{bubble('b2', 'Hahaha', 360, 76, 'right')}{bubble('b3', 'WTF?', 290, 76)}
+ {''.join(say(f'q{k}', '?', 100) for k in (1,2,3))}
+ {say('b1', 'Niemals du')}{say('b2', 'Hahaha')}{say('b3', 'WTF?')}{say('b4', 'Ich wusste es')}{say('b5', 'Sei du leise')}
  {bang('bgdu')}<div class="piece" id="drop1" style="filter:none">{DROP}</div><div class="piece" id="drop2" style="filter:none">{DROP}</div>
  {ICON}{stampd('stD', 'Duell', 150)}{stampd('vs', 'VS', 110)}{SIGN}
  {icon('ic1', '⚡', 'Reaktion')}{icon('ic2', '🃏', 'Bluffen')}{icon('ic3', '💡', 'Wissen')}{icon('ic4', '😏', 'Gerissen')}{bubble('qg', '?', 130, 90, 'right')}
@@ -171,11 +173,11 @@ function fly(id,a,z,x0,y0,x1,y1,r){const el=$(id);el.style.zIndex=9;if(t_<a||t_>
 const C=k=>R['c'+k];
 const BACK4=[200,420,660,880];
 const P={
- du:[[0,C(2),540,1380,1.05],[C(9),C(11),BACK4[2],1240,.6],[C(11),C(13),BACK4[2],1360,.62],[C(13),C(14),540,1390,.62],[C(14),C(16),320,760,.72],[C(16),C(17),540,1380,.62]],
- lena:[[0,C(2),200,920,.72],[C(3),C(4),130,1330,.66],[C(9),C(11),BACK4[0],1240,.6],[C(11),C(13),BACK4[0],1360,.62],[C(13),C(14),300,1010,.58],[C(14),C(16),BACK4[0],1380,.6],[C(16),C(17),BACK4[0],1380,.6]],
- tim:[[0,C(2),420,880,.72],[C(3),C(4),300,1330,.66],[C(9),C(11),BACK4[1],1240,.6],[C(11),C(13),BACK4[1],1360,.62],[C(13),C(14),540,990,.58],[C(14),C(16),BACK4[1],1380,.6],[C(16),C(17),BACK4[3],1380,.6]],
- mia:[[0,C(2),660,880,.72],[C(3),C(4),470,1330,.66],[C(4),C(7),320,1250,.95],[C(7),C(9),0,0,0],[C(9),C(11),380,620,.5],[C(11),C(13),320,720,.62],[C(13),C(14),780,1010,.58],[C(14),C(16),BACK4[2],1380,.6],[C(16),C(17),760,760,.72]],
- jonas:[[0,C(2),880,920,.72],[C(3),C(4),640,1330,.66],[C(4),C(7),760,1250,.95],[C(9),C(11),700,620,.5],[C(11),C(13),760,720,.62],[C(13),C(14),260,1390,.62],[C(14),C(16),760,760,.72],[C(16),C(17),320,760,.72]],
+ du:[[0,C(2),540,1440,1.15],[C(9),C(11),BACK4[2],1240,.6],[C(11),C(13),BACK4[2],1360,.62],[C(13),C(14),540,1390,.62],[C(14),C(16),320,760,.72],[C(16),C(17),540,1380,.62]],
+ lena:[[0,C(2),200,880,.8],[C(3),C(4),130,1330,.66],[C(9),C(11),BACK4[0],1240,.6],[C(11),C(13),BACK4[0],1360,.62],[C(13),C(14),300,1010,.58],[C(14),C(16),BACK4[0],1380,.6],[C(16),C(17),BACK4[0],1380,.6]],
+ tim:[[0,C(2),420,840,.8],[C(3),C(4),300,1330,.66],[C(9),C(11),BACK4[1],1240,.6],[C(11),C(13),BACK4[1],1360,.62],[C(13),C(14),540,990,.58],[C(14),C(16),BACK4[1],1380,.6],[C(16),C(17),BACK4[3],1380,.6]],
+ mia:[[0,C(2),660,840,.8],[C(3),C(4),470,1330,.66],[C(4),C(7),320,1250,.95],[C(7),C(9),0,0,0],[C(9),C(11),380,620,.5],[C(11),C(13),320,720,.62],[C(13),C(14),780,1010,.58],[C(14),C(16),BACK4[2],1380,.6],[C(16),C(17),760,760,.72]],
+ jonas:[[0,C(2),880,880,.8],[C(3),C(4),640,1330,.66],[C(4),C(7),760,1250,.95],[C(9),C(11),700,620,.5],[C(11),C(13),760,720,.62],[C(13),C(14),260,1390,.62],[C(14),C(16),760,760,.72],[C(16),C(17),320,760,.72]],
  ben:[[C(3),C(4),810,1330,.66],[C(9),C(11),BACK4[3],1240,.6],[C(11),C(13),BACK4[3],1360,.62],[C(13),C(14),820,1390,.62],[C(14),C(16),BACK4[3],1380,.6],[C(17),C(18),540,1320,1.1]],
 };
 const ids=Object.keys(P);
@@ -203,12 +205,14 @@ window.setT=function(t){t_=t;
   $('stage').style.transform=`translate(${sh}px,${sh*.4}px)`;
   snow(t);
   // 1 Hook
-  pc('q1',.15,R.welcher,120,380,-3,{pop:true,z:9});pc('q2',.3,R.welcher,620,330,3,{pop:true,z:9});pc('q3',.45,R.welcher,780,380,-2,{pop:true,z:9});
-  pc('b1',R.welcher,C(2),40,190,-3,{pop:true,z:10});
-  pc('b2',R.freunde,C(2),660,150,3,{pop:true,z:10});
-  pc('b3',R.tippen1+.1,C(2),330,400,-2,{pop:true,z:10});
-  pc('bgdu',R.gegen1,C(2),290,930,-8,{pop:true,z:10});
-  if(pc('drop1',R.gegen1+.15,C(2),660,930,0,{pop:true,z:10}))$('drop1').style.transform+=` translateY(${seg(t,R.gegen1+.3,R.gegen1+1.6)*60}px)`;
+  pc('q1',.15,R.welcher,170,350,-6,{pop:true,z:9});pc('q2',.3,R.welcher,620,320,6,{pop:true,z:9});pc('q3',.45,R.welcher,850,350,-4,{pop:true,z:9});
+  pc('b1',R.welcher,C(2),100,150,-5,{pop:true,z:10});
+  pc('b2',R.freunde,C(2),700,20,4,{pop:true,z:10});
+  pc('b3',R.gegen1,C(2),780,160,-3,{pop:true,z:10});
+  pc('b4',R.tippen1+.15,C(2),40,10,3,{pop:true,z:10});
+  pc('b5',R.um1,C(2),290,290,-2,{pop:true,z:10});
+  pc('bgdu',R.gegen1,C(2),290,990,-8,{pop:true,z:10});
+  if(pc('drop1',R.gegen1+.15,C(2),680,980,0,{pop:true,z:10}))$('drop1').style.transform+=` translateY(${seg(t,R.gegen1+.3,R.gegen1+1.6)*60}px)`;
   // 2 App
   {const d=$('dim');let o=0;if(t>=C(2)&&t<C(3))o=.7*eo(seg(t,C(2),C(2)+.2));d.style.opacity=o}
   pc('appic',C(2),C(3),330,330,0,{pop:true,z:12});

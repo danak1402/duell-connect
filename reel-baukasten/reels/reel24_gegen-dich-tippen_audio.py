@@ -12,7 +12,7 @@ while t < DUR - .6:
     add(kick(), t, .55 if k % 2 == 0 else .35); add(hat(), t + beat / 2, .25); t += beat; k += 1
 beatmix = S.mix.copy(); S.mix[:] = 0
 for a in [.15, .3, .45]: add(pop(), a, .35)
-add(pop(), g('welcher', 1), .5); add(pop(), g('Freunde', 1), .5); add(pop(), g('tippen', 1) + .1, .5)
+add(pop(), g('welcher', 1), .5); add(pop(), g('Freunde', 1), .5); add(pop(), g('gegen', 1), .5); add(pop(), g('tippen', 1) + .15, .5); add(pop(), g('um', 1), .5)
 add(thump(), g('gegen', 1), .7)
 add(whoosh(), st['s2'] - .15, .4); add(thump(), g('Duell.', 2), 1.0); add(cheer(1.3), g('Duell.', 2) + .05, .25)
 add(whoosh(.5), st['s3'], .35); add(thump(), g('zwei', 3) + .1, .5)
