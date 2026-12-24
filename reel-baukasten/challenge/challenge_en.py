@@ -2,8 +2,8 @@
 import asyncio, json, os, subprocess, sys
 sys.path.insert(0, '/home/claude/duell-connect/render')
 from playwright.async_api import async_playwright
-A = '/home/claude/duell-connect/assets'; O = '/home/claude/work/chal/out'; os.makedirs(O, exist_ok=True)
-EP = json.load(open('/home/claude/work/chal/ep.json'))
+A = '/home/claude/duell-connect/assets'; O = '/home/claude/work/chal2/out'; os.makedirs(O, exist_ok=True)
+EP = json.load(open('/home/claude/work/chal2/ep.json'))
 V = EP['voices']  # name -> {'file','dur'}
 FPS = 30; CD = .7
 # Zeitplan
@@ -65,11 +65,15 @@ const T={json.dumps(T)},EP={json.dumps(EP,ensure_ascii=False)},CD={CD};
 const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),sg=(t,a,b)=>cl((t-a)/(b-a));
 const back=x=>{{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}};
 function show(id,on,u,from){{const e=$(id);e.style.opacity=on?cl(u*1.6):0;e.style.transform=on?`translateY(${{(1-back(cl(u)))*(from||60)}}px) scale(${{.92+.08*back(cl(u))}})`:'none'}}
-window.setT=function(t){{const s=T.find(x=>t>=x.a&&t<x.z)||T[T.length-1];const r=t-s.a,u=sg(r,0,.3);
+(EP.blur||[]).concat(EP.items.map(i=>i.code)).forEach(c=>{{const im=new Image();im.src='file:///home/claude/work/challenge/node_modules/flag-icons/flags/4x3/'+c+'.svg'}});
+window.setT=function(t){{const s=t<T[0].a?T[0]:(T.find(x=>t>=x.a&&t<x.z)||T[T.length-1]);const r=t-s.a,u=sg(r,0,.3);
  ['dots','lvl','num','ans','cta','kick','big','mid','app'].forEach(i=>$(i).style.opacity=0);$('flag').style.opacity=0;
  let cur=-1,done=-1;if(s.kind==='level'){{cur=s.i;done=s.i-1}}else{{const prev=T.filter(x=>x.kind==='level'&&x.z<=t);done=prev.length-1}}
  if(s.kind!=='hook'&&s.kind!=='end'){{$('dots').style.opacity=1;[...document.querySelectorAll('.d')].forEach((d,k)=>{{d.className='d'+(k===cur?' on':(k<=done?' done':''))}})}}
- if(s.kind==='hook'){{show('kick',1,u);show('big',1,sg(r,.08,.4))}}
+ if(s.kind==='hook'){{show('kick',1,1);show('big',1,1);$('kick').style.top='110px';$('big').style.top='170px';
+  const k=Math.floor(t/0.085),B=EP.blur;$('fimg').src='file:///home/claude/work/challenge/node_modules/flag-icons/flags/4x3/'+B[k%B.length]+'.svg';$('fimg').style.filter='blur(26px)';
+  const f=$('flag');f.style.opacity=1;f.style.top='620px';f.style.transform=`translateY(${{Math.sin(t*40)*6}}px)`}}
+ else {{$('kick').style.top='';$('big').style.top='';$('fimg').style.filter='none';$('flag').style.top=''}}
  if(['tease','warn','follow'].includes(s.kind)){{$('mid').innerHTML=EP[s.kind+'_html'];show('mid',1,u)}}
  if(s.kind==='app'||s.kind==='end'){{const a=$('app');a.querySelector('.n').textContent=s.kind==='app'?EP.game:'Duell';a.querySelector('.s').textContent=s.kind==='app'?EP.app_sub:EP.end_sub;a.querySelector('.l').textContent=EP.link;show('app',1,u)}}
  if(s.kind==='level'){{const it=EP.items[s.i];$('lvl').textContent=EP.labels[s.i];show('lvl',1,u);$('fimg').src='file:///home/claude/work/challenge/node_modules/flag-icons/flags/4x3/'+it.code+'.svg';

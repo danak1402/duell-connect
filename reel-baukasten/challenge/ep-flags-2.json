@@ -1,0 +1,109 @@
+{
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/chal/hook.wav",
+   "dur": 1.687
+  },
+  "tease": {
+   "file": "/home/claude/work/chal/tease.wav",
+   "dur": 4.557
+  },
+  "app": {
+   "file": "/home/claude/work/chal/app.wav",
+   "dur": 3.652
+  },
+  "warn": {
+   "file": "/home/claude/work/chal/warn.wav",
+   "dur": 3.385
+  },
+  "follow": {
+   "file": "/home/claude/work/chal/follow.wav",
+   "dur": 4.114
+  },
+  "l5": {
+   "file": "/home/claude/work/chal/l5.wav",
+   "dur": 2.113
+  },
+  "endv": {
+   "file": "/home/claude/work/chal/endv.wav",
+   "dur": 2.156
+  },
+  "ans0": {
+   "file": "ans0.wav",
+   "dur": 0.58
+  },
+  "ans1": {
+   "file": "ans1.wav",
+   "dur": 0.86
+  },
+  "ans2": {
+   "file": "ans2.wav",
+   "dur": 0.78
+  },
+  "ans3": {
+   "file": "ans3.wav",
+   "dur": 0.72
+  }
+ },
+ "kicker": "Flag Challenge",
+ "hook_html": "Can you get<br>all <span class=red>5</span> flags?",
+ "tease_html": "Almost everyone makes it to level 3. <span class=red>After that it gets nasty.</span>",
+ "warn_html": "The last one is <span class=red>almost impossible.</span>",
+ "follow_html": "Got them all so far? <span class=red>Follow us</span> to prove yourself in the next challenges.",
+ "cta_html": "Know it? <span class=red>Drop it in the comments.</span>",
+ "game": "Flag Rush",
+ "app_sub": "Minigame in the Duell app",
+ "end_sub": "Now on the App Store",
+ "link": "Link in bio",
+ "labels": [
+  "Easy",
+  "Medium",
+  "Hard",
+  "Expert",
+  "Almost impossible"
+ ],
+ "items": [
+  {
+   "code": "ca",
+   "name": "Canada"
+  },
+  {
+   "code": "za",
+   "name": "South Africa"
+  },
+  {
+   "code": "hr",
+   "name": "Croatia"
+  },
+  {
+   "code": "lk",
+   "name": "Sri Lanka"
+  },
+  {
+   "code": "kg",
+   "name": "Kyrgyzstan"
+  }
+ ],
+ "blur": [
+  "us",
+  "br",
+  "in",
+  "cn",
+  "ng",
+  "mx",
+  "id",
+  "pk",
+  "eg",
+  "it",
+  "es",
+  "gb",
+  "pl",
+  "ar",
+  "th",
+  "se",
+  "au",
+  "ph",
+  "no",
+  "pe"
+ ]
+}
