@@ -58,7 +58,12 @@ def say(i, txt, fs=96):
     return f'<div class="piece" id="{i}" style="filter:none;font:700 {fs}px/1 Oswald;text-transform:uppercase;color:{PAPER};white-space:nowrap;text-shadow:0 6px 0 rgba(0,0,0,.4),0 0 18px rgba(0,0,0,.35)">{txt}</div>'
 def stampd(sid, txt, fs, col=RED):
     return f'<div class="piece" id="{sid}" style="filter:none"><div style="border:10px solid {col};border-radius:18px;padding:8px 30px;font:700 {fs}px/1 Oswald;text-transform:uppercase;color:{col};white-space:nowrap;background:rgba(243,240,232,.95)">{txt}</div></div>'
-SAYS = say('b1', 'Niemals du') + say('b2', 'Hahaha') + say('b3', 'Das wird peinlich', 84)
+SAYS = say('b1', 'Niemals du', 112) + say('b2', 'Hahaha', 104) + say('b3', 'Das wird peinlich', 84) + say('b4', 'Null Chance', 96)
+CRACK = '<div class="piece" id="crack" style="filter:drop-shadow(0 0 14px rgba(0,0,0,.5))"><svg width="160" height="760" viewBox="0 0 160 760" style="overflow:visible"><path d="M65,0 L78,84 L16,168 L76,252 L8,336 L74,420 L18,504 L80,588 L42,672 L74,756 L86,756 L74,672 L128,588 L78,504 L138,420 L76,336 L148,252 L84,168 L138,84 L85,0 Z" fill="#081610"/><path d="M65,0 L78,84 L16,168 L76,252 L8,336 L74,420 L18,504 L80,588 L42,672 L74,756" fill="none" stroke="#F3F0E8" stroke-opacity=".55" stroke-width="5"/><path d="M85,0 L138,84 L84,168 L148,252 L76,336 L138,420 L78,504 L128,588 L74,672 L86,756" fill="none" stroke="#F3F0E8" stroke-opacity=".55" stroke-width="5"/></svg></div>'
+def hslip(i):
+    return f'''<div class="piece" id="{i}" style="width:100px"><div class="paper" style="padding:5px 4px 7px;text-align:center"><div class="sm" style="font-size:13px">Tipp</div>
+ <b style="font:700 34px/1 Oswald;text-transform:uppercase;color:{INK}">Tom</b></div>{D.teeth(100,10)}</div>'''
+HSLIPS = ''.join(hslip(f'hs{k}') for k in range(5))
 FLASH = f'<div class="piece" id="flash" style="width:560px">{zet(560, f"<div style=\"text-align:center;font:700 64px/1.1 Oswald;text-transform:uppercase\">20 Minuten vorher</div>", "14px 0 18px")}</div>'
 STAMP = stampd('stamp', 'Gewonnen', 110)
 END = f'''<div class="piece" id="end" style="width:700px">{D.edge(700,"top")}<div class="paper" style="padding:18px 40px 26px;text-align:center">
@@ -96,7 +101,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
  <div class="piece" id="bunt" style="filter:none">{BUNT}</div>
  <div class="piece" id="sofa">{SOFA}</div>
  {figs()}
- {CARDS}{BUB}{SLIPS}{SAYS}{FLASH}{STAMP}{END}{CONF}
+ {CARDS}{BUB}{SLIPS}{SAYS}{CRACK}{HSLIPS}{FLASH}{STAMP}{END}{CONF}
  <div id="dim"></div>
  <div id="cap"></div>
 </div></div>
@@ -126,8 +131,8 @@ function pc(id,a,z,x,y,r,o={}){const el=$(id);el.style.zIndex=o.z||8;if(t_<a||t_
 const ids=['k0','du','max','k3','tom','k1'];
 const ROW={k0:115,du:285,max:455,k3:625,tom:795,k1:965};
 const SOFAX={k0:170,max:360,k3:720,k1:910};
-const GRP={k0:560,max:665,k3:770,tom:875,k1:980};
-function hook(){const o={du:[230,1430,1.0]};Object.keys(GRP).forEach(i=>o[i]=[GRP[i],1400,.52]);return o}
+const GRP={k0:560,max:672,k3:784,tom:896,k1:1008};
+function hook(){const o={du:[150,1450,1.05]};Object.keys(GRP).forEach(i=>o[i]=[GRP[i],1420,.66]);return o}
 function row(){const o={};ids.forEach(i=>o[i]=[ROW[i],1400,.74]);return o}
 function split(s){const o={};Object.keys(SOFAX).forEach(i=>o[i]=[SOFAX[i],880,.5]);o.du=[300,1450,s];o.tom=[780,1450,s];return o}
 const SC=[[-1,hook()],[R.h2+.25,row()],[R.two-.05,split(.95)],[R.s9-.1,split(1.12)],[R.s10-.1,{du:[540,1400,1.1]}],[R.s11-.1,{du:[540,1450,.55]}]];
@@ -146,13 +151,18 @@ function confetti(t,a,cx,cy,sp){document.querySelectorAll('.cf').forEach((e,i)=>
   const ang=RNG(i)*Math.PI*2,v=sp*(.5+RNG(i+9)),x=cx+Math.cos(ang)*v*u,y=cy+Math.sin(ang)*v*u*.8+700*u*u;e.style.opacity=u>1.8?(2.2-u)/.4:1;
   e.style.transform=`translate(${x}px,${y}px) rotate(${u*600*(RNG(i+3)-.5)}deg)`})}
 window.setT=function(t){t_=t;
-  const sh=shakeAt(t,R.versagst,10)+shakeAt(t,R.two,8)+shakeAt(t,R.picks9,12)+shakeAt(t,R.trotz,10);
-  $('stage').style.transform=`translate(${sh}px,${sh*.4}px)`;
+  const sh=shakeAt(t,0,14)+shakeAt(t,R.versagst,10)+shakeAt(t,R.two,8)+shakeAt(t,R.picks9,12)+shakeAt(t,R.trotz,10);
+  const pz=t<1?L(1.1,1,eo(seg(t,0,.6))):1;$('stage').style.transformOrigin='540px 1000px';$('stage').style.transform=`translate(${sh}px,${sh*.4}px) scale(${pz})`;
   pc('bunt',-1,R.END+1,0,10,0,{instant:true,z:2});
   // Hook: Sprüche der Gruppe, schon im ersten Frame
-  pc('b1',-1,R.h2+.2,430,640,-5,{instant:true,z:10});
-  pc('b2',.35,R.h2+.2,640,800,4,{pop:true,z:10});
-  pc('b3',.75,R.h2+.2,400,930,-2,{pop:true,z:10});
+  {const z=R.h2+.2,w=(k)=>Math.sin(t*5+k*1.7)*2.2;
+   pc('b4',-1,z,600,375,3+w(4),{instant:true,z:10});
+   pc('b1',-1,z,420,525,-6+w(1),{instant:true,z:10});
+   pc('b2',-1,z,700,680,5+w(2),{instant:true,z:10});
+   pc('b3',-1,z,420,825,-2+w(3),{instant:true,z:10});
+   const cu=eo(seg(t,0,1.2));pc('crack',-1,z,290,760,0,{instant:true,z:4});if(t<z)$('crack').style.transform+=` scaleX(${L(.8,1.25,cu)})`;
+   const HX=[560,672,784,896,1008];HX.forEach((x,k)=>{const a=Math.floor((t+k*.11)/.55)*.55-k*.11,h=hop(t,a,.26,24)[0]*.66;
+     pc('hs'+k,-1,z,x-50,985+h,(k%2?6:-6)+w(k)*1.5,{instant:true,z:9})})}
   // "20 Minuten vorher" bei der Rückblende
   pc('flash',R.h2+.2,R.s2-.1,260,330,-2,{z:10,from:-700});
   // Sofa: ab der Rückblende hinter der Reihe, ab Split oben
@@ -183,8 +193,8 @@ window.setT=function(t){t_=t;
   pc('end',R.s11-.1,R.END+1,190,150,0,{z:9,from:-900});
   // Figuren
   ids.forEach((id,i)=>{const st=figState(id,t);const o={};if(!st){fig(id,null,o);return}
-    if(t<R.h2+.25){if(id==='du'){o.look=1;o.blink=.35;if(t>=R.versagst)o.rot=Math.sin(t*40)*1.2}
-      else{o.look=-1;o.up=1;{const a=Math.floor((t+i*.11)/.55)*.55-i*.11;[o.hy,o.sx,o.sy]=hop(t,a,.26,24)}}}
+    if(t<R.h2+.25){if(id==='du'){o.look=1;o.blink=.35;o.rot=Math.sin(t*40)*(t>=R.versagst?1.6:.9)}
+      else{o.look=-1;o.up=1;{const a=Math.floor((t+i*.11)/.55)*.55-i*.11;[o.hy,o.sx,o.sy]=hop(t,a,.26,24);o.rot=Math.sin(t*9+i)*3}}}
     else if(t<R.s2){o.look=Math.sin(t*1.7+i*1.3)>0?1:-1}
     else if(t<R.s6-.1){o.look=id==='du'?1:(id==='tom'?-1:0);o.up=st.s<.8?1:0;
       if(id==='du'&&t>=R.emojis+.2&&t<R.emojis+.6)[o.hy,o.sx,o.sy]=hop(t,R.emojis+.2,.35,40)}
