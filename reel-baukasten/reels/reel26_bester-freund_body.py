@@ -67,9 +67,13 @@ def emo(i, e, fs):
     return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px 8px 6px rgba(0,0,0,.35));font-size:{fs}px;line-height:1">{e}</div>'
 FLY = ''.join(f'''<div class="piece" id="fs{k}" style="width:110px"><div class="paper" style="padding:5px 4px 7px;text-align:center"><div class="sm" style="font-size:12px">Tipp</div>
  <b style="font:700 32px/1 Oswald;text-transform:uppercase;color:{RED if k % 2 else INK}">{'Du' if k % 2 else 'Tom'}</b></div>{D.teeth(110,9)}</div>''' for k in range(8))
-HOOKP = emo('gasp0', '😱', 100) + emo('gasp1', '😱', 100) + emo('angry', '💢', 110) + emo('heart', '❤️', 150) + emo('broken', '💔', 150) + emo('shh', '🤫', 130) + ''.join(emo(f'eye{k}', '👀', 90) for k in range(4)) + \
-    f'''<div class="piece" id="hslip" style="width:150px"><div class="paper" style="padding:6px 6px 8px;text-align:center"><div class="sm" style="font-size:15px">Tipp</div>
- <b style="font:700 40px/1 Oswald;text-transform:uppercase;color:{INK}">Tom</b></div>{D.teeth(150,12)}</div>'''
+def tslip(i, name, col):
+    return f'''<div class="piece" id="{i}" style="width:200px"><div class="paper" style="padding:10px 8px 14px;text-align:center"><div style="font:700 30px/1 Oswald;letter-spacing:.12em;text-transform:uppercase;color:{MUTE}">Tipp</div>
+ <b class="tn" style="display:block;font:700 72px/1.05 Oswald;text-transform:uppercase;color:{col}">{name}</b></div>{D.teeth(200,14)}</div>'''
+HOOKP = emo('shh', '🤫', 130) + tslip('ts0', 'Du', RED) + tslip('ts1', 'Du', RED) + tslip('ts2', 'Du', RED) + tslip('ts3', 'Tom', INK) + \
+    f'''<div class="piece" id="banner" style="width:820px">{D.edge(820,"top")}<div class="paper" style="padding:16px 20px 22px;text-align:center">
+ <div class="sm" style="color:{RED};font-size:26px">Showdown</div><div style="font:700 120px/1 Oswald;text-transform:uppercase;margin-top:6px"><span style="color:{RED}">Du</span> vs Tom</div>
+ <div style="font:700 44px/1.1 Oswald;text-transform:uppercase;margin-top:10px">Alle tippen. Jetzt wird aufgedeckt.</div></div>{D.edge(820,"bottom")}</div>'''
 END = f'''<div class="piece" id="end" style="width:700px">{D.edge(700,"top")}<div class="paper" style="padding:18px 40px 26px;text-align:center">
  <div style="display:flex;justify-content:space-between" class="sm"><span>Nr. 0026</span><span>Jetzt live</span></div>
  <div style="font:700 190px/1 Oswald;letter-spacing:.02em;margin-top:6px">DUELL</div>{D.barcode(7, 600, 80)}</div>{D.edge(700,"bottom")}
@@ -137,8 +141,8 @@ const ROW={k0:115,du:285,max:455,k3:625,tom:795,k1:965};
 const SOFAX={k0:170,max:360,k3:720,k1:910};
 
 function hopY(t,per,ph,d,h){const a=Math.floor((t+ph)/per)*per-ph;return hop(t,a,d,h)[0]}
-const duX=t=>L(250,305,eo(seg(t,3.0,3.35))),maxX=t=>L(700,800,eo(seg(t,2.0,2.5)))+L(0,90,eo(seg(t,3.05,3.4)));
-function hook(){return {du:[230,1460,1.0],max:[820,1460,1.0],k0:[170,880,.5],tom:[360,880,.5],k3:[720,880,.5],k1:[910,880,.5]}}
+const HX=[170,400,900,650];
+function hook(){return {k0:[170,1250,.62],k3:[400,1250,.62],max:[650,1250,.62],k1:[900,1250,.62]}}
 function row(){const o={};ids.forEach(i=>o[i]=[ROW[i],1400,.74]);return o}
 function split(s){const o={};Object.keys(SOFAX).forEach(i=>o[i]=[SOFAX[i],880,.5]);o.du=[300,1450,s];o.tom=[780,1450,s];return o}
 const SC=[[-1,hook()],[R.two-.05,split(.95)],[R.s9-.1,split(1.12)],[R.s10-.1,{max:[540,1400,1.15]}],[R.s11-.1,{du:[540,1450,.55]}]];
@@ -151,27 +155,25 @@ function fig(id,st,o){const el=$(id);if(!st){el.style.opacity=0;return}el.style.
   el.style.transform=`translate(${st.x-130}px,${st.yb-430+(o.hy||0)}px) rotate(${o.rot||0}deg) scale(${st.s*(o.sx||1)},${st.s*(o.sy||1)})`;
   el.querySelector('.pup').style.transform=`translate(${(o.look||0)*9}px,${(o.up||0)*-4}px)`;
   el.querySelector('.eyes').style.transform=`scaleY(${1-(o.blink||0)*.92})`;
-    const tg=el.querySelector('.tag');if(tg)tg.style.opacity=o.tag===false?0:1}
+    const tg=el.querySelector('.tag');if(tg){tg.style.opacity=o.tag===false?0:1;
+    if(id==='max'&&t_>=R.runde-.1&&t_<R.two-.05){const u=seg(t_,R.runde-.1,R.runde+.4);tg.style.transform=`translateY(${u*u*260}px) rotate(${-3+u*40}deg)`}else tg.style.transform='rotate(-3deg)'}}
 function confetti(t,a,cx,cy,sp){document.querySelectorAll('.cf').forEach((e,i)=>{const u=t-a;if(a<0||u<0||u>2.2){e.style.opacity=0;return}
   const ang=RNG(i)*Math.PI*2,v=sp*(.5+RNG(i+9)),x=cx+Math.cos(ang)*v*u,y=cy+Math.sin(ang)*v*u*.8+700*u*u;e.style.opacity=u>1.8?(2.2-u)/.4:1;
   e.style.transform=`translate(${x}px,${y}px) rotate(${u*600*(RNG(i+3)-.5)}deg)`})}
 window.setT=function(t){t_=t;
-  const sh=shakeAt(t,0,12)+shakeAt(t,3.05,10)+shakeAt(t,R.runde,10)+shakeAt(t,R.two,8)+shakeAt(t,R.picks9,12);
-  const pz=t<1?L(1.1,1,eo(seg(t,0,.6))):1;$('stage').style.transformOrigin='540px 1000px';$('stage').style.transform=`translate(${sh}px,${sh*.4}px) scale(${pz})`;
+  const sh=shakeAt(t,.55,14)+shakeAt(t,R.runde,10)+shakeAt(t,R.runde,10)+shakeAt(t,R.two,8)+shakeAt(t,R.picks9,12);
+  const pz=t<R.two-.05?L(1,1.28,eio(seg(t,1.2,4.2))):1;$('stage').style.transformOrigin='650px 1000px';$('stage').style.transform=`translate(${sh}px,${sh*.4}px) scale(${pz})`;
   pc('bunt',-1,R.END+1,0,10,0,{instant:true,z:2});
   // Hook: Sprüche der Gruppe, schon im ersten Frame
-  // Hook als kleine Szene: Tippschein fällt, alle springen auf, Du stellt ihn zur Rede, er weicht zurück
-  {const z=R.two-.1,inH=t<z;
-   const dx=duX(t),mx=maxX(t);
-   {const u=seg(t,-.35,.75),x=L(690,475,eo(u)),y=L(980,1340,u*u),r=L(-20,370,eo(u));pc('hslip',-1,z,x,y,r,{instant:true,z:9})}
-   pc('gasp0',-1,1.9,315,555,-8,{instant:true,z:10});pc('gasp1',.15,1.9,670,555,8,{pop:true,z:10});
-   pc('angry',1.4,z,dx-200,990,0,{pop:true,z:10});if(t>=1.4&&inH)$('angry').style.transform+=` scale(${1+Math.abs(Math.sin(t*10))*.12})`;
-   pc('shh',2.0,z,mx+90,960,6,{pop:true,z:10});
-   pc('heart',-1,R.runde-.05,455,560,0,{instant:true,z:10});if(t<R.runde)$('heart').style.transform+=` scale(${1+Math.sin(t*9)*.05})`;
-   pc('broken',R.runde-.05,z,455,560,0,{pop:true,z:10});
-   if(t>=R.picks9-.1&&t<R.s11-.1){pc('shh',R.picks9+.1,R.s11-.1,R.s10-.1<=t?700:430,R.s10-.1<=t?820:420,0,{pop:true,z:10})}}
+  // Hook: Tipps werden aufgedeckt, nur der beste Freund tippt auf Tom
+  {const z=R.two-.1;
+   pc('banner',-1,z,130,170,-1,{instant:true,z:9});
+   HX.forEach((x,k)=>{if(pc('ts'+k,-1,z,x-100,760,[-3,2,-2,3][k],{instant:true,z:9})&&k===3){
+     const f=seg(t,-.25,.55),el=$('ts3'),tn=el.querySelector('.tn');el.style.transform+=` scaleX(${Math.max(.04,Math.abs(Math.cos(f*Math.PI)))})`;
+     if(f<.5){tn.textContent='?';tn.style.color='#5E584D';el.querySelector('.paper').style.outline='none'}else{tn.textContent='Tom';tn.style.color='#2a2622';el.querySelector('.paper').style.outline='8px solid #B3341F'}}});
+   if(t>=R.picks9-.1&&t<R.s11-.1){pc('shh',R.picks9+.1,R.s11-.1,R.s10-.1<=t?700:430,R.s10-.1<=t?820:420,0,{pop:true,z:10})}else $('shh').style.opacity=0}
   // Sofa: ab der Rückblende hinter der Reihe, ab Split oben
-  {const u=eio(seg(t,R.two-.05,R.two+.4));pc('sofa',-1,R.s10-.1,40,L(780,600,u),0,{instant:true,z:3});if(t<R.s10-.1)$('sofa').style.transform+=` scale(${L(1,.95,u)})`}
+  {const u=eio(seg(t,R.two-.05,R.two+.4));pc('sofa',R.two-.05,R.s10-.1,40,L(780,600,u),0,{z:3,from:900});if(t>=R.two-.05&&t<R.s10-.1)$('sofa').style.transform+=` scale(${L(1,.95,u)})`}
   // Dunkel bei "So geht das Spiel"
   {let o=0;if(t>=R.s2-.05&&t<R.thrown)o=.7*eo(seg(t,R.s2-.05,R.s2+.25))*(1-seg(t,R.two+.1,R.thrown));if(t>=R.showdown-.1&&t<R.s8-.1)o=.45*Math.min(seg(t,R.showdown-.1,R.showdown+.2),1-seg(t,R.s8-.35,R.s8-.1));$('dim').style.opacity=o}
   // Karten
@@ -194,13 +196,9 @@ window.setT=function(t){t_=t;
   pc('end',R.s11-.1,R.END+1,190,150,0,{z:9,from:-900});
   // Figuren
   ids.forEach((id,i)=>{const st=figState(id,t);const o={};if(!st){fig(id,null,o);return}
-    if(t<R.two-.05){
-      if(id==='du'){st.x=duX(t);o.look=t<.8?1:(t<1.3?.3:1);o.up=t<.8?0:0;o.rot=t>=3&&t<3.6?8:0;
-        if(t>=3)[o.hy,o.sx,o.sy]=hop(t,3.0,.35,45);if(t>=R.runde){o.blink=.45;o.rot=0}}
-      else if(id==='max'){st.x=maxX(t);o.look=t<2?-1:-1;o.up=t<2?1:0;o.rot=t>=2&&t<2.6?-6:(t>=3.05&&t<3.6?-10:0);
-        if(t>=2&&t<3)[o.hy,o.sx,o.sy]=hop(t,2.0,.3,30);else if(t>=3.05)[o.hy,o.sx,o.sy]=hop(t,3.05,.35,50);if(t>=R.runde+.3){o.look=1;o.blink=.15}}
-      else{o.look=st.x<540?1:-1;o.up=1;const a=i*.07;
-        if(t<1.2)[o.hy,o.sx,o.sy]=hop(t,a,.45,70);else[o.hy,o.sx,o.sy]=hop(t,3.05+a,.35,40);o.rot=t>=1.2&&t<R.runde?(st.x<540?5:-5):0}}
+    if(t<R.two-.05){const turn=t>=.75;
+      if(id==='max'){o.look=turn?0:0;o.up=turn?0:1;o.blink=turn?.3:0;o.rot=turn?-4:0;}
+      else{o.up=turn?0:1;o.look=turn?(st.x<650?1:-1):0;if(turn&&t<1.4)[o.hy,o.sx,o.sy]=hop(t,.75+i*.04,.3,40)}}
     else if(t<R.s6-.1){o.look=id==='du'?1:(id==='tom'?-1:0);o.up=st.s<.8?1:0;
       if(id==='du'&&t>=R.emojis+.2&&t<R.emojis+.6)[o.hy,o.sx,o.sy]=hop(t,R.emojis+.2,.35,40)}
     else if(t<R.s9-.1){o.up=1;o.look=Math.sin(t*2+i)*.8;if(st.s<.8&&t>=R.pick6-.1&&t<R.pick6+.6)[o.hy,o.sx,o.sy]=hop(t,R.pick6-.1+i*.07,.3,25);
