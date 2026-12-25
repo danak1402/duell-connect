@@ -92,7 +92,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
 .tag{{position:absolute;left:50%;bottom:-62px;width:180px;margin-left:-90px;transform:rotate(-3deg)}}
 .cf{{position:absolute;left:0;top:0;opacity:0;z-index:12}}
 #dim{{position:absolute;left:-300px;top:-500px;width:1700px;height:2900px;background:rgba(0,0,0,.65);opacity:0;z-index:11}}
-#cap{{position:absolute;left:40px;right:40px;top:1560px;text-align:center;font:700 104px/1.02 'Oswald';text-transform:uppercase;color:{PAPER};text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.3)}}
+#cap{{position:absolute;left:40px;right:40px;top:1545px;text-align:center;font:700 104px/1.18 'Oswald';text-transform:uppercase;color:{PAPER};text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.3)}}
 #cap span{{display:inline-block;margin:0 .13em;opacity:0}} #cap .hl{{color:{GOLD}}}
 #vig{{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 42%,rgba(0,0,0,.5) 100%);pointer-events:none;z-index:15}}
 #grain{{position:absolute;inset:0;background:url('file://{A}/grain.png');background-size:cover;mix-blend-mode:multiply;pointer-events:none;z-index:16}}
@@ -139,7 +139,7 @@ const SOFAX={k0:170,max:360,k3:720,k1:910};
 
 function hopY(t,per,ph,d,h){const a=Math.floor((t+ph)/per)*per-ph;return hop(t,a,d,h)[0]}
 const HX=[170,400,650,900];
-const CAM=[[-1,170,880,1.5],[.55,170,880,1.5],[.85,400,880,1.5],[1.45,400,880,1.5],[1.75,650,880,1.5],[2.35,650,880,1.5],[3.2,900,900,1.75],[3.4,900,900,1.95],[3.6,900,900,1.8],[3.8,900,900,1.8],[4.3,540,960,1.0],[5.2,540,960,1.0],[5.55,900,1000,1.55],[6.2,900,1000,1.55],[6.5,540,960,1.0]];
+const CAM=[[-1,170,980,1.5],[.55,170,980,1.5],[.85,400,980,1.5],[1.45,400,980,1.5],[1.75,650,980,1.5],[2.35,650,980,1.5],[3.2,900,1010,1.75],[3.4,900,1010,1.95],[3.6,900,1010,1.8],[3.8,900,1010,1.8],[4.3,535,1010,1.15],[5.2,535,1010,1.15],[5.55,900,1030,1.6],[6.2,900,1030,1.6],[6.5,535,1010,1.15]];
 function cam(t){if(t>=R.two-.1)return [540,960,1];let k=0;CAM.forEach((c,i)=>{if(t>=c[0])k=i});const a=CAM[k],b=CAM[Math.min(k+1,CAM.length-1)];
   const u=b===a?1:eio(seg(t,a[0],b[0]));return [L(a[1],b[1],u),L(a[2],b[2],u),L(a[3],b[3],u)]}
 function hook(){return {k0:[170,1250,.62],k3:[400,1250,.62],k1:[650,1250,.62],max:[900,1250,.62]}}
@@ -163,7 +163,7 @@ function confetti(t,a,cx,cy,sp){document.querySelectorAll('.cf').forEach((e,i)=>
 window.setT=function(t){t_=t;
   const sh=shakeAt(t,3.33,16)+shakeAt(t,R.runde,8)+shakeAt(t,R.runde,10)+shakeAt(t,R.two,8)+shakeAt(t,R.picks9,12);
   const cm=cam(t);$('stage').style.transformOrigin='0 0';$('stage').style.transform=`translate(${540-cm[0]*cm[2]+sh}px,${960-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;
-  pc('bunt',-1,R.END+1,0,10,0,{instant:true,z:2});
+  pc('bunt',R.two-.1,R.END+1,0,10,0,{instant:true,z:2});
   // Hook: Sprüche der Gruppe, schon im ersten Frame
   // Hook: Tippscheine werden nacheinander aufgedeckt, ganz rechts der beste Freund mit "Tom"
   {const z=R.two-.1,FT=[-.1,.75,1.65,3.05],FD=[.45,.45,.45,.5];
@@ -173,7 +173,7 @@ window.setT=function(t){t_=t;
      el.style.transform+=` scaleX(${Math.max(.04,Math.abs(Math.cos(f*Math.PI)))})`;
      if(f<.5){tn.textContent='?';tn.style.color='#5E584D';pap.style.outline='none'}
      else if(k<3){tn.textContent='Du';tn.style.color='#B3341F';pap.style.outline='none'}
-     else{tn.textContent='Tom';tn.style.color='#2a2622';pap.style.outline='8px solid #B3341F'}}});
+     else{tn.textContent='Tom';tn.style.color='#2a2622';pap.style.outline='8px solid #B3341F';const u=seg(t,3.3,3.55);el.style.transform+=` scale(${u<1?L(1.35,1,eo(u)):1})`}}});
    if(t>=R.picks9-.1&&t<R.s11-.1){pc('shh',R.picks9+.1,R.s11-.1,R.s10-.1<=t?700:430,R.s10-.1<=t?820:420,0,{pop:true,z:10})}else $('shh').style.opacity=0}
   // Sofa: ab der Rückblende hinter der Reihe, ab Split oben
   {const u=eio(seg(t,R.two-.05,R.two+.4));pc('sofa',R.two-.05,R.s10-.1,40,L(780,600,u),0,{z:3,from:900});if(t>=R.two-.05&&t<R.s10-.1)$('sofa').style.transform+=` scale(${L(1,.95,u)})`}
