@@ -1,0 +1,99 @@
+{
+ "end_sub": "Now on the App Store",
+ "link": "Link in bio",
+ "labels": [
+  "Easy",
+  "Medium",
+  "Hard",
+  "Expert",
+  "Almost impossible"
+ ],
+ "kicker": "Emoji Movies",
+ "game": "Emoji Movies",
+ "app_sub": "Minigame in the Duell app",
+ "hook_html": "<span style='font-size:125px'>Can you get all <span class=red>5</span> movies?</span><br><span style='font-size:70px;color:#bdb5a6'>Emojis only.</span>",
+ "tease_html": "The first one is free. <span class=red>The last one fools almost everyone.</span>",
+ "warn_html": "The last one is <span class=red>almost impossible.</span>",
+ "follow_html": "Got them all so far? <span class=red>Follow us</span> to prove yourself in the next challenges.",
+ "cta_html": "Know it?<br><span class=red>Drop it in the comments.</span>",
+ "items": [
+  {
+   "emoji": "🦁 👑 🌅",
+   "name": "The Lion King"
+  },
+  {
+   "emoji": "🦈 🌊 🚤",
+   "name": "Jaws"
+  },
+  {
+   "emoji": "🤠 🧸 🚀",
+   "name": "Toy Story"
+  },
+  {
+   "emoji": "🦖 🏝️ 🚙",
+   "name": "Jurassic Park"
+  },
+  {
+   "emoji": "💊 🕶️ 🐇",
+   "name": "The Matrix"
+  }
+ ],
+ "blur_emoji": [
+  "🦁 👑 🌅",
+  "🕷️ 🧑 🕸️",
+  "👻 🚫 📞",
+  "🧙 💍 🌋",
+  "🦈 🌊 🚤",
+  "🍫 🏭 🎫",
+  "🧊 👸 ⛄",
+  "🚀 🌕 👨‍🚀",
+  "🐀 👨‍🍳 🇫🇷",
+  "🎈 🏠 👴"
+ ],
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/en_wk/v_hook_movies.wav",
+   "dur": 2.96
+  },
+  "tease": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/tease-first-free.wav",
+   "dur": 4.22
+  },
+  "app": {
+   "file": "/home/claude/work/en_wk/v_app_emoji.wav",
+   "dur": 3.99
+  },
+  "warn": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/warn-last-impossible.wav",
+   "dur": 3.34
+  },
+  "follow": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/follow-got-them-all.wav",
+   "dur": 4.23
+  },
+  "l5": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/l5-know-it-comments.wav",
+   "dur": 2.113
+  },
+  "endv": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/end-more-in-duell.wav",
+   "dur": 2.18
+  },
+  "ans0": {
+   "file": "/home/claude/work/en_wk/v_m2_0.wav",
+   "dur": 0.95
+  },
+  "ans1": {
+   "file": "/home/claude/work/en_wk/v_m2_1.wav",
+   "dur": 0.73
+  },
+  "ans2": {
+   "file": "/home/claude/work/en_wk/v_m2_2.wav",
+   "dur": 0.73
+  },
+  "ans3": {
+   "file": "/home/claude/work/en_wk/v_m2_3.wav",
+   "dur": 0.85
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "end_sub": "Now on the App Store",
+ "link": "Link in bio",
+ "labels": [
+  "Easy",
+  "Medium",
+  "Hard",
+  "Expert",
+  "Almost impossible"
+ ],
+ "kicker": "Flag Challenge",
+ "game": "Flag Rush",
+ "app_sub": "Minigame in the Duell app",
+ "hook_html": "Can you get<br>all <span class=red>5</span> flags?",
+ "tease_html": "Almost everyone makes it to level 3. <span class=red>After that it gets nasty.</span>",
+ "warn_html": "The last one is <span class=red>almost impossible.</span>",
+ "follow_html": "Got them all so far? <span class=red>Follow us</span> to prove yourself in the next challenges.",
+ "cta_html": "Know it?<br><span class=red>Drop it in the comments.</span>",
+ "blur": [
+  "us",
+  "br",
+  "in",
+  "cn",
+  "ng",
+  "id",
+  "pk",
+  "eg",
+  "es",
+  "pl",
+  "th",
+  "se",
+  "au",
+  "ph",
+  "no",
+  "pe",
+  "jp",
+  "fr"
+ ],
+ "items": [
+  {
+   "code": "gb",
+   "name": "United Kingdom"
+  },
+  {
+   "code": "ar",
+   "name": "Argentina"
+  },
+  {
+   "code": "gr",
+   "name": "Greece"
+  },
+  {
+   "code": "np",
+   "name": "Nepal"
+  },
+  {
+   "code": "bt",
+   "name": "Bhutan"
+  }
+ ],
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/chal/hook.wav",
+   "dur": 1.687
+  },
+  "tease": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/tease-level3-nasty.wav",
+   "dur": 4.557
+  },
+  "app": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/app-flag-rush.wav",
+   "dur": 3.652
+  },
+  "warn": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/warn-last-impossible.wav",
+   "dur": 3.34
+  },
+  "follow": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/follow-got-them-all.wav",
+   "dur": 4.23
+  },
+  "l5": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/l5-know-it-comments.wav",
+   "dur": 2.113
+  },
+  "endv": {
+   "file": "/home/claude/duell-connect/reel-baukasten/challenge/voices-en/end-more-in-duell.wav",
+   "dur": 2.18
+  },
+  "ans0": {
+   "file": "/home/claude/work/en_wk/v_f3_0.wav",
+   "dur": 1.07
+  },
+  "ans1": {
+   "file": "/home/claude/work/en_wk/v_f3_1.wav",
+   "dur": 0.79
+  },
+  "ans2": {
+   "file": "/home/claude/work/en_wk/v_f3_2.wav",
+   "dur": 0.69
+  },
+  "ans3": {
+   "file": "/home/claude/work/en_wk/v_f3_3.wav",
+   "dur": 0.61
+  }
+ }
+}
