@@ -1,0 +1,99 @@
+{
+ "game": "Emoji-Kino",
+ "app_sub": "Minigame in der Duell App",
+ "end_sub": "Jetzt im App Store",
+ "link": "Link in der Bio",
+ "labels": [
+  "Leicht",
+  "Mittel",
+  "Schwer",
+  "Profi",
+  "Fast unmöglich"
+ ],
+ "kicker": "Emoji-Kino",
+ "hook_html": "<span style='font-size:125px'>Schaffst du alle <span class=red>5</span> Filme?</span><br><span style='font-size:70px;color:#bdb5a6'>Nur mit Emojis.</span>",
+ "tease_html": "Wer Filme liebt, schafft 3. <span class=red>Wer lügt, sagt 5.</span>",
+ "warn_html": "Den letzten erkennen <span class=red>nur echte Filmfans.</span>",
+ "follow_html": "Du hast alle? <span class=red>Dann folg uns, du brauchst härtere Level.</span>",
+ "cta_html": "Welcher Film?<br><span class=red>Schreib's rein, bevor es ein anderer tut.</span>",
+ "items": [
+  {
+   "emoji": "🚢 🧊 💔",
+   "name": "Titanic"
+  },
+  {
+   "emoji": "🐠 🔍 🌊",
+   "name": "Findet Nemo"
+  },
+  {
+   "emoji": "👦 🏠 🎄 🪤",
+   "name": "Kevin allein zu Haus"
+  },
+  {
+   "emoji": "🚗 ⚡ 🕰️",
+   "name": "Zurück in die Zukunft"
+  },
+  {
+   "emoji": "💤 🌀 🏙️",
+   "name": "Inception"
+  }
+ ],
+ "blur_emoji": [
+  "🦁 👑 🌅",
+  "🕷️ 🧑 🕸️",
+  "👻 🚫 📞",
+  "🧙 💍 🌋",
+  "🦈 🌊 🚤",
+  "🍫 🏭 🎫",
+  "🧊 👸 ⛄",
+  "🚀 🌕 👨‍🚀",
+  "🐀 👨‍🍳 🇫🇷",
+  "🎈 🏠 👴"
+ ],
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/de_ch/emoji/hook.wav",
+   "dur": 3.0
+  },
+  "tease": {
+   "file": "/home/claude/work/de_ch/emoji/tease.wav",
+   "dur": 3.85
+  },
+  "warn": {
+   "file": "/home/claude/work/de_ch/emoji/warn.wav",
+   "dur": 2.77
+  },
+  "follow": {
+   "file": "/home/claude/work/de_ch/emoji/follow.wav",
+   "dur": 3.38
+  },
+  "l5": {
+   "file": "/home/claude/work/de_ch/emoji/l5.wav",
+   "dur": 3.25
+  },
+  "app": {
+   "file": "/home/claude/work/de_ch/shared/app.wav",
+   "dur": 3.78
+  },
+  "endv": {
+   "file": "/home/claude/work/de_ch/shared/end.wav",
+   "dur": 3.264
+  },
+  "ans0": {
+   "file": "/home/claude/work/de_ch/emoji/ans0.wav",
+   "dur": 0.69
+  },
+  "ans1": {
+   "file": "/home/claude/work/de_ch/emoji/ans1.wav",
+   "dur": 0.95
+  },
+  "ans2": {
+   "file": "/home/claude/work/de_ch/emoji/ans2.wav",
+   "dur": 1.48
+  },
+  "ans3": {
+   "file": "/home/claude/work/de_ch/emoji/ans3.wav",
+   "dur": 1.36
+  }
+ }
+}

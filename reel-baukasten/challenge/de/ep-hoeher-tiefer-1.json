@@ -1,0 +1,130 @@
+{
+ "base": {
+  "code": "de",
+  "name": "Deutschland",
+  "val": "83,6 Mio."
+ },
+ "base_label": "Basiskarte",
+ "q": "Höher oder tiefer als Deutschland?",
+ "hi": "Höher",
+ "lo": "Tiefer",
+ "kicker": "Höher oder tiefer",
+ "title_html": "Einwohner-<span class=red>Edition</span>",
+ "hook_html": "<span style='font-size:160px'>Schaffst du<br>alle <span class=red>5</span>?</span>",
+ "tease_html": "Level 1 ist geschenkt. <span class=red>Bei Level 5 liegen fast alle daneben.</span>",
+ "warn_html": "Jetzt wird's knapp. <span class=red>Level 5 trennt Profis vom Rest.</span>",
+ "follow_html": "Bis hier alles richtig? <span class=red>Folg uns für Teil 2.</span>",
+ "cta_html": "Höher oder tiefer?<br><span class=red>Schreib's in die Kommentare.</span>",
+ "game": "Höher oder tiefer",
+ "app_sub": "Minigame in der Duell App",
+ "end_sub": "Jetzt im App Store",
+ "link": "Link in der Bio",
+ "labels": [
+  "Leicht",
+  "Mittel",
+  "Schwer",
+  "Profi",
+  "Fast unmöglich"
+ ],
+ "items": [
+  {
+   "code": "ca",
+   "name": "Kanada",
+   "val": "41,5 Mio.",
+   "hi": false
+  },
+  {
+   "code": "jp",
+   "name": "Japan",
+   "val": "123 Mio.",
+   "hi": true
+  },
+  {
+   "code": "fr",
+   "name": "Frankreich",
+   "val": "68,6 Mio.",
+   "hi": false
+  },
+  {
+   "code": "vn",
+   "name": "Vietnam",
+   "val": "101 Mio.",
+   "hi": true
+  },
+  {
+   "code": "tr",
+   "name": "Türkei",
+   "val": "85,7 Mio.",
+   "hi": true
+  }
+ ],
+ "blur": [
+  "us",
+  "br",
+  "in",
+  "cn",
+  "ng",
+  "mx",
+  "id",
+  "pk",
+  "eg",
+  "it",
+  "es",
+  "gb",
+  "pl",
+  "ar",
+  "th",
+  "za",
+  "kr",
+  "ph",
+  "se",
+  "au"
+ ],
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/de_ch/hl/hook.wav",
+   "dur": 3.92
+  },
+  "tease": {
+   "file": "/home/claude/work/de_ch/hl/tease.wav",
+   "dur": 4.07
+  },
+  "warn": {
+   "file": "/home/claude/work/de_ch/hl/warn.wav",
+   "dur": 3.7
+  },
+  "follow": {
+   "file": "/home/claude/work/de_ch/hl/follow.wav",
+   "dur": 2.82
+  },
+  "l5": {
+   "file": "/home/claude/work/de_ch/hl/l5.wav",
+   "dur": 2.75
+  },
+  "app": {
+   "file": "/home/claude/work/de_ch/shared/app.wav",
+   "dur": 3.78
+  },
+  "endv": {
+   "file": "/home/claude/work/de_ch/shared/end.wav",
+   "dur": 3.264
+  },
+  "ans0": {
+   "file": "/home/claude/work/de_ch/hl/ans0.wav",
+   "dur": 2.86
+  },
+  "ans1": {
+   "file": "/home/claude/work/de_ch/hl/ans1.wav",
+   "dur": 2.64
+  },
+  "ans2": {
+   "file": "/home/claude/work/de_ch/hl/ans2.wav",
+   "dur": 2.85
+  },
+  "ans3": {
+   "file": "/home/claude/work/de_ch/hl/ans3.wav",
+   "dur": 2.28
+  }
+ },
+ "hook_split": 2.77
+}

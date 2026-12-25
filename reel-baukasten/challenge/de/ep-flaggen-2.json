@@ -1,0 +1,109 @@
+{
+ "game": "Flaggen-Blitz",
+ "app_sub": "Minigame in der Duell App",
+ "end_sub": "Jetzt im App Store",
+ "link": "Link in der Bio",
+ "labels": [
+  "Leicht",
+  "Mittel",
+  "Schwer",
+  "Profi",
+  "Fast unmöglich"
+ ],
+ "kicker": "Flaggen-Challenge",
+ "hook_html": "<span style='font-size:125px'>Schaffst du alle <span class=red>5</span> Flaggen?</span><br><span style='font-size:70px;color:#bdb5a6'>Ohne Googeln.</span>",
+ "tease_html": "Fang nicht an, <span class=red>wenn du schlecht verlieren kannst.</span>",
+ "warn_html": "Ab jetzt <span class=red>rät fast jeder nur noch.</span>",
+ "follow_html": "Immer noch fehlerfrei? <span class=red>Folg uns und beweis es nächste Woche wieder.</span>",
+ "cta_html": "Weißt du's?<br><span class=red>Markier jemanden, der's garantiert nicht weiß.</span>",
+ "items": [
+  {
+   "code": "it",
+   "name": "Italien"
+  },
+  {
+   "code": "mx",
+   "name": "Mexiko"
+  },
+  {
+   "code": "dz",
+   "name": "Algerien"
+  },
+  {
+   "code": "mn",
+   "name": "Mongolei"
+  },
+  {
+   "code": "tm",
+   "name": "Turkmenistan"
+  }
+ ],
+ "blur": [
+  "us",
+  "br",
+  "in",
+  "cn",
+  "ng",
+  "id",
+  "pk",
+  "eg",
+  "es",
+  "gb",
+  "pl",
+  "ar",
+  "th",
+  "se",
+  "au",
+  "ph",
+  "no",
+  "pe",
+  "jp",
+  "fr"
+ ],
+ "voices": {
+  "hook": {
+   "file": "/home/claude/work/de_ch/flag/hook.wav",
+   "dur": 2.74
+  },
+  "tease": {
+   "file": "/home/claude/work/de_ch/flag/tease.wav",
+   "dur": 2.54
+  },
+  "warn": {
+   "file": "/home/claude/work/de_ch/flag/warn.wav",
+   "dur": 2.11
+  },
+  "follow": {
+   "file": "/home/claude/work/de_ch/flag/follow.wav",
+   "dur": 3.79
+  },
+  "l5": {
+   "file": "/home/claude/work/de_ch/flag/l5.wav",
+   "dur": 3.5
+  },
+  "app": {
+   "file": "/home/claude/work/de_ch/shared/app.wav",
+   "dur": 3.78
+  },
+  "endv": {
+   "file": "/home/claude/work/de_ch/shared/end.wav",
+   "dur": 3.264
+  },
+  "ans0": {
+   "file": "/home/claude/work/de_ch/flag/ans0.wav",
+   "dur": 0.7
+  },
+  "ans1": {
+   "file": "/home/claude/work/de_ch/flag/ans1.wav",
+   "dur": 0.68
+  },
+  "ans2": {
+   "file": "/home/claude/work/de_ch/flag/ans2.wav",
+   "dur": 0.75
+  },
+  "ans3": {
+   "file": "/home/claude/work/de_ch/flag/ans3.wav",
+   "dur": 0.75
+  }
+ }
+}
