@@ -163,10 +163,10 @@ window.setT=function(t){t_=t;
   // Hook: Verfolgungsjagd, fliegende Tippscheine, Sofa springt
   {const z=R.two-.1,w=k=>Math.sin(t*5+k*1.7)*4,inH=t<z;
    const dx=duX(t),mx=maxX(t),dh=hopY(t,.32,0,.24,45),mh=hopY(t,.3,.1,.22,55);
-   pc('angry',-1,z,dx+40,880+dh,w(1)*2,{instant:true,z:10});if(inH)$('angry').style.transform+=` scale(${1+Math.abs(Math.sin(t*12))*.15})`;
+   pc('angry',-1,z,dx-215,1000+dh,w(1)*2,{instant:true,z:10});if(inH)$('angry').style.transform+=` scale(${1+Math.abs(Math.sin(t*12))*.15})`;
    pc('heart',-1,R.runde-.05,455,560,w(0),{instant:true,z:10});if(t<R.runde)$('heart').style.transform+=` scale(${1+Math.sin(t*14)*.1})`;
    pc('broken',R.runde-.05,z,455,560,w(0),{pop:true,z:10});
-   pc('hslip',-1,z,mx-75,860+mh,-14+Math.sin(t*16)*8,{instant:true,z:9});
+   pc('hslip',-1,z,mx+60,1010+mh,-14+Math.sin(t*16)*8,{instant:true,z:9});
    pc('shh',-1,z,mx-270,930+mh,w(3),{instant:true,z:10});
    for(let k=0;k<8;k++){const per=1.5,ph=((t+k*per/8)%per)/per,dir=k%2?1:-1,x0=dir>0?-150:1150,x=x0+dir*1300*ph,y=170+(k*47)%280+Math.sin(ph*6+k)*35;
      pc('fs'+k,-1,z,x-55,y,ph*720*dir+k*30,{instant:true,z:8})}
