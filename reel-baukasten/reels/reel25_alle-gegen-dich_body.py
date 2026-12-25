@@ -63,7 +63,9 @@ CRACK = '<div class="piece" id="crack" style="filter:drop-shadow(0 0 14px rgba(0
 def hslip(i):
     return f'''<div class="piece" id="{i}" style="width:100px"><div class="paper" style="padding:5px 4px 7px;text-align:center"><div class="sm" style="font-size:13px">Tipp</div>
  <b style="font:700 34px/1 Oswald;text-transform:uppercase;color:{INK}">Tom</b></div>{D.teeth(100,10)}</div>'''
-HSLIPS = ''.join(hslip(f'hs{k}') for k in range(5))
+def emo(i, e, fs):
+    return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px 8px 6px rgba(0,0,0,.35));font-size:{fs}px;line-height:1">{e}</div>'
+HSLIPS = ''.join(emo(f'pt{k}', '🫵🏼', 96) for k in range(5)) + emo('la0', '😂', 170) + emo('la1', '🤣', 200) + emo('la2', '😂', 150) + emo('la3', '🤣', 165)
 FLASH = f'<div class="piece" id="flash" style="width:560px">{zet(560, f"<div style=\"text-align:center;font:700 64px/1.1 Oswald;text-transform:uppercase\">20 Minuten vorher</div>", "14px 0 18px")}</div>'
 STAMP = stampd('stamp', 'Gewonnen', 110)
 END = f'''<div class="piece" id="end" style="width:700px">{D.edge(700,"top")}<div class="paper" style="padding:18px 40px 26px;text-align:center">
@@ -132,6 +134,9 @@ const ids=['k0','du','max','k3','tom','k1'];
 const ROW={k0:115,du:285,max:455,k3:625,tom:795,k1:965};
 const SOFAX={k0:170,max:360,k3:720,k1:910};
 const GRP={k0:560,max:672,k3:784,tom:896,k1:1008};
+const HKEYS=['k0','max','k3','tom','k1'];const START={k0:300,max:390,k3:480,tom:340,k1:430};
+const hookArr=k=>[.35,.55,.75,.95,1.15][k];
+function hookX(id,t){const k=HKEYS.indexOf(id),a=hookArr(k)-.75;return L(START[id],GRP[id],eio(seg(t,a,a+.75)))}
 function hook(){const o={du:[150,1450,1.05]};Object.keys(GRP).forEach(i=>o[i]=[GRP[i],1420,.66]);return o}
 function row(){const o={};ids.forEach(i=>o[i]=[ROW[i],1400,.74]);return o}
 function split(s){const o={};Object.keys(SOFAX).forEach(i=>o[i]=[SOFAX[i],880,.5]);o.du=[300,1450,s];o.tom=[780,1450,s];return o}
@@ -155,14 +160,11 @@ window.setT=function(t){t_=t;
   const pz=t<1?L(1.1,1,eo(seg(t,0,.6))):1;$('stage').style.transformOrigin='540px 1000px';$('stage').style.transform=`translate(${sh}px,${sh*.4}px) scale(${pz})`;
   pc('bunt',-1,R.END+1,0,10,0,{instant:true,z:2});
   // Hook: Sprüche der Gruppe, schon im ersten Frame
-  {const z=R.h2+.2,w=(k)=>Math.sin(t*5+k*1.7)*2.2;
-   pc('b4',-1,z,600,375,3+w(4),{instant:true,z:10});
-   pc('b1',-1,z,420,525,-6+w(1),{instant:true,z:10});
-   pc('b2',-1,z,700,680,5+w(2),{instant:true,z:10});
-   pc('b3',-1,z,420,825,-2+w(3),{instant:true,z:10});
-   const cu=eo(seg(t,0,1.2));pc('crack',-1,z,290,760,0,{instant:true,z:4});if(t<z)$('crack').style.transform+=` scaleX(${L(.8,1.25,cu)})`;
-   const HX=[560,672,784,896,1008];HX.forEach((x,k)=>{const a=Math.floor((t+k*.11)/.55)*.55-k*.11,h=hop(t,a,.26,24)[0]*.66;
-     pc('hs'+k,-1,z,x-50,985+h,(k%2?6:-6)+w(k)*1.5,{instant:true,z:9})})}
+  {const z=R.h2+.2,w=(k)=>Math.sin(t*5+k*1.7)*4;
+   const cu=eo(seg(t,0,1.5));pc('crack',-1,z,290,760,0,{instant:true,z:4});if(t<z)$('crack').style.transform+=` scaleX(${L(.15,1.25,cu)})`;
+   HKEYS.forEach((id,k)=>{const x=hookX(id,t),ar=hookArr(k),u=seg(t,ar,ar+.2),h=hop(t,Math.floor((t+k*.11)/.55)*.55-k*.11,.26,24)[0]*.66;
+     if(pc('pt'+k,ar,z,x-52,985+h,(k%2?8:-8),{pop:true,z:9})){}});
+   [[500,560,-1],[780,380,.5],[960,640,.85],[650,760,1.2]].forEach((q,k)=>pc('la'+k,q[2],z,q[0]-90,q[1]+Math.sin(t*6+k)*14,w(k)*2,{pop:q[2]>=0,instant:q[2]<0,z:10}))}
   // "20 Minuten vorher" bei der Rückblende
   pc('flash',R.h2+.2,R.s2-.1,260,330,-2,{z:10,from:-700});
   // Sofa: ab der Rückblende hinter der Reihe, ab Split oben
@@ -194,7 +196,9 @@ window.setT=function(t){t_=t;
   // Figuren
   ids.forEach((id,i)=>{const st=figState(id,t);const o={};if(!st){fig(id,null,o);return}
     if(t<R.h2+.25){if(id==='du'){o.look=1;o.blink=.35;o.rot=Math.sin(t*40)*(t>=R.versagst?1.6:.9)}
-      else{o.look=-1;o.up=1;{const a=Math.floor((t+i*.11)/.55)*.55-i*.11;[o.hy,o.sx,o.sy]=hop(t,a,.26,24);o.rot=Math.sin(t*9+i)*3}}}
+      else{const k=HKEYS.indexOf(id),ar=hookArr(k);st.x=hookX(id,t);
+        if(t<ar){o.look=1;const a=Math.floor((t+k*.07)/.25)*.25-k*.07;[o.hy,o.sx,o.sy]=hop(t,a,.2,30);o.rot=6}
+        else{o.look=-1;o.up=1;const a=Math.floor((t+i*.11)/.55)*.55-i*.11;[o.hy,o.sx,o.sy]=hop(t,a,.26,24);o.rot=Math.sin(t*9+i)*3}}}
     else if(t<R.s2){o.look=Math.sin(t*1.7+i*1.3)>0?1:-1}
     else if(t<R.s6-.1){o.look=id==='du'?1:(id==='tom'?-1:0);o.up=st.s<.8?1:0;
       if(id==='du'&&t>=R.emojis+.2&&t<R.emojis+.6)[o.hy,o.sx,o.sy]=hop(t,R.emojis+.2,.35,40)}
