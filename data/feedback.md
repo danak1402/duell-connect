@@ -2,6 +2,11 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-25, Erster Frame (Reel 25 und 26)
+- Daniel: Der erste Frame ist immer zu langweilig. Figuren, die stillstehen und leicht wippen, reichen nicht. Im ersten Bild muss es abgehen, man muss sich fragen, was hier passiert.
+- Regel: Ab Frame 0 echte Action: Figuren in Bewegung (laufen, springen, jagen sich), Dinge fliegen durchs Bild (Tippscheine), Emojis statt Wortzeilen (🫵🏼, 😂, 💢, 🤫), leichtes Wackeln und Zoom-Stoß. Lieber eine Situation mitten im Streit zeigen als den Moment davor. Nichts überlappt trotzdem.
+- Mittelteil der Duell-Reels: „So geht das Spiel in 15 Sekunden:“, dann der Mittelteil aus Reel 02 (36k) mit drei Minigame-Beispielen. Spielnamen auf den Karten einblenden, gesprochen werden nur die Fragen.
+
 ## 2026-12-11, Auswertung Reels 01 bis 09 (Instagram, n = 9, nur Korrelation)
 | Reel | Aufrufe | Shares/Reach | Saves/Reach | Ø Watch |
 |---|---|---|---|---|
