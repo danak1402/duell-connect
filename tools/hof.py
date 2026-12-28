@@ -27,7 +27,7 @@ INTRO = page(f'''<div class="p" style="left:0;right:0;top:250px;text-align:cente
 {step_html}
 <div class="p" style="left:170px;top:1500px;width:740px;transform:rotate(1.4deg)">{zet(740, '<div style="font:500 34px/1.45 IBM Plex Mono;text-align:center">Wir prüfen deinen Score.<br>Landest du in den <b>Top 5</b>,<br>kommst du in die Hall of Fame.</div>', '18px 30px 20px')}</div>''')
 
-GAMES = {'takt': ('Takt halten', 'Abweichung im Schnitt', '00 ms'), 'blind': ('10 Sekunden blind', 'Gestoppte Zeit', '00,00 s'), 'zahlen': ('Zahlen merken', 'Längste Folge', '00 Ziffern'), 'wort': ('Wort, nicht Farbe', 'Richtige Wörter in Folge', '00 Wörter')}
+GAMES = {'takt': ('Takt halten', 'Abweichung im Schnitt', '00 ms'), 'blind': ('10 Sekunden blind', 'Abstand zu 10,00 Sekunden', '00 ms'), 'zahlen': ('Zahlen merken', 'Längste Folge', '00 Ziffern'), 'wort': ('Wort, nicht Farbe', 'Richtige Wörter in Folge', '00 Wörter')}
 def score(key, handle='', value=None):
     name, lab, v0 = GAMES[key]; v = value or v0
     return page(f'''<div class="p" style="left:0;right:0;top:250px;text-align:center"><div style="font:700 110px/1 Oswald;color:{PAPER};text-transform:uppercase;filter:drop-shadow(0 6px 0 rgba(0,0,0,.3))">Hall of <span style="color:#F2C14E">Fame</span></div></div>
