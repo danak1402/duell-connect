@@ -2,6 +2,10 @@
 
 Neueste Einträge oben. Jeder Eintrag: Datum, worum es ging, was Daniel gesagt hat, Regel daraus.
 
+## 2026-12-28, Rehooks
+- Daniel: Ein Rehook, bei dem die Leute erst überlegen und sich selbst eine Frage stellen müssen, verliert sie. Rehooks müssen aggressiver sein, das Gehirn muss automatisch angehen. Wir übernehmen das Denken für die Zuschauer, sonst wischen sie weiter.
+- Regel: Rehook als direkte, harte Aussage, die den Konflikt ausspricht („Und dann fällt sogar dein bester Freund dir in den Rücken.“), nicht als stille Andeutung im Bild. Vor dem Mittelteil zusätzlich ein Mini-Hook („Klingt harmlos? Warte ab.“). Hooks in der Du-Form als Frage, die den Zuschauer direkt trifft („Du denkst, deine ganzen Freunde stehen hinter dir?“).
+
 ## 2026-12-25, Erster Frame (Reel 25 und 26)
 - Daniel: Der erste Frame ist immer zu langweilig. Figuren, die stillstehen und leicht wippen, reichen nicht. Im ersten Bild muss es abgehen, man muss sich fragen, was hier passiert.
 - Daniel: Keine Mini-Loops (alles wippt im Kreis), das sieht nach Schrott aus. Echte Situation mit Ablauf zeigen. Nicht zu viel fliegendes Zeug für 5 Sekunden.
