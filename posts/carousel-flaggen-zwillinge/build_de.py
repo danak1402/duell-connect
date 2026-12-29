@@ -5,7 +5,7 @@ A = '/home/claude/duell-connect/assets'
 FL = 'file:///home/claude/work/challenge/node_modules/flag-icons/flags/4x3/'
 O = '/home/claude/work/carousel_twins/out_de'; os.makedirs(O, exist_ok=True)
 LV = ['Leicht', 'Mittel', 'Schwer', 'Profi', 'Fast unmöglich']
-Q = [('is', 'Norwegen', 'Island', 'B'), ('co', 'Ecuador', 'Kolumbien', 'B'), ('gn', 'Mali', 'Guinea', 'B'),
+Q = [('ae', 'Kuwait', 'Emirate', 'B'), ('co', 'Ecuador', 'Kolumbien', 'B'), ('gn', 'Mali', 'Guinea', 'B'),
      ('lv', 'Österreich', 'Lettland', 'B'), ('hn', 'Nicaragua', 'Honduras', 'B')]
 # Antworten nicht immer B: Reihenfolge der Optionen mischen
 SWAP = [False, True, False, True, True]
