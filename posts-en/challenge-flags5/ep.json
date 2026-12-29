@@ -104,5 +104,6 @@
    "dur": 0.777
   }
  },
- "order": "after1"
+ "order": "after1",
+ "quiz_title": "Flag Quiz"
 }

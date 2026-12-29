@@ -117,5 +117,7 @@
  "hook_split": 2.55,
  "order": "cold",
  "first_n": 5,
- "first_cd": 1.0
+ "first_cd": 1.0,
+ "all_n": 5,
+ "all_cd": 1.0
 }

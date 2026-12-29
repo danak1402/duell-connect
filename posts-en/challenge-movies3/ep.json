@@ -93,5 +93,8 @@
    "dur": 1.217
   }
  },
- "order": "after2"
+ "order": "after2",
+ "quiz_title": "Emoji Movie Quiz",
+ "all_n": 5,
+ "all_cd": 1.0
 }
