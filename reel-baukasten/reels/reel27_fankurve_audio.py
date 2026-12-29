@@ -30,7 +30,7 @@ rng = np.random.default_rng(5); nz = rng.standard_normal(n); nz = np.convolve(nz
 sweep = np.sin(2 * np.pi * np.cumsum(300 + 1400 * u ** 3) / SR) * .35
 bed = (drone * (.25 + .75 * u) + nz * 2.5 * u ** 2 + sweep * u ** 3) * (.4 + .6 * u ** 1.3)
 fade = int(.02 * SR); bed[:fade] *= np.linspace(0, 1, fade); bed[-int(.01 * SR):] *= np.linspace(1, 0, int(.01 * SR))
-add(bed, 0.0, .85)
+BED = bed / np.abs(bed).max()
 tt = 0.0
 while tt < end - .15:
     add(thump(), tt, .25 + .45 * tt / end); tt += L_(0.7, 0.28, (tt / end) ** 1.2)
@@ -60,7 +60,8 @@ env_ = np.interp(np.arange(N), np.arange(len(lvl)) * hop_, lvl)
 env_[:int((g('So', 3) - .05) * SR)] = 0
 a, z = int((g('So', 3) - .05) * SR), int(g('Zwei', 4) * SR); env_[a:z] *= 0.15
 beatmix /= np.abs(beatmix).max(); sfxm /= np.abs(sfxm).max()
-out = beatmix * env_ * .5 + sfxm * .45 + voice / np.abs(voice).max() * .95
+bedbus = np.zeros(N); bedbus[:len(BED)] = BED[:N]
+out = beatmix * env_ * .5 + sfxm * .45 + bedbus * .8 + voice / np.abs(voice).max() * .95
 out /= max(1, np.abs(out).max() / .97)
 fade = int(.05 * SR); out[-fade:] *= np.linspace(1, 0, fade)
 S.write(f'{O}/ton_final.wav', out); print('ok')
