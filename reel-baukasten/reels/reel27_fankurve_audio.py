@@ -22,9 +22,18 @@ tt = 2.9
 while tt < sg:
     iv = L_(0.4, 0.1, (tt - 2.9) / (sg - 2.9)); add(hat(), tt, .3 + .4 * (tt - 2.9) / (sg - 2.9)); tt += iv
 for k in range(4): add(pop(), sg + k * .2, .35)
-rl = 1.6; n = int(rl * SR); tr = np.arange(n) / SR
-riser = (np.sin(2 * np.pi * np.cumsum(180 + 900 * (tr / rl) ** 2) / SR) * .5 + np.random.default_rng(3).standard_normal(n) * .25) * (tr / rl) ** 2
-add(riser, g('Rücken.', 2) - rl, .5)
+# Spannungsbett von Frame 0 bis "Rücken": Drone + Riser + Herzschlag, wird immer lauter
+end = g('Rücken.', 2); n = int(end * SR); tr = np.arange(n) / SR; u = tr / end
+f0 = 55 + 110 * u ** 2
+drone = (np.sin(2 * np.pi * np.cumsum(f0) / SR) * .6 + np.sin(2 * np.pi * np.cumsum(f0 * 2.01) / SR) * .25)
+rng = np.random.default_rng(5); nz = rng.standard_normal(n); nz = np.convolve(nz, np.ones(40) / 40, mode='same')
+sweep = np.sin(2 * np.pi * np.cumsum(300 + 1400 * u ** 3) / SR) * .35
+bed = (drone * (.25 + .75 * u) + nz * 2.5 * u ** 2 + sweep * u ** 3) * (.4 + .6 * u ** 1.3)
+fade = int(.02 * SR); bed[:fade] *= np.linspace(0, 1, fade); bed[-int(.01 * SR):] *= np.linspace(1, 0, int(.01 * SR))
+add(bed, 0.0, .85)
+tt = 0.0
+while tt < end - .15:
+    add(thump(), tt, .25 + .45 * tt / end); tt += L_(0.7, 0.28, (tt / end) ** 1.2)
 add(thump(), g('Rücken.', 2), 1.0); add(crumple(), g('Rücken.', 2) + .03, .45)
 add(whoosh(), g('So', 3) - .15, .35); add(thump(), g('Zwei', 4), .8); add(whoosh(.4), g('Zwei', 4) + .05, .3)
 add(ding(), g('harmlos?', 5), .35)
