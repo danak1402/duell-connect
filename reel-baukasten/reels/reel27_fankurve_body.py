@@ -217,7 +217,7 @@ window.setT=function(t){t_=t;
       if(id==='du'){o.look=1;o.up=0;o.blink=t<2?0:(t<R.ruecken?.25:.5);if(t>=R.ruecken&&t<R.ruecken+.5)o.rot=Math.sin(t*40)*2}
       else if(id==='tom'){o.look=-1;o.up=1;['k1','k3','k0','max'].forEach(w=>{const ar=walkA(w)+.8;if(t>=ar&&t<ar+.4)[o.hy,o.sx,o.sy]=hop(t,ar,.3,35)})}
       else{const a=walkA(id),x=walkX(id,t);st.x=x;$(id).querySelector('svg rect').setAttribute('fill',x>540?'#2a2622':'#B3341F');
-        if(t>=a&&t<a+.8){o.look=1;o.up=1;o.rot=7;if(id==='max')o.z=8;[o.hy,o.sx,o.sy]=hop(t,a+Math.floor((t-a)/.2)*.2,.18,26)}
+        if(t>=a&&t<a+.8){o.look=1;o.up=1;o.rot=7;[o.hy,o.sx,o.sy]=hop(t,a+Math.floor((t-a)/.2)*.2,.18,26)}
         else if(t>=a+.8){o.look=-1;o.up=1}
         else if(id==='max'&&t>=2.9){const ph=Math.floor((t-2.9)/.55)%2;o.look=ph?1:-1;o.blink=.15;o.rot=ph?2:-2}
         else{o.look=1;o.up=1}}}
