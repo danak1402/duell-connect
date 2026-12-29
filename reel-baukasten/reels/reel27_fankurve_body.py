@@ -142,13 +142,13 @@ const ROW={k0:115,du:285,max:455,k3:625,tom:795,k1:965};
 const SOFAX={k0:170,max:360,k3:720,k1:910};
 
 function hopY(t,per,ph,d,h){const a=Math.floor((t+ph)/per)*per-ph;return hop(t,a,d,h)[0]}
-const FAN={k1:[330,610,-.3],k3:[210,730,.8],k0:[90,850,1.9],max:[450,990,0]};
+const FAN={k1:[450,990,-.3],k3:[330,870,.8],k0:[210,750,1.9],max:[90,630,0]};
 function walkX(id,t){const f=FAN[id];if(!f)return null;const a=id==='max'?R.sogar+.1:f[2];return L(f[0],f[1],eio(seg(t,a,a+.8)))}
 function walkA(id){return id==='max'?R.sogar+.1:FAN[id][2]}
-const CAM=[[-1,540,1230,1.1],[2.9,540,1230,1.1],[3.6,450,1200,1.7],[R.sogar+.1,450,1200,1.7],[R.sogar+.9,820,1200,1.45],[R.ruecken-.05,820,1200,1.45],[R.ruecken+.1,880,1180,1.75],[R.ruecken+.4,860,1190,1.6],[R.ruecken+.9,300,1270,1.45],[R.two-.2,300,1270,1.45]];
+const CAM=[[-1,540,1230,1.1],[2.9,540,1230,1.1],[3.6,230,1200,1.6],[R.sogar+.1,230,1200,1.6],[R.sogar+.9,560,1200,1.45],[R.ruecken-.05,560,1200,1.45],[R.ruecken+.1,640,1180,1.75],[R.ruecken+.4,620,1190,1.6],[R.ruecken+.9,300,1270,1.45],[R.two-.2,300,1270,1.45]];
 function cam(t){if(t>=R.two-.1)return [540,960,1];let k=0;CAM.forEach((c,i)=>{if(t>=c[0])k=i});const a=CAM[k],b=CAM[Math.min(k+1,CAM.length-1)];
   const u=b===a?1:eio(seg(t,a[0],b[0]));return [L(a[1],b[1],u),L(a[2],b[2],u),L(a[3],b[3],u)]}
-function hook(){return {du:[200,1480,1.0],tom:[790,1480,1.0],k0:[90,1200,.72],k3:[210,1200,.72],k1:[330,1200,.72],max:[450,1200,.72]}}
+function hook(){return {du:[200,1480,1.0],tom:[790,1480,1.0],k0:[210,1200,.72],k3:[330,1200,.72],k1:[450,1200,.72],max:[90,1200,.72]}}
 function row(){const o={};ids.forEach(i=>o[i]=[ROW[i],1400,.74]);return o}
 function split(s){const o={};Object.keys(SOFAX).forEach(i=>o[i]=[SOFAX[i],880,.5]);o.du=[300,1450,s];o.tom=[780,1450,s];return o}
 const SC=[[-1,hook()],[R.two-.05,split(.95)],[R.s9-.1,(()=>{const o=split(.95);delete o.tom;o.du=[540,1460,1.05];return o})()],[R.s11-.1,{du:[540,1450,.55]}]];
@@ -217,7 +217,7 @@ window.setT=function(t){t_=t;
       if(id==='du'){o.look=1;o.up=0;o.blink=t<2?0:(t<R.ruecken?.25:.5);if(t>=R.ruecken&&t<R.ruecken+.5)o.rot=Math.sin(t*40)*2}
       else if(id==='tom'){o.look=-1;o.up=1;['k1','k3','k0','max'].forEach(w=>{const ar=walkA(w)+.8;if(t>=ar&&t<ar+.4)[o.hy,o.sx,o.sy]=hop(t,ar,.3,35)})}
       else{const a=walkA(id),x=walkX(id,t);st.x=x;$(id).querySelector('svg rect').setAttribute('fill',x>540?'#2a2622':'#B3341F');
-        if(t>=a&&t<a+.8){o.look=1;o.up=1;o.rot=7;[o.hy,o.sx,o.sy]=hop(t,a+Math.floor((t-a)/.2)*.2,.18,26)}
+        if(t>=a&&t<a+.8){o.look=1;o.up=1;o.rot=7;if(id==='max')o.z=8;[o.hy,o.sx,o.sy]=hop(t,a+Math.floor((t-a)/.2)*.2,.18,26)}
         else if(t>=a+.8){o.look=-1;o.up=1}
         else if(id==='max'&&t>=2.9){const ph=Math.floor((t-2.9)/.55)%2;o.look=ph?1:-1;o.blink=.15;o.rot=ph?2:-2}
         else{o.look=1;o.up=1}}}
