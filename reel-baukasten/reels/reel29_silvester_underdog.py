@@ -134,7 +134,7 @@ EXTRA_CSS = f""".mk{{background-image:linear-gradient({GOLD},{GOLD});background-
 </style>"""
 BODY_HTML = f"""<div class="safe"><div id="stage">
  {figure('max', NAVY)}{figure('lena', RED)}{figure('tom', INK)}{figure('jonas', BROWN)}{crown('crn')}{hat('hat')}
- {stamp('gw0','Gewonnen',72)}{stamp('gw1','Gewonnen',72)}{stamp('gw2','Gewonnen',72)}
+ {stamp('gw0','Verloren',72)}{stamp('gw1','Verloren',72)}{stamp('gw2','Verloren',72)}
  {TABLE}{TITLE}{SLOT}{SLIPS}{BARS}{stamp('fal','Falsch',120)}{RULES}{stamp('rst','Spielregeln Duell',64)}{CLOCK}{END2}{APP}{CONF}
  <div id="dim"></div><div id="flash"></div></div>
  <div id="cap"></div>
@@ -164,8 +164,10 @@ window.setT=function(t){t_=t;
   const cm=cam(t);const st=$('stage');st.style.transformOrigin='0 0';st.style.transform=`translate(${540-cm[0]*cm[2]+sh+wx}px,${960-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;st.style.filter=bl>.5?`blur(${bl}px)`:'none';
   ['max','lena','tom','jonas'].forEach(f=>$(f).style.opacity=0);
   // 1 Hook: Max jubelt mit Krone und drei Gewonnen-Stempeln
-  if(t<CUTS[1]){const o={look:1,up:1,brow:0};[o.hy,o.sx,o.sy]=hop(t,-.1,.4,70);if(t>=1.4){const h2=hop(t,1.4,.35,50);o.hy=h2[0];o.sx=h2[1];o.sy=h2[2]}
-    fig('max',330,1150,1.3,o);pc('crn',-1,CUTS[1],268,1150-430*1.3*(o.sy||1)+(o.hy||0)-92,-8,{instant:true,z:9,from:'none'});
+  if(t<CUTS[1]){const o={look:1,up:0};[o.hy,o.sx,o.sy]=hop(t,-.1,.4,50);
+    const hits=[0,.45,.9];hits.forEach(h=>{const u=sg(t,h,h+.25);if(u>0&&u<1){o.sy=(o.sy||1)*(1-.12*Math.sin(u*Math.PI));o.sx=(o.sx||1)*(1+.08*Math.sin(u*Math.PI))}});
+    if(t>=.9){o.blink=.5;o.rot=-4;o.look=-1}else if(t>=.45){o.blink=.25}
+    fig('lena',330,1150,1.3,o);$('crn').style.opacity=0;
     [[0,600,450,-6],[.45,630,660,4],[.9,600,870,-3]].forEach((g,k)=>pc('gw'+k,g[0],CUTS[1],g[1],g[2],g[3],{pop:1.4,z:9,d:.3}))}
   else{$('crn').style.opacity=0;[0,1,2].forEach(k=>$('gw'+k).style.opacity=0)}
   // 2 Tabelle
