@@ -8,7 +8,7 @@ T = dict(top='Update now!', vs='You <span class="dim">vs.</span> <span class="go
          th=('January', 'Points'), rows=[('1', 'Emma', '198'), ('2', 'You', '183'), ('3', 'Jake', '166'), ('4', 'Tyler', '150')], me='You',
          champ='#1 of the month = <span class="gold">League Champion</span>', out='duell-story-daily-league-en.png')
 if len(sys.argv) > 1 and sys.argv[1] == 'de':
-    T = dict(top='Jetzt updaten!', vs='Du <span class="dim">gegen</span> <span class="gold">die Welt</span>', sub='Die Daily-Liga startet am 1.1.',
+    T = dict(topfs=126, top='Jetzt updaten!', vs='Du <span class="dim">gegen</span> <span class="gold">die Welt</span>', sub='Die Daily-Liga startet am 1.1.',
              steps=['Spiel die<br>Daily', 'Hol dir<br>Ligapunkte', 'Klettere in<br>der Tabelle'], big='Jeder Tag zählt!',
              th=('Januar', 'Punkte'), rows=[('1', 'Lena', '198'), ('2', 'Du', '183'), ('3', 'Tom', '166'), ('4', 'Max', '150')], me='Du',
              champ='Platz 1 im Monat = <span class="gold">Liga-Champion</span>', out='duell-story-daily-liga-de.png')
@@ -39,7 +39,7 @@ body{{width:1080px;height:1920px;background:{INK};position:relative;font-family:
 .app{{position:absolute;top:1560px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:20px}}
 .app img{{width:66px;height:66px;border-radius:16px}} .app span{{font:500 24px 'IBM Plex Mono';letter-spacing:.16em;text-transform:uppercase;color:#bdb5a6}}
 </style></head><body>
-<div class="c top"><b>{T['top']}</b></div>
+<div class="c top"><b style="font-size:{T.get('topfs',150)}px">{T['top']}</b></div>
 <div class="c vs">{T['vs']}</div><div class="c sub">{T['sub']}</div>
 <div class="steps">{steps}</div>
 <div class="c big">{T['big']}</div>
