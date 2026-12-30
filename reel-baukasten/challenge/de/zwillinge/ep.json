@@ -1,0 +1,11 @@
+{"quiz_title":"Flaggen-Zwillinge",
+ "labels":["Leicht","Mittel","Schwer","Profi","Fast unmöglich"],
+ "items":[
+  {"code":"ae","name":"Emirate","twin":"kw","tname":"Kuwait","opts":["Kuwait","Emirate"],"ok":1},
+  {"code":"co","name":"Kolumbien","twin":"ec","tname":"Ecuador","opts":["Kolumbien","Ecuador"],"ok":0},
+  {"code":"gn","name":"Guinea","twin":"ml","tname":"Mali","opts":["Mali","Guinea"],"ok":1},
+  {"code":"lv","name":"Lettland","twin":"at","tname":"Österreich","opts":["Lettland","Österreich"],"ok":0},
+  {"code":"hn","name":"Honduras","twin":"ni","tname":"Nicaragua","opts":["Honduras","Nicaragua"],"ok":0}],
+ "rehook_html":"Ab hier wird's <span class=red>richtig fies.</span>",
+ "cta_html":"Wie viele hattest du?<br><span class=red>Schreib's in die Kommentare.</span>",
+ "game":"Flaggen-Blitz","app_sub":"Minigame in der Duell App","link":"Link in der Bio","end_sub":"Jetzt im App Store"}
