@@ -80,7 +80,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
 <div id="felt"></div>
 """
 
-JS_HELP = '<script>\nconst $=id=>document.getElementById(id);\nconst cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),sg=(t,a,b)=>cl((t-a)/(b-a)),L=(a,b,u)=>a+(b-a)*u;\nconst eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;\nconst back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};\nconst R=__R__,CAP=__CAP__,CUTS=__CUTS__;\nconst RNG=i=>{let x=Math.sin(i*91.7)*43758.5;return x-Math.floor(x)};\nlet t_=0,ck=-1;\nfunction caption(t){const k=CAP.findIndex(c=>t>=c.a&&t<c.z),el=$(\'cap\');\n  if(k!==ck){ck=k;el.innerHTML=k<0?\'\':CAP[k].w.map(w=>`<span class="${w[2]?\'hl\':\'\'}">${w[0]}</span>`).join(\' \')}\n  if(k<0)return;el.querySelectorAll(\'span\').forEach((s,i)=>{const a=CAP[k].w[i][1]-.04,u=sg(t,a,a+.12);s.style.opacity=u>0?1:0;s.style.transform=`scale(${u<1?L(1.35,1,eo(u)):1})`})}\nfunction shk(t,a,amp){const u=sg(t,a,a+.32);return u>0&&u<1?Math.sin(u*40)*amp*(1-u):0}\n// Stück zeigen: a..z, Einflug von oben (from) oder Pop, Ausflug in den letzten .18 s\nfunction pc(id,a,z,x,y,r,o={}){const el=$(id);el.style.zIndex=o.z||8;if(t_<a||t_>=z){el.style.opacity=0;return false}\n  const u=o.instant?1:back(sg(t_,a,a+(o.d||.3)));el.style.opacity=o.op===undefined?1:o.op;\n  let dx=0,dy=0,sc=o.sc||1;\n  if(o.pop)sc*=L(o.pop===true?.2:o.pop,1,u);else if(o.fromX!==undefined)dx=L(o.fromX,0,u);else if(o.from!==\'none\')dy=L(o.from||-700,0,u);\n  if(o.out){const v=eio(sg(t_,z-.2,z));if(o.out===\'left\')dx-=v*1300;else if(o.out===\'up\')dy-=v*1500;else if(o.out===\'down\')dy+=v*1500;else{sc*=1-v;el.style.opacity=1-v}}\n  el.style.transform=`translate(${x+dx}px,${y+dy}px) rotate(${r}deg) scale(${sc})`;return true}\nfunction fig(id,x,yb,s,o={}){const el=$(id);if(s<=0){el.style.opacity=0;return}el.style.opacity=o.op===undefined?1:o.op;el.style.zIndex=o.z||7;\n  el.style.transform=`translate(${x-130}px,${yb-430+(o.hy||0)}px) rotate(${o.rot||0}deg) scale(${s*(o.sx||1)},${s*(o.sy||1)})`;\n  el.querySelector(\'.pup\').style.transform=`translate(${(o.look||0)*9}px,${(o.up||0)*-4}px)`;\n  el.querySelector(\'.eyes\').style.transform=`scaleY(${1-(o.blink||0)*.92})`;el.querySelector(\'.brow\').style.opacity=o.brow||0}\nfunction hop(t,a,d,h){const u=sg(t,a,a+d);if(u<=0||u>=1){const ld=sg(t,a+d,a+d+.18),sq=ld>0&&ld<1?Math.sin(ld*Math.PI)*.15:0;return [0,1+sq,1-sq]}\n  const st=u<.15?(.15-u)/.15*.18:.07;return [-4*h*u*(1-u),1-st*.6,1+st]}\nfunction confetti(t,a,cx,cy,sp){document.querySelectorAll(\'.cf\').forEach((e,i)=>{const u=t-a;if(u<0||u>2.2){e.style.opacity=0;return}\n  const ang=RNG(i)*Math.PI*2,v=sp*(.5+RNG(i+9)),x=cx+Math.cos(ang)*v*u,y=cy+Math.sin(ang)*v*u*.8+700*u*u;e.style.opacity=u>1.8?(2.2-u)/.4:1;\n  e.style.transform=`translate(${x}px,${y}px) rotate(${u*600*(RNG(i+3)-.5)}deg)`})}\n'
+JS_HELP = '<script>\nconst $=id=>document.getElementById(id);\nconst cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),sg=(t,a,b)=>cl((t-a)/(b-a)),L=(a,b,u)=>a+(b-a)*u;\nconst eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;\nconst back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};\nconst R=__R__,CAP=__CAP__,CUTS=__CUTS__;\nconst RNG=i=>{let x=Math.sin(i*91.7)*43758.5;return x-Math.floor(x)};\nlet t_=0,ck=-1;\nfunction caption(t){const k=CAP.findIndex(c=>t>=c.a&&t<c.z),el=$(\'cap\');\n  if(k!==ck){ck=k;el.innerHTML=k<0?\'\':CAP[k].w.map(w=>`<span class="${w[2]?\'hl\':\'\'}">${w[0]}</span>`).join(\' \')}\n  if(k<0)return;el.querySelectorAll(\'span\').forEach((s,i)=>{const a=CAP[k].w[i][1]-.04,u=sg(t,a,a+.12);s.style.opacity=u>0?1:0;s.style.transform=`scale(${u<1?L(1.35,1,eo(u)):1})`})}\nfunction shk(t,a,amp){const u=sg(t,a,a+.4);return u>0&&u<1?Math.sin(u*34)*amp*.65*(1-u):0}\n// Stück zeigen: a..z, Einflug von oben (from) oder Pop, Ausflug in den letzten .18 s\nfunction pc(id,a,z,x,y,r,o={}){const el=$(id);el.style.zIndex=o.z||8;if(t_<a||t_>=z){el.style.opacity=0;return false}\n  const u=o.instant?1:back(sg(t_,a,a+(o.d||.45)));el.style.opacity=o.op===undefined?1:o.op;\n  let dx=0,dy=0,sc=o.sc||1;\n  if(o.pop)sc*=L(o.pop===true?.2:o.pop,1,u);else if(o.fromX!==undefined)dx=L(o.fromX,0,u);else if(o.from!==\'none\')dy=L(o.from||-700,0,u);\n  if(o.out){const v=eio(sg(t_,z-.3,z));if(o.out===\'left\')dx-=v*1300;else if(o.out===\'up\')dy-=v*1500;else if(o.out===\'down\')dy+=v*1500;else{sc*=1-v;el.style.opacity=1-v}}\n  el.style.transform=`translate(${x+dx}px,${y+dy}px) rotate(${r}deg) scale(${sc})`;return true}\nfunction fig(id,x,yb,s,o={}){const el=$(id);if(s<=0){el.style.opacity=0;return}el.style.opacity=o.op===undefined?1:o.op;el.style.zIndex=o.z||7;\n  el.style.transform=`translate(${x-130}px,${yb-430+(o.hy||0)}px) rotate(${o.rot||0}deg) scale(${s*(o.sx||1)},${s*(o.sy||1)})`;\n  el.querySelector(\'.pup\').style.transform=`translate(${(o.look||0)*9}px,${(o.up||0)*-4}px)`;\n  el.querySelector(\'.eyes\').style.transform=`scaleY(${1-(o.blink||0)*.92})`;el.querySelector(\'.brow\').style.opacity=o.brow||0}\nfunction hop(t,a,d,h){const u=sg(t,a,a+d);if(u<=0||u>=1){const ld=sg(t,a+d,a+d+.18),sq=ld>0&&ld<1?Math.sin(ld*Math.PI)*.15:0;return [0,1+sq,1-sq]}\n  const st=u<.15?(.15-u)/.15*.18:.07;return [-4*h*u*(1-u),1-st*.6,1+st]}\nfunction confetti(t,a,cx,cy,sp){document.querySelectorAll(\'.cf\').forEach((e,i)=>{const u=t-a;if(u<0||u>2.2){e.style.opacity=0;return}\n  const ang=RNG(i)*Math.PI*2,v=sp*(.5+RNG(i+9)),x=cx+Math.cos(ang)*v*u,y=cy+Math.sin(ang)*v*u*.8+700*u*u;e.style.opacity=u>1.8?(2.2-u)/.4:1;\n  e.style.transform=`translate(${x}px,${y}px) rotate(${u*600*(RNG(i+3)-.5)}deg)`})}\n'
 
 # ---------- Elemente Reel 29 ----------
 def crown(i): return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px 8px 6px rgba(0,0,0,.35));font-size:120px;line-height:1">👑</div>'
@@ -141,32 +141,32 @@ BODY_HTML = f"""<div class="safe"><div id="stage">
 </div><div id="grain"></div>
 """
 SCENE_JS = r"""
-const CAM=[[-1,500,780,1.4],[CUTS[1]-.12,500,780,1.4],[CUTS[1],540,720,1.2],[R.genau-.1,540,720,1.2],[R.genau+.25,330,880,1.55],[R.trick+.3,330,880,1.55],[R.du-.1,540,720,1.2],
- [R.gemein-.15,540,720,1.2],[R.gemein+.1,540,620,1.3],[R.heute-.15,540,620,1.3],[R.heute,540,720,1.2],
- [R.koenig-.2,540,720,1.2],[R.koenig+.15,360,820,1.4],[R.hinten-.2,360,820,1.4],[R.hinten+.15,720,820,1.4],[R.schick-.15,720,820,1.4],[R.schick,540,720,1.2]];
+const CAM=[[-1,500,780,1.4],[CUTS[1]-.12,500,780,1.4],[CUTS[1],540,720,1.2],[R.genau-.1,540,720,1.2],[R.genau+.55,330,880,1.55],[R.trick+.3,330,880,1.55],[R.du-.1,540,720,1.2],
+ [R.gemein-.15,540,720,1.2],[R.gemein+.3,540,620,1.3],[R.heute-.15,540,620,1.3],[R.heute,540,720,1.2],
+ [R.koenig-.3,540,720,1.2],[R.koenig+.3,360,820,1.4],[R.hinten-.3,360,820,1.4],[R.hinten+.3,720,820,1.4],[R.schick-.15,720,820,1.4],[R.schick,540,720,1.2]];
 function cam(t){let k=0;CAM.forEach((c,i)=>{if(t>=c[0])k=i});const a=CAM[k],b=CAM[Math.min(k+1,CAM.length-1)];const u=b===a?1:eio(sg(t,a[0],b[0]));
   return [L(a[1],b[1],u),L(a[2],b[2],u),L(a[3],b[3],u)]}
 // Tabelle: Stufe 0 nach Siegen, Stufe 1 Lena aufgedeckt, Stufe 2 alle aufgedeckt
 const ST=[[-9,['Max','Tom','Jonas','Lena'],{}],[R.gewinnen,['Lena','Max','Tom','Jonas'],{Lena:46}],[R.ende,['Lena','Tom','Jonas','Max'],{Lena:46,Tom:31,Jonas:24,Max:19}]];
-function table(t){let k=0;ST.forEach((s,i)=>{if(t>=s[0])k=i});const cur=ST[k],prev=ST[Math.max(0,k-1)],u=k>0?eio(sg(t,cur[0],cur[0]+.6)):1;
+function table(t){let k=0;ST.forEach((s,i)=>{if(t>=s[0])k=i});const cur=ST[k],prev=ST[Math.max(0,k-1)],u=k>0?eio(sg(t,cur[0],cur[0]+.9)):1;
   ['Max','Tom','Jonas','Lena'].forEach(n=>{const el=$('row'+n),a=prev[1].indexOf(n),b=cur[1].indexOf(n),mv=a!==b&&u<1;
     el.style.transform=`translateY(${L(a,b,u)*118}px) scale(${mv?1+.05*Math.sin(u*Math.PI):1})`;el.style.zIndex=mv?(b<a?3:2):1;el.style.boxShadow=mv?'0 10px 18px rgba(0,0,0,.25)':'none';
     el.querySelector('.rk').textContent=(u>.5?b:a)+1;
-    const p=cur[2][n];el.querySelector('.pt').textContent=p===undefined?'?':Math.round(p*eo(sg(t,cur[0],cur[0]+.6)));
+    const p=cur[2][n];el.querySelector('.pt').textContent=p===undefined?'?':Math.round(p*eo(sg(t,cur[0],cur[0]+.9)));
     if(p===undefined&&prev[2][n]!==undefined)el.querySelector('.pt').textContent=prev[2][n];
     const top=(u>.5?b:a)===0;el.querySelector('.cr').style.width=top?'58px':'0';
     el.style.background=(n==='Max'&&t>=R.ende+.3)?'#EBD3CC':(n==='Lena'&&t>=R.gewinnen+.3?'#F3DDA0':'#F3F0E8');
     el.querySelector('.nm').style.color=(n==='Max'&&t>=R.ende+.3)?'#B3341F':'#2a2622'})}
-function slotTxt(id,t,stop,list,fin){const el=$(id);if(t>=stop){el.textContent=fin;return}const k=Math.floor(t*14)%list.length;el.textContent=list[k]}
+function slotTxt(id,t,stop,list,fin){const el=$(id);if(t>=stop){el.textContent=fin;return}const k=Math.floor(t*8)%list.length;el.textContent=list[k]}
 window.setT=function(t){t_=t;
-  let wx=0,bl=0;CUTS.slice(1,-1).forEach(c=>{if(t>=c-.1&&t<c){const v=eio(sg(t,c-.1,c));wx=-v*320;bl=v*18}else if(t>=c&&t<c+.16){const v=1-eo(sg(t,c,c+.16));wx=v*320;bl=v*18}});
+  let wx=0,bl=0;CUTS.slice(1,-1).forEach(c=>{if(t>=c-.18&&t<c){const v=eio(sg(t,c-.18,c));wx=-v*240;bl=v*9}else if(t>=c&&t<c+.3){const v=1-eo(sg(t,c,c+.3));wx=v*240;bl=v*9}});
   const sh=shk(t,.02,10)+shk(t,R.gewinnen,12)+shk(t,R.ende,14)+shk(t,R.falsch,14)+shk(t,R.zwoelf,12)+shk(t,R.regeln,8)+shk(t,R.gemein,16)+shk(t,R.mitternacht,12)+shk(t,R.witz,10);
   const cm=cam(t);const st=$('stage');st.style.transformOrigin='0 0';st.style.transform=`translate(${540-cm[0]*cm[2]+sh+wx}px,${960-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;st.style.filter=bl>.5?`blur(${bl}px)`:'none';
   ['max','lena','tom','jonas'].forEach(f=>$(f).style.opacity=0);
   // 1 Hook: Max jubelt mit Krone und drei Gewonnen-Stempeln
   if(t<CUTS[1]){const o={look:1,up:1,brow:0};[o.hy,o.sx,o.sy]=hop(t,-.1,.4,70);if(t>=1.4){const h2=hop(t,1.4,.35,50);o.hy=h2[0];o.sx=h2[1];o.sy=h2[2]}
     fig('max',330,1150,1.3,o);pc('crn',-1,CUTS[1],268,1150-430*1.3*(o.sy||1)+(o.hy||0)-92,-8,{instant:true,z:9,from:'none'});
-    [[0,600,450,-6],[.3,630,660,4],[.6,600,870,-3]].forEach((g,k)=>pc('gw'+k,g[0],CUTS[1],g[1],g[2],g[3],{pop:1.5,z:9,d:.2}))}
+    [[0,600,450,-6],[.45,630,660,4],[.9,600,870,-3]].forEach((g,k)=>pc('gw'+k,g[0],CUTS[1],g[1],g[2],g[3],{pop:1.4,z:9,d:.3}))}
   else{$('crn').style.opacity=0;[0,1,2].forEach(k=>$('gw'+k).style.opacity=0)}
   // 2 Tabelle
   if(pc('tb',CUTS[1],CUTS[2],160,250,0,{fromX:1300,z:8,d:.32}))table(t);
@@ -176,32 +176,32 @@ window.setT=function(t){t_=t;
   // 4 Slot und Tippscheine
   if(pc('sl',CUTS[3],CUTS[4],190,170,-1,{from:-1000,z:8})){const NN=['Lena','Jonas','Mia','Ben','Max','Tom'],GG=['Schnapp!','Zeitstrahl','Emoji-Kino','Kopfrechnen','Wer nennt mehr'];
     slotTxt('sn1',t,R.zwei,NN,'Max');slotTxt('sn2',t,R.euch,NN,'Tom');slotTxt('sg',t,R.minigame,GG,'Emoji-Kino')}
-  for(let k=0;k<4;k++){const on=pc('tp'+k,R.alle-.1+k*.12,CUTS[4],110+k*220,760,[-4,3,-2,4][k],{from:900,z:8});
+  for(let k=0;k<4;k++){const on=pc('tp'+k,R.alle-.15+k*.17,CUTS[4],110+k*220,760,[-4,3,-2,4][k],{from:900,z:8});
     if(on&&t>=R.genau-.1&&k>0)$('tp'+k).style.opacity=L(1,.35,sg(t,R.genau-.1,R.genau+.2))}
   // 5 Balken
   if(pc('br',CUTS[4],CUTS[5],160,200,0,{fromX:1300,z:8})){
-    let h1=0;if(t<R.falsch)h1=L(0,560,eo(sg(t,R.sieger1,R.raeumt+.4)));else if(t<R.fuenfp)h1=L(560,0,eio(sg(t,R.falsch,R.falsch+.35)));else h1=L(0,233,back(sg(t,R.fuenfp-.05,R.fuenfp+.45)));
-    const h2=t<R.zwoelf-.1?0:L(0,560,back(sg(t,R.zwoelf-.1,R.zwoelf+.5)));
+    let h1=0;if(t<R.falsch)h1=L(0,560,eo(sg(t,R.sieger1,R.raeumt+.4)));else if(t<R.fuenfp)h1=L(560,0,eio(sg(t,R.falsch+.1,R.falsch+.65)));else h1=L(0,233,back(sg(t,R.fuenfp-.05,R.fuenfp+.75)));
+    const h2=t<R.zwoelf-.1?0:L(0,560,back(sg(t,R.zwoelf-.15,R.zwoelf+.75)));
     $('b1').style.height=h1+'px';$('b2').style.height=h2+'px';
-    $('v1').style.bottom=(h1+12)+'px';$('v1').style.opacity=t>=R.fuenfp?1:0;$('v1').textContent=t>=R.fuenfp?Math.round(5*eo(sg(t,R.fuenfp,R.fuenfp+.45))):'5';
-    $('v2').style.bottom=(h2+12)+'px';$('v2').style.opacity=t>=R.zwoelf-.1?1:0;$('v2').textContent=Math.round(12*eo(sg(t,R.zwoelf-.1,R.zwoelf+.5)));
+    $('v1').style.bottom=(h1+12)+'px';$('v1').style.opacity=t>=R.fuenfp?1:0;$('v1').textContent=t>=R.fuenfp?Math.round(5*eo(sg(t,R.fuenfp,R.fuenfp+.75))):'5';
+    $('v2').style.bottom=(h2+12)+'px';$('v2').style.opacity=t>=R.zwoelf-.1?1:0;$('v2').textContent=Math.round(12*eo(sg(t,R.zwoelf-.15,R.zwoelf+.75)));
     $('b1').style.background=t<R.falsch?'#7A5C3E':'#5E584D'}
-  pc('fal',R.falsch,R.sieger2-.1,260,500,-10,{pop:2.4,z:10,d:.22,out:true});
+  pc('fal',R.falsch,R.sieger2-.1,260,500,-10,{pop:1.8,z:10,d:.35,out:true});
   if(t>=R.zwoelf&&t<R.zwoelf+2)confetti(t,R.zwoelf,740,420,700);
   // 6 Regeln und gemein
-  if(pc('rl',CUTS[5],CUTS[6],130,230,-1,{from:-1100,z:8})){document.getElementById('mk1').style.backgroundSize=100*eo(sg(t,R.kein+.25,R.kein+.75))+'% 100%';
-    document.getElementById('mk2').style.backgroundSize=100*eo(sg(t,R.kein+.65,R.kein+1.15))+'% 100%'}
-  pc('rst',R.regeln-.05,CUTS[6],250,905,-5,{pop:2.2,z:9,d:.22});
+  if(pc('rl',CUTS[5],CUTS[6],130,230,-1,{from:-1100,z:8})){document.getElementById('mk1').style.backgroundSize=100*eo(sg(t,R.kein+.2,R.kein+.95))+'% 100%';
+    document.getElementById('mk2').style.backgroundSize=100*eo(sg(t,R.kein+.85,R.kein+1.6))+'% 100%'}
+  pc('rst',R.regeln-.05,CUTS[6],250,905,-5,{pop:1.7,z:9,d:.35});
   if(t>=R.und3-.05&&t<CUTS[6]){$('dim').style.opacity=.55*sg(t,R.und3-.05,R.und3+.2);$('flash').style.opacity=.3*(1-sg(t,R.gemein,R.gemein+.5))}else $('flash').style.opacity=0;
   // 7 Silvester
   if(pc('ck',CUTS[6],CUTS[7],260,170,1.5,{from:-1100,z:8})){$('cktime').textContent=t>=R.mitternacht+.15?'00:00':'23:59';$('cktime').style.color=t>=R.mitternacht+.15?'#B3341F':'#2a2622'}
   if(t>=CUTS[6]&&t<CUTS[7]){const F=[['lena',225],['tom',435],['jonas',645],['max',855]];
-    F.forEach((f,k)=>{const a=R.zusammen-.35+k*.08;if(t<a)return;const o={look:k<2?1:-1,up:0};[o.hy,o.sx,o.sy]=hop(t,a,.3,40);
+    F.forEach((f,k)=>{const a=R.zusammen-.4+k*.13;if(t<a)return;const o={look:k<2?1:-1,up:0};[o.hy,o.sx,o.sy]=hop(t,a,.3,40);
       if(f[0]==='lena'&&t>=R.koenig){const h2=hop(t,R.koenig+.1,.35,60);o.hy=h2[0];o.sx=h2[1];o.sy=h2[2];o.up=1}
       if(f[0]==='max'&&t>=R.hinten){o.blink=.55;o.rot=Math.sin(t*20)*2+6;o.look=-1}
       const dimmed=(t>=R.koenig&&(f[0]==='tom'||f[0]==='jonas'));fig(f[0],f[1],1150,.75,Object.assign(o,{op:dimmed?.35:1}))});
-    if(t>=R.koenig-.1){const u=back(sg(t,R.koenig-.1,R.koenig+.25));pc('crn',R.koenig-.1,CUTS[7],170,L(200,700,u),L(-30,-8,u),{instant:true,from:'none',z:9})}
-    if(t>=R.hinten){const u=eo(sg(t,R.hinten,R.hinten+.3));pc('hat',R.hinten,CUTS[7],L(800,820,u),L(500,762,u),L(-10,28,u),{instant:true,from:'none',z:9,sc:.9})}else $('hat').style.opacity=0;
+    if(t>=R.koenig-.1){const u=back(sg(t,R.koenig-.15,R.koenig+.45));pc('crn',R.koenig-.1,CUTS[7],170,L(200,700,u),L(-30,-8,u),{instant:true,from:'none',z:9})}
+    if(t>=R.hinten){const u=eo(sg(t,R.hinten,R.hinten+.5));pc('hat',R.hinten,CUTS[7],L(800,820,u),L(500,762,u),L(-10,28,u),{instant:true,from:'none',z:9,sc:.9})}else $('hat').style.opacity=0;
     if(t>=R.mitternacht+.15&&t<R.koenig)confetti(t,R.mitternacht+.15,540,380,800);
     else if(t>=R.koenig&&t<R.koenig+2.2)confetti(t,R.koenig,225,700,700);else confetti(t,-9,0,0,0)}
   else{$('hat').style.opacity=0;if(!(t>=R.zwoelf&&t<R.zwoelf+2)&&!(t>=CUTS[7]))confetti(t,-9,0,0,0)}

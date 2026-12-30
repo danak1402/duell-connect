@@ -10,13 +10,16 @@ while t < DUR - .6:
     if k % 4 == 3: add(hat(), t + beat * .75, .14)
     t += beat; k += 1
 bm = S.mix.copy(); S.mix[:] = 0
-# Riser (bekannter Reel-Spannungssound), Höhepunkt genau auf den Schlag
-RIS = S.readv('/home/claude/work/reel39/v/riser.wav'); PEAK = 2.93
-def riser_to(at, vol=1.0):
-    s = at - PEAK; v = RIS
-    if s < 0: v = v[int(-s * SR):]; s = 0
-    add(v, s, vol)
-for at in [R['trotzdem'] - .1, R['falsch'], R['gemein'], R['mitternacht'] + .15]: riser_to(at, 1.0)
+# Riser (lang, 2 bis 3 gezielte Stellen), leise Anfangsphase angehoben
+RIS = S.readv('/home/claude/work/reel39/v/riser_long.wav'); PEAK = 6.0
+RIS = np.sign(RIS) * np.abs(RIS) ** .62; RIS = RIS[:int(6.3 * SR)]
+f = int(.04 * SR); RIS[-f:] *= np.linspace(1, 0, f)
+def riser_to(at, length, vol=1.0):
+    length = min(length, PEAK, at)
+    v = RIS[int((PEAK - length) * SR):]; add(v, at - length, vol)
+riser_to(R['ende'], R['ende'] - 0.0, .9)
+riser_to(R['zwoelf'], 6.0, .9)
+riser_to(R['mitternacht'] + .15, R['mitternacht'] + .15 - R['und3'] + .2, .9)
 # Hook
 add(thump(), 0, .9); add(pop(), .02, .5)
 for k2 in range(3): add(thump(), k2 * .3, .7); add(pop(), k2 * .3, .4)
