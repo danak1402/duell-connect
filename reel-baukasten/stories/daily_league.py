@@ -8,7 +8,7 @@ T = dict(top='Update now!', vs='You <span class="dim">vs.</span> <span class="go
          th=('January', 'Points'), rows=[('1', 'Emma', '198'), ('2', 'You', '183'), ('3', 'Jake', '166'), ('4', 'Tyler', '150')], me='You',
          champ='#1 of the month = <span class="gold">League Champion</span>', out='duell-story-daily-league-en.png')
 if len(sys.argv) > 1 and sys.argv[1] == 'de':
-    T = dict(topfs=126, top='Jetzt updaten!', vs='Du <span class="dim">gegen</span> <span class="gold">die Welt</span>', sub='Die Daily-Liga startet am 1.1.',
+    T = dict(topfs=126, top='Jetzt updaten!', vs='Du <span class="dim">vs.</span> <span class="gold">die Welt</span>', sub='Die Daily-Liga startet am 1.1.',
              steps=['Spiel die<br>Daily', 'Hol dir<br>Ligapunkte', 'Klettere in<br>der Tabelle'], big='Jeder Tag zählt!',
              th=('Januar', 'Punkte'), rows=[('1', 'Lena', '198'), ('2', 'Du', '183'), ('3', 'Tom', '166'), ('4', 'Max', '150')], me='Du',
              champ='Platz 1 im Monat = <span class="gold">Liga-Champion</span>', out='duell-story-daily-liga-de.png')
