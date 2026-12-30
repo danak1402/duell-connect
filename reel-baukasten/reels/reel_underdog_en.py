@@ -86,7 +86,7 @@ def crown(i): return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px
 def badge(i, txt, col=INK): return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px 6px 5px rgba(0,0,0,.3))"><div style="background:{PAPER};border:5px solid {col};border-radius:14px;padding:4px 16px;font:700 44px/1.2 Oswald;text-transform:uppercase;color:{col};white-space:nowrap">{txt}</div></div>'
 def emo(i, e): return f'<div class="piece" id="{i}" style="filter:drop-shadow(4px 6px 5px rgba(0,0,0,.3));font-size:96px;line-height:1">{e}</div>'
 def block(i, n, w, h): return f'''<div class="piece" id="{i}" style="width:{w}px;height:{h}px"><div class="paper" style="height:100%;text-align:center;border-radius:6px 6px 0 0">
- <div style="font:700 150px/1.25 Oswald;color:{RED if n == 1 else INK}">{n}</div></div></div>'''
+ <div style="font:700 {min(140, int(h*.72))}px/1.05 Oswald;color:{RED if n == 1 else INK};padding-top:8px">{n}</div></div></div>'''
 WATCH = f'''<div class="piece" id="sw" style="width:440px;height:520px"><svg width="440" height="520" viewBox="0 0 440 520"><g filter="url(#cut)">
  <rect x="190" y="0" width="60" height="50" rx="8" fill="{PAPER}"/><rect x="170" y="40" width="100" height="26" rx="8" fill="{RED}"/>
  <circle cx="220" cy="300" r="210" fill="{PAPER}"/><circle cx="220" cy="300" r="180" fill="none" stroke="#d3ccbe" stroke-width="26"/>
@@ -126,7 +126,7 @@ BODY_HTML = f"""<div class="safe"><div id="stage">
 </div><div id="grain"></div>
 """
 SCENE_JS = r"""
-const CAM=[[-1,540,760,1.25],[R.andthat-.1,540,760,1.2],[R.andthat+.5,540,520,1.5],[R.trick+.5,540,520,1.5],[R.you-.1,540,720,1.2],
+const CAM=[[-1,540,760,1.25],[R.andthat-.1,540,760,1.2],[R.andthat+.5,540,430,1.5],[R.trick+.5,540,430,1.5],[R.you-.1,540,720,1.2],
  [R.and4-.15,540,720,1.2],[R.and4+.35,540,640,1.3],[R.every-.15,540,640,1.3],[R.every,540,720,1.2],
  [R.never-.3,540,720,1.2],[R.never+.3,640,800,1.35],[R.send-.15,640,800,1.35],[R.send,540,720,1.2]];
 function cam(t){let k=0;CAM.forEach((c,i)=>{if(t>=c[0])k=i});const a=CAM[k],b=CAM[Math.min(k+1,CAM.length-1)];const u=b===a?1:eio(sg(t,a[0],b[0]));
@@ -162,14 +162,14 @@ window.setT=function(t){t_=t;
   // 3 Zwei werden gezogen, alle anderen tippen
   if(t>=CUTS[2]&&t<CUTS[3]){const pull=eio(sg(t,R.two,R.two+.6));
     const row=[['emma',170],['jake',355],['mia',540],['tyler',725],['chris',910]];
-    const tgt={emma:[300,690,.6],mia:[540,690,.6],chris:[780,690,.6],jake:[330,1150,.95],tyler:[750,1150,.95]};
+    const tgt={emma:[300,600,.55],mia:[540,600,.55],chris:[780,600,.55],jake:[330,1185,.9],tyler:[750,1185,.9]};
     row.forEach((r,k)=>{const a=CUTS[2]+k*.08;if(t<a)return;const g=tgt[r[0]];const o={look:r[0]==='jake'?1:(r[0]==='tyler'?-1:0),up:0};
       const h=hop(t,a,.3,30);o.hy=h[0];o.sx=h[1];o.sy=h[2];
       if(['emma','mia','chris'].includes(r[0])&&t>=R.everyone){const k2=['emma','mia','chris'].indexOf(r[0]);const h2=hop(t,R.everyone-.1+k2*.17,.35,40);o.hy=h2[0];o.up=1}
       const dimmed=t>=R.andthat&&r[0]!=='mia';const gone=t>=R.andthat&&['jake','tyler'].includes(r[0]);if(gone&&t>=R.andthat+.35)return;fig(r[0],L(r[1],g[0],pull),L(1100,g[1],pull),L(.7,g[2],pull),Object.assign(o,{op:gone?L(.4,0,sg(t,R.andthat,R.andthat+.35)):(dimmed?.4:1),z:['jake','tyler'].includes(r[0])?8:6}))});
-    pc('vs',R.two+.5,R.andthat+.3,455,880,-5,{pop:1.6,z:9,d:.35,out:true});
-    pc('gm',R.minigame-.15,R.everyone-.1,220,150,-1,{from:-900,z:9,out:'up'});
-    [[300,'emma'],[540,'mia'],[780,'chris']].forEach((p,k)=>{const on=pc('tp'+k,R.everyone-.1+k*.17,CUTS[3],p[0]-95,250,[-4,3,-3][k],{from:-600,z:9});
+    pc('vs',R.two+.5,R.andthat+.3,455,960,-5,{pop:1.6,z:9,d:.35,out:true});
+    pc('gm',R.minigame-.15,R.everyone-.1,220,70,-1,{from:-900,z:9,out:'up'});
+    [[300,'emma'],[540,'mia'],[780,'chris']].forEach((p,k)=>{const on=pc('tp'+k,R.everyone-.1+k*.17,CUTS[3],p[0]-95,185,[-4,3,-3][k],{from:-600,z:9});
       if(on&&t>=R.andthat&&k!==1)$('tp'+k).style.opacity=L(1,.35,sg(t,R.andthat,R.andthat+.3))})}
   else{['vs','gm','tp0','tp1','tp2'].forEach(i=>$(i).style.opacity=0)}
   // 4 Punkte-Stapel
