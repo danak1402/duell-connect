@@ -12,7 +12,7 @@ INK, PAPER, RED, MUTE, SAND, NAVY, BROWN, GOLD = '#2a2622', '#F3F0E8', '#B3341F'
 TL = json.load(open(f'{OUT}/timeline.json'))
 WORDS = [(w['text'], w['t']) for w in TL['words']]
 def Wt(txt, n=0): return [t for w, t in WORDS if w == txt][n]
-R = dict(niemals=Wt('niemals'), partner1=Wt('Partner.'), sie1=Wt('Sie'), getippt=Wt('getippt.'), joker1=Wt('Joker'), gezogen=Wt('gezogen.'),
+R = dict(niemals=Wt('niemals'), partner1=Wt('Partner.'), sie1=Wt('Sie'), getippt=Wt('getippt.'), joker1=Wt('Joker'), gezogen=Wt('draufgelegt.'),
          ihr=Wt('Ihr'), paerchen=Wt('Pärchenabend,'), lieb=Wt('lieb'), bis=Wt('Bis'), punkte1=Wt('Punkte'), das1=Wt('Das'), gewinnt1=Wt('gewinnt.'),
          das2=Wt('Das', 1), wen=Wt('wen'), tippt1=Wt('tippt.'), klingt=Wt('Klingt'), pass_=Wt('Pass'), so=Wt('So'), fuenf=Wt('zehn'),
          die=Wt('Die'), zwei=Wt('zwei'), minigame=Wt('Minigame.'), alle=Wt('Alle'), und1=Wt('Und'), joker2=Wt('Joker', 1), liegst=Wt('Liegst'), doppelt=Wt('doppelt.'),
@@ -21,7 +21,7 @@ R = dict(niemals=Wt('niemals'), partner1=Wt('Partner.'), sie1=Wt('Sie'), getippt
 DUR = round(TL['words'][-1]['e'] + 2.4, 2); R['END'] = DUR
 CUTS = [0, R['ihr'] - .1, R['das1'] - .1, R['so'] - .1, R['die'] - .1, R['also'] - .1, R['vier'] - .1, R['schick'] - .1, DUR]
 # Untertitel
-HL = {'niemals', 'Partner.', 'Joker', 'Pärchenabend,', 'Punkte', 'wen', 'tippt.', 'übertrieben?', 'zehn', 'Minigame.', 'tippen,', 'doppelt.', 'verliere.', 'Vierundzwanzig', 'Heimweg.', 'traut.'}
+HL = {'niemals', 'Gegner', 'Partner.', 'Joker', 'Pärchenabend,', 'Punkte', 'wen', 'tippt.', 'übertrieben?', 'zehn', 'Minigame.', 'tippen,', 'doppelt.', 'verliere.', 'Vierundzwanzig', 'Heimweg.', 'traut.'}
 GROUPS, n = [], 0
 for k, (w, t) in enumerate(WORDS):
     n += 1; nxt = WORDS[k + 1] if k + 1 < len(WORDS) else None
