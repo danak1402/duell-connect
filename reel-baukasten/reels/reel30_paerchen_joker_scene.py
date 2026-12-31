@@ -19,7 +19,7 @@ WATCH = f'''<div class="piece" id="sw" style="width:440px;height:520px"><svg wid
  <circle cx="220" cy="300" r="210" fill="{PAPER}"/><circle cx="220" cy="300" r="180" fill="none" stroke="#d3ccbe" stroke-width="26"/>
  <circle id="swr" cx="220" cy="300" r="180" fill="none" stroke="{RED}" stroke-width="26" stroke-dasharray="1131" stroke-dashoffset="0" transform="rotate(-90 220 300)"/>
  <line id="swh" x1="220" y1="300" x2="220" y2="160" stroke="{INK}" stroke-width="14" stroke-linecap="round"/><circle cx="220" cy="300" r="16" fill="{INK}"/></g>
- <text x="220" y="390" text-anchor="middle" style="font:700 84px Oswald;fill:{INK}">15 SEK.</text></svg></div>'''
+ <text x="220" y="390" text-anchor="middle" style="font:700 84px Oswald;fill:{INK}">10 SEK.</text></svg></div>'''
 GAME = bon('gm', 640, f'''<div class="sm" style="display:flex;justify-content:space-between"><span>Duell</span><span>Runde 4</span></div>
  <div class="sm" style="text-align:center;margin-top:12px;color:{RED}">Minigame</div>
  <div style="font:700 100px/1.2 Oswald;text-transform:uppercase;text-align:center">Emoji-Kino</div>''')
@@ -61,8 +61,8 @@ window.setT=function(t){t_=t;
   const cm=cam(t);const st=$('stage');st.style.transformOrigin='0 0';st.style.transform=`translate(${540-cm[0]*cm[2]+sh+wx}px,${960-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;st.style.filter=bl>.5?`blur(${bl}px)`:'none';
   ['ben','lea','tom','mia','jan','kim'].forEach(f=>{$(f).style.opacity=0;const e=$('t_'+f);if(e)e.style.opacity=0});
   // Text-Hook oben, Untertitel darunter
-  const thOn=t<3.2;$('th').style.opacity=thOn?1:Math.max(0,1-(t-3.2)/.3);$('th').style.transform=`scale(${t<.25?L(1.25,1,eo(sg(t,0,.25))):1})`;
-  $('cap').style.top=(t<3.5?330:140)+'px';
+  const thOn=t<2.75;$('th').style.opacity=thOn?1:Math.max(0,1-(t-2.75)/.25);$('th').style.transform=`scale(${t<.25?L(1.25,1,eo(sg(t,0,.25))):1})`;
+  $('cap').style.top='140px';$('cap').style.visibility=t<3.0?'hidden':'visible';
   // 1 Hook: Pärchen, Herz reißt, Tippschein gegen ihn, Joker
   if(t<CUTS[1]){const ob={look:1,up:0},ol={look:-1,up:0};
     if(t>=R.getippt-.1){ob.look=1;ob.up=1;const h=hop(t,R.getippt,.3,30);ob.hy=h[0]}
@@ -100,7 +100,7 @@ window.setT=function(t){t_=t;
     row.forEach((r,k)=>{const a=CUTS[4]+k*.08;if(t<a)return;const g=tgt[r[0]];const o={look:r[0]==='ben'?1:(r[0]==='tom'?-1:0),up:0};
       const h=hop(t,a,.3,30);o.hy=h[0];o.sx=h[1];o.sy=h[2];
       if(['mia','lea','jan'].includes(r[0])&&t>=R.alle){const k2=['mia','lea','jan'].indexOf(r[0]);const h2=hop(t,R.alle-.1+k2*.17,.35,40);o.hy=h2[0];o.up=1}
-      const dimmed=t>=R.und1&&r[0]!=='lea'&&['mia','jan'].includes(r[0]);figT(r[0],L(r[1],g[0],pull),L(1450,g[1],pull),L(.7,g[2],pull),Object.assign(o,{op:dimmed?.45:1,z:['ben','tom'].includes(r[0])?8:6}))});
+      const dimmed=t>=R.und1&&r[0]!=='lea'&&['mia','jan'].includes(r[0]);const tip=['mia','lea','jan'].includes(r[0]);const away=tip?Math.min(sg(t,R.minigame-.35,R.minigame-.15),1-sg(t,R.alle-.25,R.alle-.05)):0;if(tip&&away>=1)return;figT(r[0],L(r[1],g[0],pull),L(1450,g[1],pull)-away*60,L(.7,g[2],pull),Object.assign(o,{op:(dimmed?.45:1)*(1-away),z:['ben','tom'].includes(r[0])?8:6}))});
     pc('vs',R.zwei+.5,CUTS[5],455,1330,-5,{pop:1.6,z:9,d:.35});
     pc('gm',R.minigame-.15,R.alle-.1,220,560,-1,{from:-900,z:9,out:'up'});
     [[220,'mia'],[540,'lea'],[860,'jan']].forEach((p,k)=>{const on=pc('tp'+k,R.alle-.1+k*.17,CUTS[5],p[0]-95,590,[-4,3,-3][k],{from:-600,z:9});
