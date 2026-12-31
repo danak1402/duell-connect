@@ -69,7 +69,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
 .cf{{position:absolute;left:0;top:0;opacity:0;z-index:30}}
 #dim{{position:absolute;left:-400px;top:-600px;width:1900px;height:3100px;background:rgba(0,0,0,.6);opacity:0;z-index:11}}
 #flash{{position:absolute;left:-400px;top:-600px;width:1900px;height:3100px;background:{RED};opacity:0;z-index:12;mix-blend-mode:multiply}}
-#th{{position:absolute;left:40px;right:40px;top:30px;text-align:center;font:700 92px/1.1 Oswald;text-transform:uppercase;color:{PAPER};text-shadow:0 8px 0 rgba(0,0,0,.4),0 0 24px rgba(0,0,0,.35);z-index:41;opacity:0}}
+#th{{position:absolute;left:40px;right:40px;top:30px;text-align:center;white-space:nowrap;font:700 80px/1.1 Oswald;text-transform:uppercase;color:{PAPER};text-shadow:0 8px 0 rgba(0,0,0,.4),0 0 24px rgba(0,0,0,.35);z-index:41;opacity:0}}
 #th b{{color:{GOLD}}}
 #cap{{position:absolute;left:30px;right:30px;top:140px;text-align:center;font:700 104px/1.2 'Oswald';text-transform:uppercase;color:{PAPER};text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.3);z-index:40}}
 #cap span{{display:inline-block;margin:0 .13em;opacity:0}} #cap .hl{{color:{GOLD}}}
@@ -139,7 +139,7 @@ BODY_HTML = f"""<div class="safe"><div id="stage">
  {stamp('gw0','Verloren',72)}{stamp('gw1','Verloren',72)}{stamp('gw2','Verloren',72)}
  {TABLE}{TITLE}{SLOT}{SLIPS}{BARS}{stamp('fal','Falsch',120)}{RULES}{stamp('rst','Spielregeln Duell',64)}{CLOCK}{END2}{APP}{CONF}
  <div id="dim"></div><div id="flash"></div></div>
- <div id="th">Jedes Minigame verlieren<br>und <b>trotzdem gewinnen</b></div>
+ <div id="th">Du kannst jedes Minigame<br>verlieren und<br><b>trotzdem gewinnen</b></div>
  <div id="cap"></div>
 </div><div id="grain"></div>
 """
