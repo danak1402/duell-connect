@@ -69,7 +69,9 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:#1F4
 .cf{{position:absolute;left:0;top:0;opacity:0;z-index:30}}
 #dim{{position:absolute;left:-400px;top:-600px;width:1900px;height:3100px;background:rgba(0,0,0,.6);opacity:0;z-index:11}}
 #flash{{position:absolute;left:-400px;top:-600px;width:1900px;height:3100px;background:{RED};opacity:0;z-index:12;mix-blend-mode:multiply}}
-#cap{{position:absolute;left:30px;right:30px;top:1545px;text-align:center;font:700 104px/1.2 'Oswald';text-transform:uppercase;color:{PAPER};text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.3);z-index:40}}
+#th{{position:absolute;left:40px;right:40px;top:30px;text-align:center;font:700 92px/1.1 Oswald;text-transform:uppercase;color:{PAPER};text-shadow:0 8px 0 rgba(0,0,0,.4),0 0 24px rgba(0,0,0,.35);z-index:41;opacity:0}}
+#th b{{color:{GOLD}}}
+#cap{{position:absolute;left:30px;right:30px;top:140px;text-align:center;font:700 104px/1.2 'Oswald';text-transform:uppercase;color:{PAPER};text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.3);z-index:40}}
 #cap span{{display:inline-block;margin:0 .13em;opacity:0}} #cap .hl{{color:{GOLD}}}
 #grain{{position:absolute;inset:0;background:url('file://{A}/grain.png');background-size:cover;mix-blend-mode:multiply;pointer-events:none;z-index:50}}
 </style></head><body>
@@ -137,6 +139,7 @@ BODY_HTML = f"""<div class="safe"><div id="stage">
  {stamp('gw0','Verloren',72)}{stamp('gw1','Verloren',72)}{stamp('gw2','Verloren',72)}
  {TABLE}{TITLE}{SLOT}{SLIPS}{BARS}{stamp('fal','Falsch',120)}{RULES}{stamp('rst','Spielregeln Duell',64)}{CLOCK}{END2}{APP}{CONF}
  <div id="dim"></div><div id="flash"></div></div>
+ <div id="th">Jedes Minigame verlieren<br>und <b>trotzdem gewinnen</b></div>
  <div id="cap"></div>
 </div><div id="grain"></div>
 """
@@ -161,7 +164,7 @@ function slotTxt(id,t,stop,list,fin){const el=$(id);if(t>=stop){el.textContent=f
 window.setT=function(t){t_=t;
   let wx=0,bl=0;CUTS.slice(1,-1).forEach(c=>{if(t>=c-.18&&t<c){const v=eio(sg(t,c-.18,c));wx=-v*240;bl=v*9}else if(t>=c&&t<c+.3){const v=1-eo(sg(t,c,c+.3));wx=v*240;bl=v*9}});
   const sh=shk(t,.02,10)+shk(t,R.gewinnen,12)+shk(t,R.ende,14)+shk(t,R.falsch,14)+shk(t,R.zwoelf,12)+shk(t,R.regeln,8)+shk(t,R.gemein,16)+shk(t,R.mitternacht,12)+shk(t,R.witz,10);
-  const cm=cam(t);const st=$('stage');st.style.transformOrigin='0 0';st.style.transform=`translate(${540-cm[0]*cm[2]+sh+wx}px,${960-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;st.style.filter=bl>.5?`blur(${bl}px)`:'none';
+  const cm=cam(t);const st=$('stage');st.style.transformOrigin='0 0';st.style.transform=`translate(${540-cm[0]*cm[2]+sh+wx}px,${960+260-cm[1]*cm[2]+sh*.4}px) scale(${cm[2]})`;st.style.filter=bl>.5?`blur(${bl}px)`:'none';
   ['max','lena','tom','jonas'].forEach(f=>$(f).style.opacity=0);
   // 1 Hook: Max jubelt mit Krone und drei Gewonnen-Stempeln
   if(t<CUTS[1]){const o={look:1,up:0};[o.hy,o.sx,o.sy]=hop(t,-.1,.4,50);
@@ -211,7 +214,7 @@ window.setT=function(t){t_=t;
   pc('end',CUTS[7]+.02,R.END+1,190,170,-1,{from:-1100,z:10});
   pc('app',R.gruppe,R.END+1,190,880,0,{pop:.5,z:10});
   if(t>=R.abgerechnet)confetti(t,R.abgerechnet,540,480,850);
-  caption(t);
+  $('th').style.opacity=t<4.0?1:Math.max(0,1-(t-4.0)/.25);$('th').style.transform=`scale(${t<.25?L(1.25,1,eo(sg(t,0,.25))):1})`;$('cap').style.visibility=t<4.25?'hidden':'visible';caption(t);
 };
 setT(0);
 </script></body></html>"""
